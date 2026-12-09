@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.env
+# 测试音频可用 gen_clips.py 重新生成，不进仓库
+clips/*.wav

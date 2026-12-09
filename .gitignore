@@ -1,0 +1,13 @@
+.env
+var/
+node_modules/
+__pycache__/
+.venv/
+dist/
+.DS_Store
+.superpowers/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+.runtime/
+.claude/

@@ -1,0 +1,45 @@
+[project]
+name = "visainterview-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "anthropic>=2.17.0",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.165.2",
+    "fpdf2>=2.9.0",
+    "httpx>=0.29.0",
+    "markdown-it-py>=4.3.0",
+    "openpyxl>=3.1.5",
+    "pydantic-settings>=2.16.4",
+    "pypdfium2>=4.30",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.34",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uvicorn[standard]>=0.55.0",
+    "websockets>=17.4",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pypdf>=7.3.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

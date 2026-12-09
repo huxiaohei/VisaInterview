@@ -1,0 +1,2 @@
+# Windows 的批处理文件必须是 CRLF 换行，否则里面的跳转标签会失效
+*.bat text eol=crlf

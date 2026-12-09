@@ -1,0 +1,7111 @@
+{
+ "started": "2026-12-07 22:24:52 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "latency",
+  "silence_ms": 500,
+  "eager_ms": 200,
+  "barge_mode": "server",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": null,
+  "ctrl": "instant",
+  "tts_cache": true,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8791,
+  "tag": "floor",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "latency": {
+   "ws_ping_ms": [
+    0.39990234375,
+    0.300048828125,
+    0.2998046875,
+    0.300048828125,
+    0.400146484375
+   ],
+   "turns": [
+    {
+     "clip": "en01",
+     "group": "en",
+     "clip_seconds": 6.0,
+     "last_loud_end": 1796653504368.5999,
+     "play_start_t": 1796653505934,
+     "n1_ms": 1565.4,
+     "early_starts": 0,
+     "transcript": "I'm going to attend. The Pacific Game Expo In Seattle.",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653504368.874,
+      "t_start": 1796653504587.529,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653505922.2551,
+      "t_ctrl_done": 1796653505922.261,
+      "ctrl_ok": true,
+      "t_gate": 1796653505922.3052,
+      "t_tts_start": 1796653505922.3262,
+      "t_tts_first": 1796653505922.3271,
+      "tts_cached": true,
+      "t_sent": 1796653505922.364
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653499907.3,
+       "detected_at": 1796653499947.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653501510
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653501889.2,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653501888.9448
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653501870.0999,
+       "detected_at": 1796653501910.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653502727.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653503328.7
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653503670.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653503670.33
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653503646,
+       "detected_at": 1796653503686,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653504501.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653504368.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796653505922.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653505922.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653505934,
+       "rid": 2,
+       "last_loud_end": 1796653504368.5999,
+       "n1": 1565.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "transcript": "I'm going to attend. The Pacific Game Expo In Seattle.",
+        "text": "Where will you go and how long will you stay?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653504368.874,
+         "t_start": 1796653504587.529,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653505922.2551,
+         "t_ctrl_done": 1796653505922.261,
+         "ctrl_ok": true,
+         "t_gate": 1796653505922.3052,
+         "t_tts_start": 1796653505922.3262,
+         "t_tts_first": 1796653505922.3271,
+         "tts_cached": true,
+         "t_sent": 1796653505922.364
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653509435.3,
+       "reason": "end",
+       "rid": 2
+      }
+     ],
+     "key_facts": [
+      "pacific game expo"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en02",
+     "group": "en",
+     "clip_seconds": 4.55,
+     "last_loud_end": 1796653513526.0999,
+     "play_start_t": 1796653514778.0999,
+     "n1_ms": 1252,
+     "early_starts": 0,
+     "transcript": "I will arrive on March ninth. And leave on March fifteenth.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653513526.3901,
+      "t_start": 1796653513728.8901,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653514766.346,
+      "t_ctrl_done": 1796653514766.3513,
+      "ctrl_ok": true,
+      "t_gate": 1796653514766.386,
+      "t_tts_start": 1796653514766.4111,
+      "t_tts_first": 1796653514766.412,
+      "tts_cached": true,
+      "t_sent": 1796653514766.4521
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653509768.7,
+       "detected_at": 1796653509808.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653511350.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653512030,
+       "detected_at": 1796653512070,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653512086.5,
+       "d": {
+        "type": "merged",
+        "t": 1796653512086.2542
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653512086.5999,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653512086.2542
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653512604.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653513526.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653514766.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653514766.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653514778.0999,
+       "rid": 3,
+       "last_loud_end": 1796653513526.0999,
+       "n1": 1252,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "transcript": "I will arrive on March ninth. And leave on March fifteenth.",
+        "text": "Who invited you, and what does that company do?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653513526.3901,
+         "t_start": 1796653513728.8901,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653514766.346,
+         "t_ctrl_done": 1796653514766.3513,
+         "ctrl_ok": true,
+         "t_gate": 1796653514766.386,
+         "t_tts_start": 1796653514766.4111,
+         "t_tts_first": 1796653514766.412,
+         "tts_cached": true,
+         "t_sent": 1796653514766.4521
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653518224.7,
+       "reason": "end",
+       "rid": 3
+      }
+     ],
+     "key_facts": [
+      "march 9|march ninth",
+      "march 15|march fifteenth"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "en03",
+     "group": "en",
+     "clip_seconds": 5.4,
+     "last_loud_end": 1796653523728.5999,
+     "play_start_t": 1796653524961,
+     "n1_ms": 1232.4,
+     "early_starts": 0,
+     "transcript": "I was invited By Northgate Publishing. Our distribution partner.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653523729.066,
+      "t_start": 1796653523947.714,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653524951.1292,
+      "t_ctrl_done": 1796653524951.134,
+      "ctrl_ok": true,
+      "t_gate": 1796653524951.1838,
+      "t_tts_start": 1796653524951.2163,
+      "t_tts_first": 1796653524951.227,
+      "tts_cached": true,
+      "t_sent": 1796653524951.248
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653518547.4,
+       "detected_at": 1796653518587.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653519686
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653520129.2,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653520128.9768
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653520110.0999,
+       "detected_at": 1796653520150.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653520867.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653521648.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653522168.7,
+       "detected_at": 1796653522208.7,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653522230.5,
+       "d": {
+        "type": "merged",
+        "t": 1796653522230.304
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653522230.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653522230.304
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653522815.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653523728.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796653524951,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653524951.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653524961,
+       "rid": 4,
+       "last_loud_end": 1796653523728.5999,
+       "n1": 1232.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "transcript": "I was invited By Northgate Publishing. Our distribution partner.",
+        "text": "Who is paying for this trip?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653523729.066,
+         "t_start": 1796653523947.714,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653524951.1292,
+         "t_ctrl_done": 1796653524951.134,
+         "ctrl_ok": true,
+         "t_gate": 1796653524951.1838,
+         "t_tts_start": 1796653524951.2163,
+         "t_tts_first": 1796653524951.227,
+         "tts_cached": true,
+         "t_sent": 1796653524951.248
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653527414.0999,
+       "reason": "end",
+       "rid": 4
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en04",
+     "group": "en",
+     "clip_seconds": 5.05,
+     "last_loud_end": 1796653532310.0999,
+     "play_start_t": 1796653533489.4,
+     "n1_ms": 1179.3,
+     "early_starts": 0,
+     "transcript": "My contact there is Daniel Mercer. The director of partnerships.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653532310.817,
+      "t_start": 1796653532529.3801,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653533475.8433,
+      "t_ctrl_done": 1796653533475.848,
+      "ctrl_ok": true,
+      "t_gate": 1796653533475.899,
+      "t_tts_start": 1796653533475.9219,
+      "t_tts_first": 1796653533475.923,
+      "tts_cached": true,
+      "t_sent": 1796653533475.9539
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653527747.4,
+       "detected_at": 1796653527787.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653530150.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653530686,
+       "detected_at": 1796653530726,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653530747.8,
+       "d": {
+        "type": "merged",
+        "t": 1796653530747.981
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653530747.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653530747.981
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653531383.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653532310.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653533475.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653533475.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653533489.4,
+       "rid": 5,
+       "last_loud_end": 1796653532310.0999,
+       "n1": 1179.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "transcript": "My contact there is Daniel Mercer. The director of partnerships.",
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653532310.817,
+         "t_start": 1796653532529.3801,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653533475.8433,
+         "t_ctrl_done": 1796653533475.848,
+         "ctrl_ok": true,
+         "t_gate": 1796653533475.899,
+         "t_tts_start": 1796653533475.9219,
+         "t_tts_first": 1796653533475.923,
+         "tts_cached": true,
+         "t_sent": 1796653533475.9539
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653538139.5,
+       "reason": "end",
+       "rid": 5
+      }
+     ],
+     "key_facts": [
+      "daniel mercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en05",
+     "group": "en",
+     "clip_seconds": 5.15,
+     "last_loud_end": 1796653542907.4,
+     "play_start_t": 1796653544111.3,
+     "n1_ms": 1203.9,
+     "early_starts": 0,
+     "transcript": "My company Starwave Interactive. Pays for everything.",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653542908.332,
+      "t_start": 1796653543110.967,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653544100.041,
+      "t_ctrl_done": 1796653544100.0461,
+      "ctrl_ok": true,
+      "t_gate": 1796653544100.1013,
+      "t_tts_start": 1796653544100.128,
+      "t_tts_first": 1796653544100.1301,
+      "tts_cached": true,
+      "t_sent": 1796653544100.152
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653538489,
+       "detected_at": 1796653538529,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653539350.5
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653539792.0999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653539789.742
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653539769.3,
+       "detected_at": 1796653539809.3,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653540589.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653541286.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653541907.4,
+       "detected_at": 1796653541947.4,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653541969.2,
+       "d": {
+        "type": "merged",
+        "t": 1796653541969.6729
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653541969.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653541969.6729
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653542461.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653542907.4
+      },
+      {
+       "type": "usage",
+       "t": 1796653544099.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653544099.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653544111.3,
+       "rid": 6,
+       "last_loud_end": 1796653542907.4,
+       "n1": 1203.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "transcript": "My company Starwave Interactive. Pays for everything.",
+        "text": "What will you do after you return to China?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653542908.332,
+         "t_start": 1796653543110.967,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653544100.041,
+         "t_ctrl_done": 1796653544100.0461,
+         "ctrl_ok": true,
+         "t_gate": 1796653544100.1013,
+         "t_tts_start": 1796653544100.128,
+         "t_tts_first": 1796653544100.1301,
+         "tts_cached": true,
+         "t_sent": 1796653544100.152
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653547659.3,
+       "reason": "end",
+       "rid": 6
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en06",
+     "group": "en",
+     "clip_seconds": 5.35,
+     "last_loud_end": 1796653552928.7,
+     "play_start_t": 1796653554291.5999,
+     "n1_ms": 1362.9,
+     "early_starts": 0,
+     "transcript": "The budget For this trip, Is about four thousand Eight hundred dollars.",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653552929.837,
+      "t_start": 1796653553148.4302,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653554280.8262,
+      "t_ctrl_done": 1796653554280.832,
+      "ctrl_ok": true,
+      "t_gate": 1796653554280.8718,
+      "t_tts_start": 1796653554280.8928,
+      "t_tts_first": 1796653554280.894,
+      "tts_cached": true,
+      "t_sent": 1796653554280.931
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653548067.4,
+       "detected_at": 1796653548107.4,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653548886.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653548887.0989
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653549568.7
+      },
+      {
+       "type": "usage",
+       "t": 1796653549939.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653550067.4,
+       "detected_at": 1796653550107.4,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653550129.0999,
+       "d": {
+        "type": "merged",
+        "t": 1796653550129.823
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653550129.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653550129.823
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653551110.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653551430
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653551766.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653551767.242
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653551747.4,
+       "detected_at": 1796653551787.4,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653552586.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653552928.7
+      },
+      {
+       "type": "usage",
+       "t": 1796653554280,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653554280,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653554291.5999,
+       "rid": 7,
+       "last_loud_end": 1796653552928.7,
+       "n1": 1362.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "transcript": "The budget For this trip, Is about four thousand Eight hundred dollars.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653552929.837,
+         "t_start": 1796653553148.4302,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653554280.8262,
+         "t_ctrl_done": 1796653554280.832,
+         "ctrl_ok": true,
+         "t_gate": 1796653554280.8718,
+         "t_tts_start": 1796653554280.8928,
+         "t_tts_first": 1796653554280.894,
+         "tts_cached": true,
+         "t_sent": 1796653554280.931
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653557590.0999,
+       "reason": "end",
+       "rid": 7
+      }
+     ],
+     "key_facts": [
+      "4800|four thousand eight hundred|4.8k"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en07",
+     "group": "en",
+     "clip_seconds": 4.1,
+     "last_loud_end": 1796653561648.8,
+     "play_start_t": 1796653562889.9,
+     "n1_ms": 1241.1,
+     "early_starts": 0,
+     "transcript": "I joined the company In April 2021,",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653561650.1318,
+      "t_start": 1796653561868.695,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653562879.194,
+      "t_ctrl_done": 1796653562879.1978,
+      "ctrl_ok": true,
+      "t_gate": 1796653562879.2573,
+      "t_tts_start": 1796653562879.2878,
+      "t_tts_first": 1796653562879.289,
+      "tts_cached": true,
+      "t_sent": 1796653562879.313
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653558430.0999,
+       "detected_at": 1796653558470.0999,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653560006.9,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653560007.4739
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653560965.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653561648.8
+      },
+      {
+       "type": "usage",
+       "t": 1796653562878.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653562878.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653562889.9,
+       "rid": 8,
+       "last_loud_end": 1796653561648.8,
+       "n1": 1241.099853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "transcript": "I joined the company In April 2021,",
+        "text": "Where will you go and how long will you stay?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653561650.1318,
+         "t_start": 1796653561868.695,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653562879.194,
+         "t_ctrl_done": 1796653562879.1978,
+         "ctrl_ok": true,
+         "t_gate": 1796653562879.2573,
+         "t_tts_start": 1796653562879.2878,
+         "t_tts_first": 1796653562879.289,
+         "tts_cached": true,
+         "t_sent": 1796653562879.313
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653566390,
+       "reason": "end",
+       "rid": 8
+      }
+     ],
+     "key_facts": [
+      "april 2021|april twenty twenty-one|april twenty twenty one"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en08",
+     "group": "en",
+     "clip_seconds": 4.9,
+     "last_loud_end": 1796653571030,
+     "play_start_t": 1796653572331,
+     "n1_ms": 1301,
+     "early_starts": 0,
+     "transcript": "I will stay at the Harbor Pine Hotel. In downtown Seattle.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653571031.168,
+      "t_start": 1796653571249.902,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653572320.1458,
+      "t_ctrl_done": 1796653572320.1511,
+      "ctrl_ok": true,
+      "t_gate": 1796653572320.2087,
+      "t_tts_start": 1796653572320.2678,
+      "t_tts_first": 1796653572320.27,
+      "tts_cached": true,
+      "t_sent": 1796653572320.2979
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653566707.4,
+       "detected_at": 1796653566747.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653569387.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653569886.0999,
+       "detected_at": 1796653569926.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653569947.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653569948.638
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653569947.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653569948.638
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653570861.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653571030
+      },
+      {
+       "type": "usage",
+       "t": 1796653572319.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653572319.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653572331,
+       "rid": 9,
+       "last_loud_end": 1796653571030,
+       "n1": 1301,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "transcript": "I will stay at the Harbor Pine Hotel. In downtown Seattle.",
+        "text": "Who invited you, and what does that company do?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653571031.168,
+         "t_start": 1796653571249.902,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653572320.1458,
+         "t_ctrl_done": 1796653572320.1511,
+         "ctrl_ok": true,
+         "t_gate": 1796653572320.2087,
+         "t_tts_start": 1796653572320.2678,
+         "t_tts_first": 1796653572320.27,
+         "tts_cached": true,
+         "t_sent": 1796653572320.2979
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653575782,
+       "reason": "end",
+       "rid": 9
+      }
+     ],
+     "key_facts": [
+      "harbor pine|harbour pine"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en09",
+     "group": "en",
+     "clip_seconds": 4.6,
+     "last_loud_end": 1796653580507.3,
+     "play_start_t": 1796653581737.2,
+     "n1_ms": 1229.9,
+     "early_starts": 0,
+     "transcript": "I'm a senior product manager. And I report to the VP of Product.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653580508.566,
+      "t_start": 1796653580711.1501,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653581728.467,
+      "t_ctrl_done": 1796653581728.4731,
+      "ctrl_ok": true,
+      "t_gate": 1796653581728.5068,
+      "t_tts_start": 1796653581728.5361,
+      "t_tts_first": 1796653581728.537,
+      "tts_cached": true,
+      "t_sent": 1796653581728.576
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653576387.3,
+       "detected_at": 1796653576427.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653578006
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653578486.5,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653578487.262
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653578467.3,
+       "detected_at": 1796653578507.3,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653579225.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653580507.3
+      },
+      {
+       "type": "usage",
+       "t": 1796653581727.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653581727.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653581737.2,
+       "rid": 10,
+       "last_loud_end": 1796653580507.3,
+       "n1": 1229.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 10,
+        "transcript": "I'm a senior product manager. And I report to the VP of Product.",
+        "text": "Who is paying for this trip?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653580508.566,
+         "t_start": 1796653580711.1501,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653581728.467,
+         "t_ctrl_done": 1796653581728.4731,
+         "ctrl_ok": true,
+         "t_gate": 1796653581728.5068,
+         "t_tts_start": 1796653581728.5361,
+         "t_tts_first": 1796653581728.537,
+         "tts_cached": true,
+         "t_sent": 1796653581728.576
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653584187.5,
+       "reason": "end",
+       "rid": 10
+      }
+     ],
+     "key_facts": [
+      "senior product manager"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en10",
+     "group": "en",
+     "clip_seconds": 6.05,
+     "last_loud_end": 1796653589846.0999,
+     "play_start_t": 1796653591611.7,
+     "n1_ms": 1765.6,
+     "early_starts": 0,
+     "transcript": "I will Fly back. On March 16th, For a product launch In April.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653589847.311,
+      "t_start": 1796653590050.009,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653591598.635,
+      "t_ctrl_done": 1796653591598.6418,
+      "ctrl_ok": true,
+      "t_gate": 1796653591598.6938,
+      "t_tts_start": 1796653591598.717,
+      "t_tts_first": 1796653591598.718,
+      "tts_cached": true,
+      "t_sent": 1796653591598.763
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653584510,
+       "detected_at": 1796653584550,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653585249.3,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653585250.034
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653585686
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653586166.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653586167.295
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653586147.4,
+       "detected_at": 1796653586187.4,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653586248.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653587500.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653587328.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653587987.4,
+       "detected_at": 1796653588027.4,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653588049.2,
+       "d": {
+        "type": "merged",
+        "t": 1796653588049.944
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653588049.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653588049.944
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653588868.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653589366.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653589367.3652
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653589846.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653590507.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653591597.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653591597.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653591611.7,
+       "rid": 11,
+       "last_loud_end": 1796653589846.0999,
+       "n1": 1765.60009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 11,
+        "transcript": "I will Fly back. On March 16th, For a product launch In April.",
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653589847.311,
+         "t_start": 1796653590050.009,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653591598.635,
+         "t_ctrl_done": 1796653591598.6418,
+         "ctrl_ok": true,
+         "t_gate": 1796653591598.6938,
+         "t_tts_start": 1796653591598.717,
+         "t_tts_first": 1796653591598.718,
+         "tts_cached": true,
+         "t_sent": 1796653591598.763
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653596262,
+       "reason": "end",
+       "rid": 11
+      }
+     ],
+     "key_facts": [
+      "march 16|march sixteenth"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh01",
+     "group": "zh",
+     "clip_seconds": 4.5,
+     "last_loud_end": 1796653600470,
+     "play_start_t": 1796653601773.7,
+     "n1_ms": 1303.7,
+     "early_starts": 0,
+     "transcript": "我去西雅图。 参加太平洋游戏展。",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653600471.284,
+      "t_start": 1796653600689.999,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653601762.534,
+      "t_ctrl_done": 1796653601762.5442,
+      "ctrl_ok": true,
+      "t_gate": 1796653601762.5962,
+      "t_tts_start": 1796653601762.6409,
+      "t_tts_first": 1796653601762.6418,
+      "tts_cached": true,
+      "t_sent": 1796653601762.6692
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653596606,
+       "detected_at": 1796653596646,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653598427.9,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653598428.681
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653599430.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653600470
+      },
+      {
+       "type": "usage",
+       "t": 1796653601761.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653601761.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653601773.7,
+       "rid": 12,
+       "last_loud_end": 1796653600470,
+       "n1": 1303.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 12,
+        "transcript": "我去西雅图。 参加太平洋游戏展。",
+        "text": "What will you do after you return to China?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653600471.284,
+         "t_start": 1796653600689.999,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653601762.534,
+         "t_ctrl_done": 1796653601762.5442,
+         "ctrl_ok": true,
+         "t_gate": 1796653601762.5962,
+         "t_tts_start": 1796653601762.6409,
+         "t_tts_first": 1796653601762.6418,
+         "tts_cached": true,
+         "t_sent": 1796653601762.6692
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653605323.4,
+       "reason": "end",
+       "rid": 12
+      }
+     ],
+     "key_facts": [
+      "太平洋游戏展"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh02",
+     "group": "zh",
+     "clip_seconds": 7.0,
+     "last_loud_end": 1796653612310,
+     "play_start_t": 1796653613788.0999,
+     "n1_ms": 1478.1,
+     "early_starts": 0,
+     "transcript": "我三月九号到。 三月十五号离开。 이공 七天。",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653612311.313,
+      "t_start": 1796653612530.09,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653613777.3728,
+      "t_ctrl_done": 1796653613777.3782,
+      "ctrl_ok": true,
+      "t_gate": 1796653613777.4302,
+      "t_tts_start": 1796653613777.487,
+      "t_tts_first": 1796653613777.493,
+      "tts_cached": true,
+      "t_sent": 1796653613777.5637
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653605646.0999,
+       "detected_at": 1796653605686.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653607547.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653608286.0999,
+       "detected_at": 1796653608326.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653608347.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653608348.653
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653608347.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653608348.653
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653608736.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653610208.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653610867.3,
+       "detected_at": 1796653610907.3,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653610929.3,
+       "d": {
+        "type": "merged",
+        "t": 1796653610930.021
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653610929.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653610930.021
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653611434.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653611670.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653611671.345
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653612606.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653612310
+      },
+      {
+       "type": "usage",
+       "t": 1796653613776.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653613776.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653613788.0999,
+       "rid": 13,
+       "last_loud_end": 1796653612310,
+       "n1": 1478.099853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 13,
+        "transcript": "我三月九号到。 三月十五号离开。 이공 七天。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653612311.313,
+         "t_start": 1796653612530.09,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653613777.3728,
+         "t_ctrl_done": 1796653613777.3782,
+         "ctrl_ok": true,
+         "t_gate": 1796653613777.4302,
+         "t_tts_start": 1796653613777.487,
+         "t_tts_first": 1796653613777.493,
+         "tts_cached": true,
+         "t_sent": 1796653613777.5637
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653617088.8,
+       "reason": "end",
+       "rid": 13
+      }
+     ],
+     "key_facts": [
+      "3月9|三月九",
+      "3月15|三月十五"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "zh03",
+     "group": "zh",
+     "clip_seconds": 6.45,
+     "last_loud_end": 1796653623430,
+     "play_start_t": 1796653624818.2,
+     "n1_ms": 1388.2,
+     "early_starts": 0,
+     "transcript": "邀请我们的 是北门发行公司。 是我们的。 合作伙伴。",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653623431.341,
+      "t_start": 1796653623650.244,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653624807.6401,
+      "t_ctrl_done": 1796653624807.6448,
+      "ctrl_ok": true,
+      "t_gate": 1796653624807.68,
+      "t_tts_start": 1796653624807.742,
+      "t_tts_first": 1796653624807.7432,
+      "tts_cached": true,
+      "t_sent": 1796653624807.763
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653617406.0999,
+       "detected_at": 1796653617446.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653618528.9
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653618988,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653618988.686
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653618968.7,
+       "detected_at": 1796653619008.7,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653619806.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653620870
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653621550.0999,
+       "detected_at": 1796653621590.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653621606.5999,
+       "d": {
+        "type": "merged",
+        "t": 1796653621607.432
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653621606.5999,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653621607.432
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653622080.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653622288.7
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653622630.5,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653622631.3237
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653622606.0999,
+       "detected_at": 1796653622646.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653623528.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653623430
+      },
+      {
+       "type": "usage",
+       "t": 1796653624806.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653624806.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653624818.2,
+       "rid": 14,
+       "last_loud_end": 1796653623430,
+       "n1": 1388.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 14,
+        "transcript": "邀请我们的 是北门发行公司。 是我们的。 合作伙伴。",
+        "text": "Where will you go and how long will you stay?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653623431.341,
+         "t_start": 1796653623650.244,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653624807.6401,
+         "t_ctrl_done": 1796653624807.6448,
+         "ctrl_ok": true,
+         "t_gate": 1796653624807.68,
+         "t_tts_start": 1796653624807.742,
+         "t_tts_first": 1796653624807.7432,
+         "tts_cached": true,
+         "t_sent": 1796653624807.763
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653628320.8,
+       "reason": "end",
+       "rid": 14
+      }
+     ],
+     "key_facts": [
+      "北门发行"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh04",
+     "group": "zh",
+     "clip_seconds": 5.9,
+     "last_loud_end": 1796653634086.0999,
+     "play_start_t": 1796653635289.5999,
+     "n1_ms": 1203.5,
+     "early_starts": 0,
+     "transcript": "对方的联系人。 是丹尼尔莫瑟。 他是合作总监。",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653634087.3752,
+      "t_start": 1796653634290.051,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653635278.988,
+      "t_ctrl_done": 1796653635278.994,
+      "ctrl_ok": true,
+      "t_gate": 1796653635279.0452,
+      "t_tts_start": 1796653635279.0698,
+      "t_tts_first": 1796653635279.071,
+      "tts_cached": true,
+      "t_sent": 1796653635279.0972
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653628968.7,
+       "detected_at": 1796653629008.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653630246
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653630668,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653630668.724
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653630648.7,
+       "detected_at": 1796653630688.7,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653631529.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653632086.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653632766.0999,
+       "detected_at": 1796653632806.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653632827.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653632828.6982
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653632827.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653632828.6982
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653633311.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653634086.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653635278,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653635278.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653635289.5999,
+       "rid": 15,
+       "last_loud_end": 1796653634086.0999,
+       "n1": 1203.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 15,
+        "transcript": "对方的联系人。 是丹尼尔莫瑟。 他是合作总监。",
+        "text": "Who invited you, and what does that company do?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653634087.3752,
+         "t_start": 1796653634290.051,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653635278.988,
+         "t_ctrl_done": 1796653635278.994,
+         "ctrl_ok": true,
+         "t_gate": 1796653635279.0452,
+         "t_tts_start": 1796653635279.0698,
+         "t_tts_first": 1796653635279.071,
+         "tts_cached": true,
+         "t_sent": 1796653635279.0972
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653638736.7,
+       "reason": "end",
+       "rid": 15
+      }
+     ],
+     "key_facts": [
+      "丹尼尔默瑟|丹尼尔莫瑟|丹尼尔墨瑟|danielmercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh05",
+     "group": "zh",
+     "clip_seconds": 5.85,
+     "last_loud_end": 1796653644208.7,
+     "play_start_t": 1796653645910,
+     "n1_ms": 1701.3,
+     "early_starts": 0,
+     "transcript": "所有费用。 都由我们公司 新潮活动。 承担。",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653644210.034,
+      "t_start": 1796653644428.692,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653645901.4258,
+      "t_ctrl_done": 1796653645901.433,
+      "ctrl_ok": true,
+      "t_gate": 1796653645901.4841,
+      "t_tts_start": 1796653645901.511,
+      "t_tts_first": 1796653645901.513,
+      "tts_cached": true,
+      "t_sent": 1796653645901.536
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653639070.0999,
+       "detected_at": 1796653639110.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653640267.5
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653640689.3,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653640690.0781
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653640670.0999,
+       "detected_at": 1796653640710.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653641425.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653641867.4
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653642209.0999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653642209.9631
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653642190.0999,
+       "detected_at": 1796653642230.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653643076.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653643670.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653643671.4082
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653644208.7
+      },
+      {
+       "type": "usage",
+       "t": 1796653644539.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653645900.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653645900.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653645910,
+       "rid": 16,
+       "last_loud_end": 1796653644208.7,
+       "n1": 1701.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 16,
+        "transcript": "所有费用。 都由我们公司 新潮活动。 承担。",
+        "text": "Who is paying for this trip?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653644210.034,
+         "t_start": 1796653644428.692,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653645901.4258,
+         "t_ctrl_done": 1796653645901.433,
+         "ctrl_ok": true,
+         "t_gate": 1796653645901.4841,
+         "t_tts_start": 1796653645901.511,
+         "t_tts_first": 1796653645901.513,
+         "tts_cached": true,
+         "t_sent": 1796653645901.536
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653648363.5,
+       "reason": "end",
+       "rid": 16
+      }
+     ],
+     "key_facts": [
+      "星潮互动"
+     ],
+     "key_facts_hit": [
+      false
+     ]
+    },
+    {
+     "clip": "zh06",
+     "group": "zh",
+     "clip_seconds": 5.05,
+     "last_loud_end": 1796653653046,
+     "play_start_t": 1796653654298.3,
+     "n1_ms": 1252.3,
+     "early_starts": 0,
+     "transcript": "这次出差的 預算大概是 四千八百美元。",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653653047.403,
+      "t_start": 1796653653250.2698,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653654285.4888,
+      "t_ctrl_done": 1796653654285.497,
+      "ctrl_ok": true,
+      "t_gate": 1796653654285.5461,
+      "t_tts_start": 1796653654285.575,
+      "t_tts_first": 1796653654285.576,
+      "tts_cached": true,
+      "t_sent": 1796653654285.6108
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653648947.4,
+       "detected_at": 1796653648987.4,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653650289.4,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653650290.167
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653651217,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653651766.7,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653651767.4749
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653652740.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653653046
+      },
+      {
+       "type": "usage",
+       "t": 1796653654284.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653654284.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653654298.3,
+       "rid": 17,
+       "last_loud_end": 1796653653046,
+       "n1": 1252.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 17,
+        "transcript": "这次出差的 預算大概是 四千八百美元。",
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653653047.403,
+         "t_start": 1796653653250.2698,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653654285.4888,
+         "t_ctrl_done": 1796653654285.497,
+         "ctrl_ok": true,
+         "t_gate": 1796653654285.5461,
+         "t_tts_start": 1796653654285.575,
+         "t_tts_first": 1796653654285.576,
+         "tts_cached": true,
+         "t_sent": 1796653654285.6108
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653658944.7,
+       "reason": "end",
+       "rid": 17
+      }
+     ],
+     "key_facts": [
+      "4800|四千八百|4,800"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh07",
+     "group": "zh",
+     "clip_seconds": 4.1,
+     "last_loud_end": 1796653663008.9,
+     "play_start_t": 1796653664237,
+     "n1_ms": 1228.1,
+     "early_starts": 0,
+     "transcript": "我是二零二一年。 四月入职的。",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653663010.647,
+      "t_start": 1796653663229.6372,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653664219.704,
+      "t_ctrl_done": 1796653664219.715,
+      "ctrl_ok": true,
+      "t_gate": 1796653664219.799,
+      "t_tts_start": 1796653664219.829,
+      "t_tts_first": 1796653664219.831,
+      "tts_cached": true,
+      "t_sent": 1796653664219.868
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653659310.0999,
+       "detected_at": 1796653659350.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653661307.7
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653661688.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653661688.438
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653661667.7,
+       "detected_at": 1796653661707.7,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653662590.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653663008.9
+      },
+      {
+       "type": "usage",
+       "t": 1796653664218.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653664218.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653664237,
+       "rid": 18,
+       "last_loud_end": 1796653663008.9,
+       "n1": 1228.10009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 18,
+        "transcript": "我是二零二一年。 四月入职的。",
+        "text": "What will you do after you return to China?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653663010.647,
+         "t_start": 1796653663229.6372,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653664219.704,
+         "t_ctrl_done": 1796653664219.715,
+         "ctrl_ok": true,
+         "t_gate": 1796653664219.799,
+         "t_tts_start": 1796653664219.829,
+         "t_tts_first": 1796653664219.831,
+         "tts_cached": true,
+         "t_sent": 1796653664219.868
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653667787.5,
+       "reason": "end",
+       "rid": 18
+      }
+     ],
+     "key_facts": [
+      "2021年4月|二零二一年四月|二〇二一年四月"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh08",
+     "group": "zh",
+     "clip_seconds": 5.25,
+     "last_loud_end": 1796653672848.8,
+     "play_start_t": 1796653674133.3,
+     "n1_ms": 1284.5,
+     "early_starts": 0,
+     "transcript": "我 住在西雅图市中心的 喺近松酒店。",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653672850.1,
+      "t_start": 1796653673068.722,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653674122.644,
+      "t_ctrl_done": 1796653674122.6501,
+      "ctrl_ok": true,
+      "t_gate": 1796653674122.695,
+      "t_tts_start": 1796653674122.715,
+      "t_tts_first": 1796653674122.716,
+      "tts_cached": true,
+      "t_sent": 1796653674122.751
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653668126,
+       "detected_at": 1796653668166,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653668550.0999
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653668966.7,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653668967.4749
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653668947.4,
+       "detected_at": 1796653668987.4,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653669711,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653671569.3,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653671570.001
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653672485.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653672848.8
+      },
+      {
+       "type": "usage",
+       "t": 1796653674121.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653674121.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653674133.3,
+       "rid": 19,
+       "last_loud_end": 1796653672848.8,
+       "n1": 1284.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 19,
+        "transcript": "我 住在西雅图市中心的 喺近松酒店。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653672850.1,
+         "t_start": 1796653673068.722,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653674122.644,
+         "t_ctrl_done": 1796653674122.6501,
+         "ctrl_ok": true,
+         "t_gate": 1796653674122.695,
+         "t_tts_start": 1796653674122.715,
+         "t_tts_first": 1796653674122.716,
+         "tts_cached": true,
+         "t_sent": 1796653674122.751
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653677430.0999,
+       "reason": "end",
+       "rid": 19
+      }
+     ],
+     "key_facts": [
+      "海港松"
+     ],
+     "key_facts_hit": [
+      false
+     ]
+    },
+    {
+     "clip": "zh09",
+     "group": "zh",
+     "clip_seconds": 5.4,
+     "last_loud_end": 1796653682486.0999,
+     "play_start_t": 1796653683838.9,
+     "n1_ms": 1352.8,
+     "early_starts": 0,
+     "transcript": "我是高级产品经理。 向禅选副总裁汇报。",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653682487.405,
+      "t_start": 1796653682689.999,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653683828.106,
+      "t_ctrl_done": 1796653683828.115,
+      "ctrl_ok": true,
+      "t_gate": 1796653683828.1658,
+      "t_tts_start": 1796653683828.194,
+      "t_tts_first": 1796653683828.195,
+      "tts_cached": true,
+      "t_sent": 1796653683828.226
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653677768.7,
+       "detected_at": 1796653677808.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653679926.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653680446,
+       "detected_at": 1796653680486,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653680507.8,
+       "d": {
+        "type": "merged",
+        "t": 1796653680508.676
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653680507.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653680508.676
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653681123.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653682486.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653683827.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653683827.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653683838.9,
+       "rid": 20,
+       "last_loud_end": 1796653682486.0999,
+       "n1": 1352.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 20,
+        "transcript": "我是高级产品经理。 向禅选副总裁汇报。",
+        "text": "Where will you go and how long will you stay?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653682487.405,
+         "t_start": 1796653682689.999,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653683828.106,
+         "t_ctrl_done": 1796653683828.115,
+         "ctrl_ok": true,
+         "t_gate": 1796653683828.1658,
+         "t_tts_start": 1796653683828.194,
+         "t_tts_first": 1796653683828.195,
+         "tts_cached": true,
+         "t_sent": 1796653683828.226
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653687339.4,
+       "reason": "end",
+       "rid": 20
+      }
+     ],
+     "key_facts": [
+      "高级产品经理"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh10",
+     "group": "zh",
+     "clip_seconds": 6.65,
+     "last_loud_end": 1796653693526.0999,
+     "play_start_t": 1796653694751.8,
+     "n1_ms": 1225.7,
+     "early_starts": 0,
+     "transcript": "我三月十六号回成都。 四月有一个产品要上线。",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653693527.5159,
+      "t_start": 1796653693730.05,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653694741.1133,
+      "t_ctrl_done": 1796653694741.122,
+      "ctrl_ok": true,
+      "t_gate": 1796653694741.171,
+      "t_tts_start": 1796653694741.2368,
+      "t_tts_first": 1796653694741.239,
+      "tts_cached": true,
+      "t_sent": 1796653694741.2622
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653687688.7,
+       "detected_at": 1796653687728.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653690390.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653691006.0999,
+       "detected_at": 1796653691046.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653691067.8,
+       "d": {
+        "type": "merged",
+        "t": 1796653691068.7092
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653691067.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653691068.7092
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653691588.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653693526.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653694740.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653694740.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653694751.8,
+       "rid": 21,
+       "last_loud_end": 1796653693526.0999,
+       "n1": 1225.7001953125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 21,
+        "transcript": "我三月十六号回成都。 四月有一个产品要上线。",
+        "text": "Who invited you, and what does that company do?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653693527.5159,
+         "t_start": 1796653693730.05,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653694741.1133,
+         "t_ctrl_done": 1796653694741.122,
+         "ctrl_ok": true,
+         "t_gate": 1796653694741.171,
+         "t_tts_start": 1796653694741.2368,
+         "t_tts_first": 1796653694741.239,
+         "tts_cached": true,
+         "t_sent": 1796653694741.2622
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653698198.0999,
+       "reason": "end",
+       "rid": 21
+      }
+     ],
+     "key_facts": [
+      "3月16|三月十六"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix01",
+     "group": "mix",
+     "clip_seconds": 5.85,
+     "last_loud_end": 1796653704267.4,
+     "play_start_t": 1796653705527.0999,
+     "n1_ms": 1259.7,
+     "early_starts": 0,
+     "transcript": "我去。 参加。 Pacific Game Expo. 在西雅图",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653704268.7832,
+      "t_start": 1796653704471.6743,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653705518.368,
+      "t_ctrl_done": 1796653705518.377,
+      "ctrl_ok": true,
+      "t_gate": 1796653705518.455,
+      "t_tts_start": 1796653705518.494,
+      "t_tts_first": 1796653705518.496,
+      "tts_cached": true,
+      "t_sent": 1796653705518.5708
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653698590.2,
+       "detected_at": 1796653698630.2,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653699606.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653699607.435
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653700230.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653700592.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653700689.2,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653700690.082
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653700670.0999,
+       "detected_at": 1796653700710.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653701206.0999
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653701590.7,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653701591.49
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653701566.0999,
+       "detected_at": 1796653701606.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653701795.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653702698.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653702507.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653703086.0999,
+       "detected_at": 1796653703126.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653703148.0999,
+       "d": {
+        "type": "merged",
+        "t": 1796653703148.8252
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653703148.0999,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653703148.8252
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653703783.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653704267.4
+      },
+      {
+       "type": "usage",
+       "t": 1796653705517.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653705517.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653705527.0999,
+       "rid": 22,
+       "last_loud_end": 1796653704267.4,
+       "n1": 1259.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 22,
+        "transcript": "我去。 参加。 Pacific Game Expo. 在西雅图",
+        "text": "Who is paying for this trip?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653704268.7832,
+         "t_start": 1796653704471.6743,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653705518.368,
+         "t_ctrl_done": 1796653705518.377,
+         "ctrl_ok": true,
+         "t_gate": 1796653705518.455,
+         "t_tts_start": 1796653705518.494,
+         "t_tts_first": 1796653705518.496,
+         "tts_cached": true,
+         "t_sent": 1796653705518.5708
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653707979.5,
+       "reason": "end",
+       "rid": 22
+      }
+     ],
+     "key_facts": [
+      "pacific game expo"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix02",
+     "group": "mix",
+     "clip_seconds": 6.1,
+     "last_loud_end": 1796653713947.4,
+     "play_start_t": 1796653715157.4,
+     "n1_ms": 1210,
+     "early_starts": 0,
+     "transcript": "邀请方是 Northgate Publishing。 他们是我们的。 发行伙伴。",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653713948.731,
+      "t_start": 1796653714151.4182,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653715144.354,
+      "t_ctrl_done": 1796653715144.362,
+      "ctrl_ok": true,
+      "t_gate": 1796653715144.416,
+      "t_tts_start": 1796653715144.439,
+      "t_tts_first": 1796653715144.4402,
+      "tts_cached": true,
+      "t_sent": 1796653715144.475
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653708328.8,
+       "detected_at": 1796653708368.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653711067.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653711630.0999,
+       "detected_at": 1796653711670.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653711686.5,
+       "d": {
+        "type": "merged",
+        "t": 1796653711687.378
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653711686.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653711687.378
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653712343,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653712886.7,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653712887.496
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653714155.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653713947.4
+      },
+      {
+       "type": "usage",
+       "t": 1796653715143.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653715143.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653715157.4,
+       "rid": 23,
+       "last_loud_end": 1796653713947.4,
+       "n1": 1210,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 23,
+        "transcript": "邀请方是 Northgate Publishing。 他们是我们的。 发行伙伴。",
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653713948.731,
+         "t_start": 1796653714151.4182,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653715144.354,
+         "t_ctrl_done": 1796653715144.362,
+         "ctrl_ok": true,
+         "t_gate": 1796653715144.416,
+         "t_tts_start": 1796653715144.439,
+         "t_tts_first": 1796653715144.4402,
+         "tts_cached": true,
+         "t_sent": 1796653715144.475
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653719803.5,
+       "reason": "end",
+       "rid": 23
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix03",
+     "group": "mix",
+     "clip_seconds": 5.75,
+     "last_loud_end": 1796653725488.7,
+     "play_start_t": 1796653726704.5,
+     "n1_ms": 1215.8,
+     "early_starts": 0,
+     "transcript": "我在。 Starwave Interactive 索 Senior product manager.",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653725490.071,
+      "t_start": 1796653725708.719,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653726693.166,
+      "t_ctrl_done": 1796653726693.174,
+      "ctrl_ok": true,
+      "t_gate": 1796653726693.2412,
+      "t_tts_start": 1796653726693.27,
+      "t_tts_first": 1796653726693.271,
+      "tts_cached": true,
+      "t_sent": 1796653726693.299
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653720206,
+       "detected_at": 1796653720246,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653721009.2,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653721010.04
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653722014.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653722726.0999
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653723206.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653723207.346
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653723187.4,
+       "detected_at": 1796653723227.4,
+       "was_playing": false
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653723788,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653723788.765
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653724065.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653725089,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653725488.7
+      },
+      {
+       "type": "usage",
+       "t": 1796653726692.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653726692.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653726704.5,
+       "rid": 24,
+       "last_loud_end": 1796653725488.7,
+       "n1": 1215.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 24,
+        "transcript": "我在。 Starwave Interactive 索 Senior product manager.",
+        "text": "What will you do after you return to China?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653725490.071,
+         "t_start": 1796653725708.719,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653726693.166,
+         "t_ctrl_done": 1796653726693.174,
+         "ctrl_ok": true,
+         "t_gate": 1796653726693.2412,
+         "t_tts_start": 1796653726693.27,
+         "t_tts_first": 1796653726693.271,
+         "tts_cached": true,
+         "t_sent": 1796653726693.299
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653730256.8,
+       "reason": "end",
+       "rid": 24
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive",
+      "senior product manager"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "mix04",
+     "group": "mix",
+     "clip_seconds": 5.0,
+     "last_loud_end": 1796653735147.4,
+     "play_start_t": 1796653736361.7,
+     "n1_ms": 1214.3,
+     "early_starts": 0,
+     "transcript": "我住。 Harbor Pine Hotel. 离掌管很近。",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653735148.7888,
+      "t_start": 1796653735351.348,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653736350.819,
+      "t_ctrl_done": 1796653736350.829,
+      "ctrl_ok": true,
+      "t_gate": 1796653736350.891,
+      "t_tts_start": 1796653736350.914,
+      "t_tts_first": 1796653736350.915,
+      "tts_cached": true,
+      "t_sent": 1796653736350.9363
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653730627.4,
+       "detected_at": 1796653730667.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653731248.8
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653731708,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653731708.7659
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653731688.8,
+       "detected_at": 1796653731728.8,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653732465.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653733126.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653733710.2,
+       "detected_at": 1796653733750.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653733766.5999,
+       "d": {
+        "type": "merged",
+        "t": 1796653733767.4119
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653733766.5999,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653733767.4119
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653734322.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653735147.4
+      },
+      {
+       "type": "usage",
+       "t": 1796653736349.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653736349.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653736361.7,
+       "rid": 25,
+       "last_loud_end": 1796653735147.4,
+       "n1": 1214.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 25,
+        "transcript": "我住。 Harbor Pine Hotel. 离掌管很近。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653735148.7888,
+         "t_start": 1796653735351.348,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653736350.819,
+         "t_ctrl_done": 1796653736350.829,
+         "ctrl_ok": true,
+         "t_gate": 1796653736350.891,
+         "t_tts_start": 1796653736350.914,
+         "t_tts_first": 1796653736350.915,
+         "tts_cached": true,
+         "t_sent": 1796653736350.9363
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653739659.5,
+       "reason": "end",
+       "rid": 25
+      }
+     ],
+     "key_facts": [
+      "harbor pine|harbour pine"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix05",
+     "group": "mix",
+     "clip_seconds": 7.2,
+     "last_loud_end": 1796653745787.5,
+     "play_start_t": 1796653746980.2,
+     "n1_ms": 1192.7,
+     "early_starts": 0,
+     "transcript": "对方的联系人是 Daniel Mercer. 我们开过两次视频会议。",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653745788.721,
+      "t_start": 1796653745991.3542,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653746969.414,
+      "t_ctrl_done": 1796653746969.423,
+      "ctrl_ok": true,
+      "t_gate": 1796653746969.4878,
+      "t_tts_start": 1796653746969.513,
+      "t_tts_first": 1796653746969.514,
+      "tts_cached": true,
+      "t_sent": 1796653746969.575
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653740206.0999,
+       "detected_at": 1796653740246.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653741830.0999
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653742246.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653742247.452
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653742227.4,
+       "detected_at": 1796653742267.4,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653743121,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653743147.4
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653743628,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653743628.816
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653743608.8,
+       "detected_at": 1796653743648.8,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653744369.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653745787.5
+      },
+      {
+       "type": "usage",
+       "t": 1796653746968.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653746968.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653746980.2,
+       "rid": 26,
+       "last_loud_end": 1796653745787.5,
+       "n1": 1192.699951171875,
+       "clip_playing": true,
+       "meta": {
+        "type": "audio_start",
+        "rid": 26,
+        "transcript": "对方的联系人是 Daniel Mercer. 我们开过两次视频会议。",
+        "text": "Where will you go and how long will you stay?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653745788.721,
+         "t_start": 1796653745991.3542,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653746969.414,
+         "t_ctrl_done": 1796653746969.423,
+         "ctrl_ok": true,
+         "t_gate": 1796653746969.4878,
+         "t_tts_start": 1796653746969.513,
+         "t_tts_first": 1796653746969.514,
+         "tts_cached": true,
+         "t_sent": 1796653746969.575
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653750480.8,
+       "reason": "end",
+       "rid": 26
+      }
+     ],
+     "key_facts": [
+      "daniel mercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc01",
+     "group": "accent",
+     "clip_seconds": 5.35,
+     "last_loud_end": 1796653755926.0999,
+     "play_start_t": 1796653757219.5,
+     "n1_ms": 1293.4,
+     "early_starts": 0,
+     "transcript": "I go to Seattle. For the Pacific game expo. For seven days.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653755927.436,
+      "t_start": 1796653756130.07,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653757208.812,
+      "t_ctrl_done": 1796653757208.8198,
+      "ctrl_ok": true,
+      "t_gate": 1796653757208.8662,
+      "t_tts_start": 1796653757208.9028,
+      "t_tts_first": 1796653757208.904,
+      "tts_cached": true,
+      "t_sent": 1796653757208.9421
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653750830.0999,
+       "detected_at": 1796653750870.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653752368.8
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653752790.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653752791.451
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653752766.0999,
+       "detected_at": 1796653752806.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653753692,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653754310.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653754846.0999,
+       "detected_at": 1796653754886.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653754907.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653754908.793
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653754907.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653754908.793
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653755544.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653755926.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653757207.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653757207.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653757219.5,
+       "rid": 27,
+       "last_loud_end": 1796653755926.0999,
+       "n1": 1293.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 27,
+        "transcript": "I go to Seattle. For the Pacific game expo. For seven days.",
+        "text": "Who invited you, and what does that company do?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653755927.436,
+         "t_start": 1796653756130.07,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653757208.812,
+         "t_ctrl_done": 1796653757208.8198,
+         "ctrl_ok": true,
+         "t_gate": 1796653757208.8662,
+         "t_tts_start": 1796653757208.9028,
+         "t_tts_first": 1796653757208.904,
+         "tts_cached": true,
+         "t_sent": 1796653757208.9421
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653760667.7,
+       "reason": "end",
+       "rid": 27
+      }
+     ],
+     "key_facts": [
+      "pacific game expo",
+      "seven days|7 days"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "acc02",
+     "group": "accent",
+     "clip_seconds": 4.35,
+     "last_loud_end": 1796653765126.0999,
+     "play_start_t": 1796653766371,
+     "n1_ms": 1244.9,
+     "early_starts": 0,
+     "transcript": "Northgate Publishing invited us. They are a game publisher.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653765127.431,
+      "t_start": 1796653765330.158,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653766362.352,
+      "t_ctrl_done": 1796653766362.362,
+      "ctrl_ok": true,
+      "t_gate": 1796653766362.456,
+      "t_tts_start": 1796653766362.487,
+      "t_tts_first": 1796653766362.488,
+      "tts_cached": true,
+      "t_sent": 1796653766362.523
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653761027.4,
+       "detected_at": 1796653761067.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653763206.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653763870.2,
+       "detected_at": 1796653763910.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653763926.7,
+       "d": {
+        "type": "merged",
+        "t": 1796653763927.4768
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653763926.7,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653763927.4768
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653764395.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653765126.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653766361.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653766361.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653766371,
+       "rid": 28,
+       "last_loud_end": 1796653765126.0999,
+       "n1": 1244.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 28,
+        "transcript": "Northgate Publishing invited us. They are a game publisher.",
+        "text": "Who is paying for this trip?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653765127.431,
+         "t_start": 1796653765330.158,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653766362.352,
+         "t_ctrl_done": 1796653766362.362,
+         "ctrl_ok": true,
+         "t_gate": 1796653766362.456,
+         "t_tts_start": 1796653766362.487,
+         "t_tts_first": 1796653766362.488,
+         "tts_cached": true,
+         "t_sent": 1796653766362.523
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653768822.2,
+       "reason": "end",
+       "rid": 28
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc03",
+     "group": "accent",
+     "clip_seconds": 6.2,
+     "last_loud_end": 1796653774646.0999,
+     "play_start_t": 1796653776612.4,
+     "n1_ms": 1966.3,
+     "early_starts": 0,
+     "transcript": "The company pays The budget is four thousand eight hundred dollars.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653774647.465,
+      "t_start": 1796653774850.0723,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653776599.2708,
+      "t_ctrl_done": 1796653776599.282,
+      "ctrl_ok": true,
+      "t_gate": 1796653776599.355,
+      "t_tts_start": 1796653776599.405,
+      "t_tts_first": 1796653776599.4072,
+      "tts_cached": true,
+      "t_sent": 1796653776599.44
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653769230.2,
+       "detected_at": 1796653769270.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653770646.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653771310.0999,
+       "detected_at": 1796653771350.0999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653771366.5999,
+       "d": {
+        "type": "merged",
+        "t": 1796653771367.46
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653771366.5999,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653771367.46
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653771840.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653774529.4,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653774530.163
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653774646.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796653775540.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653776598.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 1
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653776598.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653776612.4,
+       "rid": 29,
+       "last_loud_end": 1796653774646.0999,
+       "n1": 1966.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 29,
+        "transcript": "The company pays The budget is four thousand eight hundred dollars.",
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653774647.465,
+         "t_start": 1796653774850.0723,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653776599.2708,
+         "t_ctrl_done": 1796653776599.282,
+         "ctrl_ok": true,
+         "t_gate": 1796653776599.355,
+         "t_tts_start": 1796653776599.405,
+         "t_tts_first": 1796653776599.4072,
+         "tts_cached": true,
+         "t_sent": 1796653776599.44
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653781259.5,
+       "reason": "end",
+       "rid": 29
+      }
+     ],
+     "key_facts": [
+      "4800|four thousand eight hundred"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc04",
+     "group": "accent",
+     "clip_seconds": 5.15,
+     "last_loud_end": 1796653786107.5,
+     "play_start_t": 1796653787408.5999,
+     "n1_ms": 1301.1,
+     "early_starts": 0,
+     "transcript": "I joined Starwave Interactive. In April 2021,",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653786108.783,
+      "t_start": 1796653786311.437,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653787397.5051,
+      "t_ctrl_done": 1796653787397.514,
+      "ctrl_ok": true,
+      "t_gate": 1796653787397.564,
+      "t_tts_start": 1796653787397.5898,
+      "t_tts_first": 1796653787397.591,
+      "tts_cached": true,
+      "t_sent": 1796653787397.617
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653781667.5,
+       "detected_at": 1796653781707.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653784070.2
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653784507.9,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653784508.7559
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653784488.7,
+       "detected_at": 1796653784528.7,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796653785281.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653786107.5
+      },
+      {
+       "type": "usage",
+       "t": 1796653787396.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653787396.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653787408.5999,
+       "rid": 30,
+       "last_loud_end": 1796653786107.5,
+       "n1": 1301.099853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 30,
+        "transcript": "I joined Starwave Interactive. In April 2021,",
+        "text": "What will you do after you return to China?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653786108.783,
+         "t_start": 1796653786311.437,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653787397.5051,
+         "t_ctrl_done": 1796653787397.514,
+         "ctrl_ok": true,
+         "t_gate": 1796653787397.564,
+         "t_tts_start": 1796653787397.5898,
+         "t_tts_first": 1796653787397.591,
+         "tts_cached": true,
+         "t_sent": 1796653787397.617
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653790960.9,
+       "reason": "end",
+       "rid": 30
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive",
+      "april 2021|april twenty twenty-one|april twenty twenty one"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "acc05",
+     "group": "accent",
+     "clip_seconds": 5.1,
+     "last_loud_end": 1796653796086.2,
+     "play_start_t": 1796653797487.7,
+     "n1_ms": 1401.5,
+     "early_starts": 0,
+     "transcript": "I come back on March sixteenth. My daughter Is in Chengdu.",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_last_loud": 1796653796087.56,
+      "t_start": 1796653796290.169,
+      "silence_ms": 500,
+      "eager_ms": 200,
+      "t_asr_done": 1796653797476.749,
+      "t_ctrl_done": 1796653797476.761,
+      "ctrl_ok": true,
+      "t_gate": 1796653797476.845,
+      "t_tts_start": 1796653797476.882,
+      "t_tts_first": 1796653797476.8838,
+      "tts_cached": true,
+      "t_sent": 1796653797476.959
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796653791288.9,
+       "detected_at": 1796653791328.9,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653793408.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796653794206.2,
+       "detected_at": 1796653794246.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796653794267.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653794268.8489
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653794268,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653794268.8489
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653794616.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "eager_cancelled",
+       "t": 1796653795270.5999,
+       "d": {
+        "type": "eager_cancelled",
+        "t": 1796653795271.4722
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653796103.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796653796086.2
+      },
+      {
+       "type": "usage",
+       "t": 1796653797475.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653797475.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796653797487.7,
+       "rid": 31,
+       "last_loud_end": 1796653796086.2,
+       "n1": 1401.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 31,
+        "transcript": "I come back on March sixteenth. My daughter Is in Chengdu.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "next",
+        "timings": {
+         "t_last_loud": 1796653796087.56,
+         "t_start": 1796653796290.169,
+         "silence_ms": 500,
+         "eager_ms": 200,
+         "t_asr_done": 1796653797476.749,
+         "t_ctrl_done": 1796653797476.761,
+         "ctrl_ok": true,
+         "t_gate": 1796653797476.845,
+         "t_tts_start": 1796653797476.882,
+         "t_tts_first": 1796653797476.8838,
+         "tts_cached": true,
+         "t_sent": 1796653797476.959
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796653800784.8,
+       "reason": "end",
+       "rid": 31
+      }
+     ],
+     "key_facts": [
+      "march 16|march sixteenth",
+      "chengdu"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    }
+   ],
+   "session_events": [
+    {
+     "type": "upstream",
+     "t": 1796653494355.0999,
+     "d": {
+      "type": "upstream",
+      "what": "asr_connected",
+      "ms": 989
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653495768.9,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 19,
+       "output_tokens": 66,
+       "total_tokens": 85
+      },
+      "chars": 28
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653495830.9,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 23,
+       "output_tokens": 92,
+       "total_tokens": 115
+      },
+      "chars": 47
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653495875.9,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 23,
+       "output_tokens": 93,
+       "total_tokens": 116
+      },
+      "chars": 45
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653495876.3,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 22,
+       "output_tokens": 93,
+       "total_tokens": 115
+      },
+      "chars": 43
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653495947.0999,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 26,
+       "output_tokens": 119,
+       "total_tokens": 145
+      },
+      "chars": 67
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653496008,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 90,
+       "total_tokens": 114
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "ready",
+     "t": 1796653496008.4,
+     "connect_ms": 2644.300048828125,
+     "resumed": false,
+     "history_len": 1
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653501889.2,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653501888.9448
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653502727.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653503670.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653503670.33
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653504501.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653505922.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653505922.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653512086.5,
+     "d": {
+      "type": "merged",
+      "t": 1796653512086.2542
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653512086.5999,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653512086.2542
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653512604.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653514766.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653514766.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653520129.2,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653520128.9768
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653520867.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653522230.5,
+     "d": {
+      "type": "merged",
+      "t": 1796653522230.304
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653522230.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653522230.304
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653522815.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653524951,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653524951.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653530747.8,
+     "d": {
+      "type": "merged",
+      "t": 1796653530747.981
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653530747.8,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653530747.981
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653531383.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653533475.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653533475.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653539792.0999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653539789.742
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653540589.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653541969.2,
+     "d": {
+      "type": "merged",
+      "t": 1796653541969.6729
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653541969.2,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653541969.6729
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653542461.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653544099.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653544099.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653548886.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653548887.0989
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653549939.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653550129.0999,
+     "d": {
+      "type": "merged",
+      "t": 1796653550129.823
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653550129.2,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653550129.823
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653551110.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653551766.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653551767.242
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653552586.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653554280,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653554280,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653560006.9,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653560007.4739
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653560965.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653562878.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653562878.3,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653569947.9,
+     "d": {
+      "type": "merged",
+      "t": 1796653569948.638
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653569947.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653569948.638
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653570861.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653572319.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653572319.3,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653578486.5,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653578487.262
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653579225.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653581727.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653581727.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653585249.3,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653585250.034
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653586166.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653586167.295
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653586248.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653587500.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653588049.2,
+     "d": {
+      "type": "merged",
+      "t": 1796653588049.944
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653588049.2,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653588049.944
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653588868.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653589366.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653589367.3652
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653590507.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653591597.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653591597.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653598427.9,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653598428.681
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653599430.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653601761.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653601761.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653608347.9,
+     "d": {
+      "type": "merged",
+      "t": 1796653608348.653
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653608347.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653608348.653
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653608736.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653610929.3,
+     "d": {
+      "type": "merged",
+      "t": 1796653610930.021
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653610929.3,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653610930.021
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653611434.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653611670.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653611671.345
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653612606.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653613776.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653613776.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653618988,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653618988.686
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653619806.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653621606.5999,
+     "d": {
+      "type": "merged",
+      "t": 1796653621607.432
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653621606.5999,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653621607.432
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653622080.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653622630.5,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653622631.3237
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653623528.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653624806.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653624806.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653630668,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653630668.724
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653631529.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653632827.9,
+     "d": {
+      "type": "merged",
+      "t": 1796653632828.6982
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653632827.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653632828.6982
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653633311.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653635278,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653635278.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653640689.3,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653640690.0781
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653641425.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653642209.0999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653642209.9631
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653643076.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653643670.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653643671.4082
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653644539.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653645900.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653645900.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653650289.4,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653650290.167
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653651217,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653651766.7,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653651767.4749
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653652740.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653654284.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653654284.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653661688.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653661688.438
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653662590.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653664218.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653664218.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653668966.7,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653668967.4749
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653669711,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653671569.3,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653671570.001
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653672485.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653674121.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653674121.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653680507.8,
+     "d": {
+      "type": "merged",
+      "t": 1796653680508.676
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653680507.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653680508.676
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653681123.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653683827.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653683827.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653691067.8,
+     "d": {
+      "type": "merged",
+      "t": 1796653691068.7092
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653691067.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653691068.7092
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653691588.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653694740.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653694740.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653699606.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653699607.435
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653700592.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653700689.2,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653700690.082
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653701590.7,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653701591.49
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653701795.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653702698.9,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653703148.0999,
+     "d": {
+      "type": "merged",
+      "t": 1796653703148.8252
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653703148.0999,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653703148.8252
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653703783.0999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653705517.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653705517.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653711686.5,
+     "d": {
+      "type": "merged",
+      "t": 1796653711687.378
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653711686.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653711687.378
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653712343,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653712886.7,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653712887.496
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653714155.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653715143.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653715143.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653721009.2,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653721010.04
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653722014.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653723206.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653723207.346
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653723788,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653723788.765
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653724065.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653725089,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653726692.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653726692.3,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653731708,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653731708.7659
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653732465.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653733766.5999,
+     "d": {
+      "type": "merged",
+      "t": 1796653733767.4119
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653733766.5999,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653733767.4119
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653734322.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653736349.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653736349.9,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653742246.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653742247.452
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653743121,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653743628,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653743628.816
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653744369.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653746968.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653746968.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653752790.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653752791.451
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653753692,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653754907.9,
+     "d": {
+      "type": "merged",
+      "t": 1796653754908.793
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653754907.9,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653754908.793
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653755544.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653757207.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653757207.9,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653763926.7,
+     "d": {
+      "type": "merged",
+      "t": 1796653763927.4768
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653763926.7,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653763927.4768
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653764395.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653766361.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653766361.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653771366.5999,
+     "d": {
+      "type": "merged",
+      "t": 1796653771367.46
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653771366.5999,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653771367.46
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653771840.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653774529.4,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653774530.163
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653775540.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653776598.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 1
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653776598.3,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653784507.9,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653784508.7559
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653785281.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653787396.5,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653787396.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796653794267.9,
+     "d": {
+      "type": "merged",
+      "t": 1796653794268.8489
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796653794268,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796653794268.8489
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653794616.4,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 3
+      }
+     }
+    },
+    {
+     "type": "eager_cancelled",
+     "t": 1796653795270.5999,
+     "d": {
+      "type": "eager_cancelled",
+      "t": 1796653795271.4722
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653796103.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653797475.5999,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796653797475.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    }
+   ],
+   "summary": {
+    "n1_ms": {
+     "n": 30,
+     "median": 1256,
+     "p95": 1701,
+     "max": 1966,
+     "min": 1179
+    },
+    "no_response": 0,
+    "early_starts": 0
+   }
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   50.4,
+   19.1,
+   20.1,
+   20.4,
+   20.1
+  ],
+  "median_ms": 20.1
+ },
+ "finished": "2026-12-07 22:30:01 +0800"
+}

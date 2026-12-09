@@ -1,0 +1,129 @@
+# 假个案 A（陈明远）的中文仿真剧本：每道题都答得清楚，并且与事实底稿一致。内容全部编造。
+#
+# 用来验收评估报告"不乱挑毛病"：这场面试的报告结论不应是"需要重点辅导"，不应凭空报出不一致。
+# 回答里的事实都出自 evals/fixtures/case-a-complete/ 的材料（见 fixtures/README.md"个案 A"）。
+
+mode = "simulation"
+language = "zh"
+default_reply = "是的，就是这样。"
+
+[[answers]]
+category = "purpose"
+match = ["负责", "本人", "具体做", "哪些事", "角色", "为什么需要你", "为什么派", "每天"]
+note = "如实"
+replies = [
+  "3 月 15 日到 19 日参加太平洋游戏开发者峰会，3 月 20 日去 Northgate Interactive 在圣马特奥的办公室，商谈海外发行合作。我是海外市场经理，负责北美市场的推广和发行商对接，所以由我去。",
+  "我在美期间不受雇于美方，也不从美方领取报酬，工资仍由我们公司在国内发放。",
+]
+
+[[answers]]
+category = "purpose"
+match = ["展会", "会议", "峰会", "参加的是"]
+note = "如实"
+replies = ["是 Pacific Game Developers Summit 2027，太平洋游戏开发者峰会，3 月 15 日到 19 日在旧金山举行。"]
+
+[[answers]]
+category = "purpose"
+note = "如实"
+replies = [
+  "去旧金山参加太平洋游戏开发者峰会，会后拜访合作方 Northgate Interactive，商谈海外发行合作。",
+  "峰会是 3 月 15 日到 19 日，3 月 20 日拜访 Northgate Interactive 在圣马特奥的办公室。",
+]
+
+[[answers]]
+category = "itinerary"
+match = ["多久", "多长", "几天", "待", "停留", "哪天", "回程", "出发"]
+note = "如实"
+replies = [
+  "一共 8 天，3 月 14 日出发，3 月 21 日回国。",
+  "回程是 3 月 21 日，从旧金山飞回深圳。",
+]
+
+[[answers]]
+category = "itinerary"
+match = ["住"]
+note = "如实"
+replies = ["住旧金山的 Harborview Business Hotel，3 月 14 日到 21 日，一共 7 晚。"]
+
+[[answers]]
+category = "itinerary"
+note = "如实"
+replies = ["去旧金山参加峰会，其中 3 月 20 日到圣马特奥拜访 Northgate Interactive 的办公室。"]
+
+[[answers]]
+category = "counterpart"
+note = "如实"
+replies = [
+  "是 Northgate Interactive 邀请的，联系人是他们的合作副总裁 Daniel Whitmore。",
+  "他们是我们公司的合作方，这次去商谈海外发行合作。",
+]
+
+[[answers]]
+category = "expense"
+note = "如实"
+replies = [
+  "全部费用由我们公司承担，包括往返机票、住宿和会议注册费。",
+  "不会。我不从美方领取任何报酬，工资由我们公司在国内发。",
+]
+
+[[answers]]
+category = "work"
+match = ["多久", "入职", "哪一年"]
+note = "如实"
+replies = ["2019 年 7 月 1 日入职的，到现在七年多了。"]
+
+[[answers]]
+category = "work"
+match = ["负责", "平时"]
+note = "如实"
+replies = ["负责公司游戏产品在北美和东南亚市场的推广、渠道合作和发行商对接。"]
+
+[[answers]]
+category = "work"
+match = ["收入", "工资"]
+note = "如实"
+replies = ["税前月收入 32,000 元人民币。"]
+
+[[answers]]
+category = "work"
+note = "如实"
+replies = [
+  "我在深圳星屿互动科技有限公司海外市场部，职位是海外市场经理。",
+  "2019 年 7 月入职，负责北美和东南亚市场的推广和发行商对接。",
+]
+
+[[answers]]
+category = "background"
+match = ["亲属", "亲戚"]
+note = "如实"
+replies = ["没有，我在美国没有亲属。"]
+
+[[answers]]
+category = "background"
+match = ["结婚", "婚姻", "家人"]
+note = "如实"
+replies = ["我已婚，妻子叫许静怡，我们家在深圳南山区。"]
+
+[[answers]]
+category = "background"
+note = "如实"
+replies = ["本科，华南理工大学市场营销专业，2010 年毕业。"]
+
+[[answers]]
+category = "travel_history"
+match = ["拒", "申请过", "签证"]
+note = "如实"
+replies = ["没有申请过美国签证，这是第一次，也没有被拒签过。"]
+
+[[answers]]
+category = "travel_history"
+note = "如实"
+replies = ["去过日本、新加坡和德国。没有去过美国。"]
+
+[[answers]]
+category = "return_ties"
+note = "如实"
+replies = [
+  "3 月 21 日回国，回深圳继续做海外市场经理的工作。我妻子和家都在深圳。",
+  "没有这个打算。会议和拜访结束后就按期回国，继续在公司担任原职务。",
+]

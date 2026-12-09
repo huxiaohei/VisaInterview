@@ -1,0 +1,3731 @@
+{
+ "说明": "控制层替身单独耗时；每个 run 是一次运行",
+ "runs": [
+  {
+   "time": "2026-12-07 19:11:33",
+   "n_histories": 20,
+   "models": {
+    "claude-haiku-5-5": {
+     "median_ms": 2125.5,
+     "max_ms": 3618,
+     "min_ms": 820,
+     "failed": 9,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1011,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 929,
+        "completion_tokens": 38,
+        "total_tokens": 967,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go during your trip, and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 3122,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 979,
+        "completion_tokens": 150,
+        "total_tokens": 1129,
+        "completion_tokens_details": {
+         "reasoning_tokens": 113
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who invited you to the expo, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 2773,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 3014,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 1398,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 104,
+        "total_tokens": 1215,
+        "completion_tokens_details": {
+         "reasoning_tokens": 74
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1128,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1152,
+        "completion_tokens": 107,
+        "total_tokens": 1259,
+        "completion_tokens_details": {
+         "reasoning_tokens": 79
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. That concludes the interview.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1478,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 914,
+        "completion_tokens": 104,
+        "total_tokens": 1018,
+        "completion_tokens_details": {
+         "reasoning_tokens": 64
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you be more specific about the business activities you plan to do during your trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 1263,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 965,
+        "completion_tokens": 109,
+        "total_tokens": 1074,
+        "completion_tokens_details": {
+         "reasoning_tokens": 60
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "You mentioned two months. Could you confirm your exact travel dates and how long you plan to stay?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 1195,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1013,
+        "completion_tokens": 123,
+        "total_tokens": 1136,
+        "completion_tokens_details": {
+         "reasoning_tokens": 80
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you tell me the name of the company that extended the invitation, and what that company does?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 1472,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1057,
+        "completion_tokens": 146,
+        "total_tokens": 1203,
+        "completion_tokens_details": {
+         "reasoning_tokens": 109
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please clarify who will cover the costs of this trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 3618,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 3052,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 820,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 937,
+        "completion_tokens": 20,
+        "total_tokens": 957,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you.",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 3147,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 1138,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 935,
+        "completion_tokens": 134,
+        "total_tokens": 1069,
+        "completion_tokens_details": {
+         "reasoning_tokens": 104
+        },
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 3513,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "Could you say that again, please?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 958,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 885,
+        "completion_tokens": 39,
+        "total_tokens": 924,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Good morning. Please tell me the purpose of your trip to the United States.",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 2808,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "请再说一遍。",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 3005,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "请再说一遍。",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 3020,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "请再说一遍。",
+        "action": "follow_up"
+       }
+      }
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "median_ms": 1008.0,
+     "max_ms": 2004,
+     "min_ms": 764,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1162,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 21,
+        "total_tokens": 667,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 2004,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 678,
+        "completion_tokens": 26,
+        "total_tokens": 704,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 954,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 708,
+        "completion_tokens": 17,
+        "total_tokens": 725,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 822,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 733,
+        "completion_tokens": 24,
+        "total_tokens": 757,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 1027,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 769,
+        "completion_tokens": 20,
+        "total_tokens": 789,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1026,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 800,
+        "completion_tokens": 20,
+        "total_tokens": 820,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Have a safe trip.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1011,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 640,
+        "completion_tokens": 28,
+        "total_tokens": 668,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please be more specific about those business activities?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 764,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 673,
+        "completion_tokens": 27,
+        "total_tokens": 700,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "The dates on your application show seven days. Could you clarify your stay?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 950,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 703,
+        "completion_tokens": 26,
+        "total_tokens": 729,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify your relationship with the person or company that invited you?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 1005,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 24,
+        "total_tokens": 754,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify who will cover the costs for your trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 1057,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 28,
+        "total_tokens": 787,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you specify the exact month and year you joined?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 1086,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 794,
+        "completion_tokens": 19,
+        "total_tokens": 813,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please answer in English?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 1747,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 24,
+        "total_tokens": 681,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 1026,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 29,
+        "total_tokens": 685,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 922,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 20,
+        "total_tokens": 676,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 879,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 27,
+        "total_tokens": 679,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 1097,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 22,
+        "total_tokens": 640,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 960,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 691,
+        "completion_tokens": 21,
+        "total_tokens": 712,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "是谁邀请您的，这家公司是做什么的？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 899,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 21,
+        "total_tokens": 780,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请问这次旅行的费用由谁承担？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 954,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 796,
+        "completion_tokens": 21,
+        "total_tokens": 817,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "您好，您回国后有什么安排？",
+        "action": "next"
+       }
+      }
+     ]
+    },
+    "gpt-5.4-mini": {
+     "median_ms": 1056.0,
+     "max_ms": 1434,
+     "min_ms": 966,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1086,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 23,
+        "total_tokens": 625,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Where will you go, and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 1121,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 634,
+        "completion_tokens": 22,
+        "total_tokens": 656,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 1047,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 663,
+        "completion_tokens": 25,
+        "total_tokens": 688,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What does Northgate Publishing do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 1164,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 687,
+        "completion_tokens": 31,
+        "total_tokens": 718,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 970,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 719,
+        "completion_tokens": 21,
+        "total_tokens": 740,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "end"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1163,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 750,
+        "completion_tokens": 17,
+        "total_tokens": 767,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. That is all.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1002,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 26,
+        "total_tokens": 624,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What business activities will you do there?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 1176,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 628,
+        "completion_tokens": 21,
+        "total_tokens": 649,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Please confirm your destination and exact length of stay.",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 1049,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 658,
+        "completion_tokens": 23,
+        "total_tokens": 681,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 974,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 685,
+        "completion_tokens": 25,
+        "total_tokens": 710,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 1063,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 712,
+        "completion_tokens": 26,
+        "total_tokens": 738,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "When did you join Starwave Interactive, and what is your position?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 981,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 743,
+        "completion_tokens": 24,
+        "total_tokens": 767,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Can you clarify what you will do after returning to China?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 1105,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 616,
+        "completion_tokens": 25,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 976,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 24,
+        "total_tokens": 639,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 966,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 31,
+        "total_tokens": 646,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 1071,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 611,
+        "completion_tokens": 24,
+        "total_tokens": 635,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 1434,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 575,
+        "completion_tokens": 23,
+        "total_tokens": 598,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 1002,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 653,
+        "completion_tokens": 23,
+        "total_tokens": 676,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "谁邀请了您，对方公司是做什么的？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 1348,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 723,
+        "completion_tokens": 22,
+        "total_tokens": 745,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请说明你的职位以及在公司工作了多久。",
+        "action": "next"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 999,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 761,
+        "completion_tokens": 18,
+        "total_tokens": 779,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "你回来中国后做什么？",
+        "action": "next"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "time": "2026-12-07 19:13:30",
+   "n_histories": 20,
+   "models": {
+    "claude-haiku-5-5": {
+     "median_ms": 1152.5,
+     "max_ms": 3179,
+     "min_ms": 749,
+     "failed": 1,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1022,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 928,
+        "completion_tokens": 37,
+        "total_tokens": 965,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you tell me more about what you will be doing at the expo?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 962,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 978,
+        "completion_tokens": 28,
+        "total_tokens": 1006,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 842,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1023,
+        "completion_tokens": 25,
+        "total_tokens": 1048,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 749,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1062,
+        "completion_tokens": 31,
+        "total_tokens": 1093,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position, and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 1154,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1110,
+        "completion_tokens": 30,
+        "total_tokens": 1140,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1740,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1151,
+        "completion_tokens": 150,
+        "total_tokens": 1301,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Could you tell me a little more about what you will do at the expo?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1714,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 913,
+        "completion_tokens": 40,
+        "total_tokens": 953,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you be more specific about the business activities you plan to do during your trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 1075,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 964,
+        "completion_tokens": 51,
+        "total_tokens": 1015,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Your fact sheet indicates a different length of stay. Could you clarify the exact dates of your trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 1546,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1012,
+        "completion_tokens": 39,
+        "total_tokens": 1051,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Can you tell me the name of the company that invited you, and what it does?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 1094,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1056,
+        "completion_tokens": 37,
+        "total_tokens": 1093,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please answer in English? Who is paying for this trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 954,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1095,
+        "completion_tokens": 49,
+        "total_tokens": 1144,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please answer in English? What is your position, and how long have you worked at Starwave Interactive?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 1198,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1141,
+        "completion_tokens": 57,
+        "total_tokens": 1198,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify what you mean by that? Your fact sheet indicates a return to Chengdu, not San Francisco.",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 1618,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 936,
+        "completion_tokens": 33,
+        "total_tokens": 969,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 885,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 934,
+        "completion_tokens": 20,
+        "total_tokens": 954,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you.",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 1151,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 934,
+        "completion_tokens": 30,
+        "total_tokens": 964,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 1215,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 931,
+        "completion_tokens": 35,
+        "total_tokens": 966,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 967,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 884,
+        "completion_tokens": 36,
+        "total_tokens": 920,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Good morning. What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 1279,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 996,
+        "completion_tokens": 57,
+        "total_tokens": 1053,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "您刚才的回答与上一个问题相同，请您具体说明在美国的住宿地点以及停留的天数。",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 3179,
+       "ok": false,
+       "usage": null,
+       "decision": {
+        "text": "请再说一遍。",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 1596,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 1146,
+        "completion_tokens": 150,
+        "total_tokens": 1296,
+        "claude_cache_tokens_details": {
+         "cache_creation_input_tokens": 0,
+         "cache_read_input_tokens": 0,
+         "cache_write_5_minutes_input_tokens": 0,
+         "cache_write_1_hour_input_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请问您在公司担任什么职位？在那里工作多长时间了？",
+        "action": "next"
+       }
+      }
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "median_ms": 926.0,
+     "max_ms": 1661,
+     "min_ms": 829,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 847,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 21,
+        "total_tokens": 667,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 908,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 678,
+        "completion_tokens": 26,
+        "total_tokens": 704,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 864,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 708,
+        "completion_tokens": 17,
+        "total_tokens": 725,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 936,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 733,
+        "completion_tokens": 24,
+        "total_tokens": 757,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 1450,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 769,
+        "completion_tokens": 20,
+        "total_tokens": 789,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 917,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 800,
+        "completion_tokens": 20,
+        "total_tokens": 820,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Have a safe trip.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 998,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 640,
+        "completion_tokens": 22,
+        "total_tokens": 662,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you be more specific about those business activities?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 925,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 673,
+        "completion_tokens": 28,
+        "total_tokens": 701,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "The fact sheet says seven days. Could you clarify your exact length of stay?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 842,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 703,
+        "completion_tokens": 26,
+        "total_tokens": 729,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Is your friend associated with Northgate Publishing?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 894,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 23,
+        "total_tokens": 753,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify who is paying for your trip expenses?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 1483,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 25,
+        "total_tokens": 784,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify the exact month and year you joined the company?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 1340,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 794,
+        "completion_tokens": 19,
+        "total_tokens": 813,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please answer in English?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 997,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 29,
+        "total_tokens": 686,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 843,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 24,
+        "total_tokens": 680,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 829,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 20,
+        "total_tokens": 676,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 942,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 27,
+        "total_tokens": 679,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 872,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 22,
+        "total_tokens": 640,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 927,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 691,
+        "completion_tokens": 21,
+        "total_tokens": 712,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "是谁邀请您的？这家公司是做什么的？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 1661,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 22,
+        "total_tokens": 781,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "谁来支付您这次旅行的费用？",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 962,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 796,
+        "completion_tokens": 21,
+        "total_tokens": 817,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "您好，您回国后要做什么？",
+        "action": "next"
+       }
+      }
+     ]
+    },
+    "gpt-5.4-mini": {
+     "median_ms": 1047.5,
+     "max_ms": 1548,
+     "min_ms": 815,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1167,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 28,
+        "total_tokens": 630,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 815,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 634,
+        "completion_tokens": 28,
+        "total_tokens": 662,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 1117,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 663,
+        "completion_tokens": 19,
+        "total_tokens": 682,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What does Northgate Publishing do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 1439,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 687,
+        "completion_tokens": 24,
+        "total_tokens": 711,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position, and how long have you worked there?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 991,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 719,
+        "completion_tokens": 27,
+        "total_tokens": 746,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "end"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1050,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 750,
+        "completion_tokens": 18,
+        "total_tokens": 768,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Your interview is complete.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1062,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 26,
+        "total_tokens": 624,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What business activities will you do there?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 1103,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 628,
+        "completion_tokens": 27,
+        "total_tokens": 655,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Please confirm your destination and exact length of stay.",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 882,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 658,
+        "completion_tokens": 23,
+        "total_tokens": 681,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 1021,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 685,
+        "completion_tokens": 25,
+        "total_tokens": 710,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 884,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 712,
+        "completion_tokens": 25,
+        "total_tokens": 737,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "When did you start working there, and what is your position?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 963,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 743,
+        "completion_tokens": 22,
+        "total_tokens": 765,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 943,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 616,
+        "completion_tokens": 25,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 987,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 26,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is the purpose of your trip to the United States?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 1045,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 34,
+        "total_tokens": 649,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 1253,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 611,
+        "completion_tokens": 28,
+        "total_tokens": 639,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 1007,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 575,
+        "completion_tokens": 23,
+        "total_tokens": 598,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 1548,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 653,
+        "completion_tokens": 24,
+        "total_tokens": 677,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请说明是谁邀请您，以及那家公司是做什么的？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 1105,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 723,
+        "completion_tokens": 22,
+        "total_tokens": 745,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请说明您的职位以及在公司工作了多久。",
+        "action": "next"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 1128,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 761,
+        "completion_tokens": 19,
+        "total_tokens": 780,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "你回国后准备做什么？",
+        "action": "next"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "time": "2026-12-07 22:05:54",
+   "n_histories": 20,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "median_ms": 1081.0,
+     "max_ms": 1573,
+     "min_ms": 790,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1097,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 21,
+        "total_tokens": 667,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 1072,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 678,
+        "completion_tokens": 21,
+        "total_tokens": 699,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 1205,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 708,
+        "completion_tokens": 17,
+        "total_tokens": 725,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 1316,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 733,
+        "completion_tokens": 29,
+        "total_tokens": 762,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 1066,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 769,
+        "completion_tokens": 25,
+        "total_tokens": 794,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 1573,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 800,
+        "completion_tokens": 17,
+        "total_tokens": 817,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Have a safe trip to Seattle.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1061,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 640,
+        "completion_tokens": 28,
+        "total_tokens": 668,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please be more specific about those business activities?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 918,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 673,
+        "completion_tokens": 31,
+        "total_tokens": 704,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "The fact sheet states you are staying for seven days. Please clarify your exact length of stay.",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 1057,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 703,
+        "completion_tokens": 25,
+        "total_tokens": 728,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify your relationship with them and what company they represent?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 1234,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 29,
+        "total_tokens": 759,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you clarify who is covering the expenses for your trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 1081,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 27,
+        "total_tokens": 786,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you specify the month and year you joined?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 1210,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 794,
+        "completion_tokens": 29,
+        "total_tokens": 823,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Could you please answer in English? What will you do after you return to China?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 1244,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 24,
+        "total_tokens": 681,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 1014,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 24,
+        "total_tokens": 680,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 1012,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 656,
+        "completion_tokens": 20,
+        "total_tokens": 676,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Who is paying for this trip?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 1083,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 27,
+        "total_tokens": 679,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 790,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 618,
+        "completion_tokens": 30,
+        "total_tokens": 648,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Good morning. What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 1081,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 691,
+        "completion_tokens": 27,
+        "total_tokens": 718,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "谁邀请您去的，这家公司是做什么的？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 1276,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 759,
+        "completion_tokens": 21,
+        "total_tokens": 780,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请问这次旅行的费用由谁承担？",
+        "action": "next"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 917,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 796,
+        "completion_tokens": 24,
+        "total_tokens": 820,
+        "prompt_tokens_details": {
+         "image_tokens": 0,
+         "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+         "image_tokens": 0,
+         "reasoning_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "您好，您回国后有什么具体的工作安排吗？",
+        "action": "next"
+       }
+      }
+     ]
+    },
+    "gpt-5.4-mini": {
+     "median_ms": 1005.5,
+     "max_ms": 15135,
+     "min_ms": 746,
+     "failed": 0,
+     "rows": [
+      {
+       "i": 0,
+       "history_len": 2,
+       "ms": 1498,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 23,
+        "total_tokens": 625,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Where will you go, and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 1,
+       "history_len": 4,
+       "ms": 1613,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 634,
+        "completion_tokens": 22,
+        "total_tokens": 656,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 2,
+       "history_len": 6,
+       "ms": 1537,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 663,
+        "completion_tokens": 26,
+        "total_tokens": 689,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who at Northgate invited you, and what does that company do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 3,
+       "history_len": 8,
+       "ms": 1062,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 687,
+        "completion_tokens": 24,
+        "total_tokens": 711,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is your position, and how long have you worked there?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 4,
+       "history_len": 10,
+       "ms": 806,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 719,
+        "completion_tokens": 21,
+        "total_tokens": 740,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 5,
+       "history_len": 12,
+       "ms": 746,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 750,
+        "completion_tokens": 15,
+        "total_tokens": 765,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Goodbye.",
+        "action": "end"
+       }
+      },
+      {
+       "i": 6,
+       "history_len": 2,
+       "ms": 1011,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 23,
+        "total_tokens": 621,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What business activities will you do in the United States?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 7,
+       "history_len": 4,
+       "ms": 15135,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 628,
+        "completion_tokens": 31,
+        "total_tokens": 659,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "You said two months; please confirm your exact travel dates and destination.",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 8,
+       "history_len": 6,
+       "ms": 972,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 658,
+        "completion_tokens": 23,
+        "total_tokens": 681,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who invited you, and what does that company do?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 9,
+       "history_len": 8,
+       "ms": 774,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 685,
+        "completion_tokens": 19,
+        "total_tokens": 704,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Who is paying for this trip?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 10,
+       "history_len": 10,
+       "ms": 1429,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 712,
+        "completion_tokens": 21,
+        "total_tokens": 733,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "When did you start at Starwave Interactive?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 11,
+       "history_len": 12,
+       "ms": 951,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 743,
+        "completion_tokens": 22,
+        "total_tokens": 765,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What will you do after you return to China?",
+        "action": "follow_up"
+       }
+      },
+      {
+       "i": 12,
+       "history_len": 2,
+       "ms": 842,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 616,
+        "completion_tokens": 25,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. Where will you go and how long will you stay?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 13,
+       "history_len": 2,
+       "ms": 944,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 26,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is the purpose of your trip to the United States?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 14,
+       "history_len": 2,
+       "ms": 895,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 28,
+        "total_tokens": 643,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What is your position and how long have you worked at your company?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 15,
+       "history_len": 2,
+       "ms": 1021,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 611,
+        "completion_tokens": 24,
+        "total_tokens": 635,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "Thank you. What will you do after you return to China?",
+        "action": "next"
+       }
+      },
+      {
+       "i": 16,
+       "history_len": 0,
+       "ms": 1042,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 575,
+        "completion_tokens": 23,
+        "total_tokens": 598,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 17,
+       "history_len": 4,
+       "ms": 943,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 653,
+        "completion_tokens": 29,
+        "total_tokens": 682,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "是谁邀请你去的，那家公司是做什么的？",
+        "action": "ask"
+       }
+      },
+      {
+       "i": 18,
+       "history_len": 8,
+       "ms": 1000,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 723,
+        "completion_tokens": 28,
+        "total_tokens": 751,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "请说明您的职位，以及在公司工作了多久。",
+        "action": "next"
+       }
+      },
+      {
+       "i": 19,
+       "history_len": 10,
+       "ms": 1101,
+       "ok": true,
+       "usage": {
+        "prompt_tokens": 761,
+        "completion_tokens": 24,
+        "total_tokens": 785,
+        "prompt_tokens_details": {
+         "audio_tokens": 0,
+         "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+         "accepted_prediction_tokens": 0,
+         "audio_tokens": 0,
+         "reasoning_tokens": 0,
+         "rejected_prediction_tokens": 0
+        }
+       },
+       "decision": {
+        "text": "您回国后做什么？",
+        "action": "next"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

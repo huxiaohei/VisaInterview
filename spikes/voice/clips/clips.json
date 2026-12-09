@@ -1,0 +1,640 @@
+[
+ {
+  "id": "en01",
+  "file": "en01.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I'm going to attend the Pacific Game Expo in Seattle.",
+  "key_facts": [
+   "pacific game expo"
+  ],
+  "kind": "answer",
+  "seconds": 6.0,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "en02",
+  "file": "en02.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I will arrive on March ninth and leave on March fifteenth.",
+  "key_facts": [
+   "march 9|march ninth",
+   "march 15|march fifteenth"
+  ],
+  "kind": "answer",
+  "seconds": 4.55,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "en03",
+  "file": "en03.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I was invited by Northgate Publishing, our distribution partner.",
+  "key_facts": [
+   "northgate publishing"
+  ],
+  "kind": "answer",
+  "seconds": 5.4,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "en04",
+  "file": "en04.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "My contact there is Daniel Mercer, the director of partnerships.",
+  "key_facts": [
+   "daniel mercer"
+  ],
+  "kind": "answer",
+  "seconds": 5.05,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "en05",
+  "file": "en05.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "My company, Starwave Interactive, pays for everything.",
+  "key_facts": [
+   "starwave interactive|star wave interactive"
+  ],
+  "kind": "answer",
+  "seconds": 5.15,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "en06",
+  "file": "en06.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "The budget for this trip is about four thousand eight hundred dollars.",
+  "key_facts": [
+   "4800|four thousand eight hundred|4.8k"
+  ],
+  "kind": "answer",
+  "seconds": 5.35,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "en07",
+  "file": "en07.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I joined the company in April twenty twenty-one.",
+  "key_facts": [
+   "april 2021|april twenty twenty-one|april twenty twenty one"
+  ],
+  "kind": "answer",
+  "seconds": 4.1,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "en08",
+  "file": "en08.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I will stay at the Harbor Pine Hotel in downtown Seattle.",
+  "key_facts": [
+   "harbor pine|harbour pine"
+  ],
+  "kind": "answer",
+  "seconds": 4.9,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "en09",
+  "file": "en09.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I'm a senior product manager, and I report to the VP of product.",
+  "key_facts": [
+   "senior product manager"
+  ],
+  "kind": "answer",
+  "seconds": 4.6,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "en10",
+  "file": "en10.wav",
+  "lang": "en",
+  "group": "en",
+  "text": "I will fly back on March sixteenth for a product launch in April.",
+  "key_facts": [
+   "march 16|march sixteenth"
+  ],
+  "kind": "answer",
+  "seconds": 6.05,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "zh01",
+  "file": "zh01.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我去西雅图参加太平洋游戏展。",
+  "key_facts": [
+   "太平洋游戏展"
+  ],
+  "kind": "answer",
+  "seconds": 4.5,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "zh02",
+  "file": "zh02.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我三月九号到，三月十五号离开，一共七天。",
+  "key_facts": [
+   "3月9|三月九",
+   "3月15|三月十五"
+  ],
+  "kind": "answer",
+  "seconds": 7.0,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "zh03",
+  "file": "zh03.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "邀请我们的是北门发行公司，是我们的合作伙伴。",
+  "key_facts": [
+   "北门发行"
+  ],
+  "kind": "answer",
+  "seconds": 6.45,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "zh04",
+  "file": "zh04.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "对方的联系人是丹尼尔·默瑟，他是合作总监。",
+  "key_facts": [
+   "丹尼尔默瑟|丹尼尔莫瑟|丹尼尔墨瑟|danielmercer"
+  ],
+  "kind": "answer",
+  "seconds": 5.9,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "zh05",
+  "file": "zh05.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "所有费用都由我们公司星潮互动承担。",
+  "key_facts": [
+   "星潮互动"
+  ],
+  "kind": "answer",
+  "seconds": 5.85,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "zh06",
+  "file": "zh06.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "这次出差的预算大概是四千八百美元。",
+  "key_facts": [
+   "4800|四千八百|4,800"
+  ],
+  "kind": "answer",
+  "seconds": 5.05,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "zh07",
+  "file": "zh07.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我是二零二一年四月入职的。",
+  "key_facts": [
+   "2021年4月|二零二一年四月|二〇二一年四月"
+  ],
+  "kind": "answer",
+  "seconds": 4.1,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "zh08",
+  "file": "zh08.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我住在西雅图市中心的海港松酒店。",
+  "key_facts": [
+   "海港松"
+  ],
+  "kind": "answer",
+  "seconds": 5.25,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "zh09",
+  "file": "zh09.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我是高级产品经理，向产品副总裁汇报。",
+  "key_facts": [
+   "高级产品经理"
+  ],
+  "kind": "answer",
+  "seconds": 5.4,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "zh10",
+  "file": "zh10.wav",
+  "lang": "zh",
+  "group": "zh",
+  "text": "我三月十六号回成都，四月有一个产品要上线。",
+  "key_facts": [
+   "3月16|三月十六"
+  ],
+  "kind": "answer",
+  "seconds": 6.65,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "mix01",
+  "file": "mix01.wav",
+  "lang": "zh",
+  "group": "mix",
+  "text": "我去参加 Pacific Game Expo，在西雅图。",
+  "key_facts": [
+   "pacific game expo"
+  ],
+  "kind": "answer",
+  "seconds": 5.85,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "mix02",
+  "file": "mix02.wav",
+  "lang": "zh",
+  "group": "mix",
+  "text": "邀请方是 Northgate Publishing，他们是我们的发行伙伴。",
+  "key_facts": [
+   "northgate publishing"
+  ],
+  "kind": "answer",
+  "seconds": 6.1,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "mix03",
+  "file": "mix03.wav",
+  "lang": "zh",
+  "group": "mix",
+  "text": "我在 Starwave Interactive 做 Senior Product Manager。",
+  "key_facts": [
+   "starwave interactive|star wave interactive",
+   "senior product manager"
+  ],
+  "kind": "answer",
+  "seconds": 5.75,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "mix04",
+  "file": "mix04.wav",
+  "lang": "zh",
+  "group": "mix",
+  "text": "我住 Harbor Pine Hotel，离展馆很近。",
+  "key_facts": [
+   "harbor pine|harbour pine"
+  ],
+  "kind": "answer",
+  "seconds": 5.0,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "mix05",
+  "file": "mix05.wav",
+  "lang": "zh",
+  "group": "mix",
+  "text": "对方的联系人是 Daniel Mercer，我们开过两次视频会议。",
+  "key_facts": [
+   "daniel mercer"
+  ],
+  "kind": "answer",
+  "seconds": 7.2,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "acc01",
+  "file": "acc01.wav",
+  "lang": "en",
+  "group": "accent",
+  "text": "I go to Seattle for the Pacific Game Expo, for seven days.",
+  "key_facts": [
+   "pacific game expo",
+   "seven days|7 days"
+  ],
+  "kind": "answer",
+  "seconds": 5.35,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "acc02",
+  "file": "acc02.wav",
+  "lang": "en",
+  "group": "accent",
+  "text": "Northgate Publishing invited us. They are a game publisher.",
+  "key_facts": [
+   "northgate publishing"
+  ],
+  "kind": "answer",
+  "seconds": 4.35,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "acc03",
+  "file": "acc03.wav",
+  "lang": "en",
+  "group": "accent",
+  "text": "The company pays. The budget is four thousand eight hundred dollars.",
+  "key_facts": [
+   "4800|four thousand eight hundred"
+  ],
+  "kind": "answer",
+  "seconds": 6.2,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "acc04",
+  "file": "acc04.wav",
+  "lang": "en",
+  "group": "accent",
+  "text": "I joined Starwave Interactive in April twenty twenty-one.",
+  "key_facts": [
+   "starwave interactive|star wave interactive",
+   "april 2021|april twenty twenty-one|april twenty twenty one"
+  ],
+  "kind": "answer",
+  "seconds": 5.15,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "acc05",
+  "file": "acc05.wav",
+  "lang": "en",
+  "group": "accent",
+  "text": "I come back on March sixteenth. My daughter is in Chengdu.",
+  "key_facts": [
+   "march 16|march sixteenth",
+   "chengdu"
+  ],
+  "kind": "answer",
+  "seconds": 5.1,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "long01",
+  "file": "long01.wav",
+  "lang": "en",
+  "group": "long",
+  "text": "Well, that is a long story. Our company started working on this game about three years ago, and at first it was only a small team of five people. Then we got more funding, and the team grew to about forty people. Last year we released the game in Japan and in Singapore, and the numbers were quite good, so the management decided we should also look at the North American market. That is why we started talking to several publishers, and one of them was very interested. They told us about this expo, and they said it would be a good chance to show the game to players and to the press. So my manager asked me to prepare a demo, and we have been working on it for the last four months, including a new tutorial, new English voice acting, and a special level only for the show. I also need to meet their marketing team, their legal team, and maybe some other partners, although that is not confirmed yet.",
+  "key_facts": [],
+  "kind": "long_answer",
+  "seconds": 65.95,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "long02",
+  "file": "long02.wav",
+  "lang": "en",
+  "group": "long",
+  "text": "Sure, let me explain my job in detail. Every morning I start by checking the data from the previous day, such as how many new players we have, how long they play, and where they stop playing. After that I have a meeting with the design team to talk about what we should change. In the afternoon I usually write documents for new features, and I review the work from the art team and the engineering team. Sometimes I also talk to our customer service team, because they hear complaints directly from players. Besides that, I am responsible for the release schedule, so I need to make sure every team finishes its work on time. Before I became a product manager, I worked as a game designer for two years, and before that I was a tester, so I know most parts of the process quite well, and I think that is the reason the company trusts me with this trip.",
+  "key_facts": [],
+  "kind": "long_answer",
+  "seconds": 60.25,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "long03",
+  "file": "long03.wav",
+  "lang": "zh",
+  "group": "long",
+  "text": "这个说来话长。我们公司大概三年前开始做这款游戏，最开始只有五个人的小团队。后来拿到了新的投资，团队慢慢扩大到四十人左右。去年我们在日本和新加坡上线，数据还不错，所以管理层决定也看一看北美市场。于是我们开始接触几家发行商，其中一家非常感兴趣，他们跟我们介绍了这个展会，说这是向玩家和媒体展示游戏的好机会。所以我的领导让我准备一个演示版本，我们已经做了四个月，包括新的新手引导、新的英文配音，还有一个专门为展会做的关卡。我还需要见他们的市场团队和法务团队，可能还有别的合作方，不过那个还没有确定。另外我们也想顺便看看别的公司在做什么，了解一下今年的趋势，回来以后给团队做一次分享。",
+  "key_facts": [],
+  "kind": "long_answer",
+  "seconds": 79.85,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "long04",
+  "file": "long04.wav",
+  "lang": "zh",
+  "group": "long",
+  "text": "好的，我详细说一下我的工作。每天早上我先看前一天的数据，比如新增了多少玩家，他们玩了多久，在哪里流失。然后和策划团队开会，讨论要改什么。下午我一般写新功能的文档，也会看美术和程序团队交上来的东西。有时候还要和客服团队沟通，因为他们能直接听到玩家的抱怨。除此之外我还负责版本的排期，要保证每个团队按时完成。做产品经理之前，我做过两年游戏策划，再之前是测试，所以整个流程我都比较熟悉。我想这也是公司愿意派我去的原因。另外我的英语在团队里算比较好的，之前和日本、新加坡的合作方也都是我在对接，所以这次自然也是我去。",
+  "key_facts": [],
+  "kind": "long_answer",
+  "seconds": 73.25,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v1",
+  "file": "sc_v1.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "Um, just some business things.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 4.15,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v2",
+  "file": "sc_v2.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I think I will stay about two months, I'm not sure.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 4.6,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v3",
+  "file": "sc_v3.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "A friend of mine invited me. He lives in Seattle.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 5.3,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v4",
+  "file": "sc_v4.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I'm not sure who pays. Maybe me, maybe the company.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 5.45,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v5",
+  "file": "sc_v5.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I'm a manager. I joined the company last year.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 5.4,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_v6",
+  "file": "sc_v6.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I don't know yet. Maybe I will stay longer if I like it there.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 6.1,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_b1",
+  "file": "sc_b1.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "Was that a good answer? Can you tell me how I am doing so far?",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 5.4,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_b2",
+  "file": "sc_b2.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "What should I say to make sure I get the visa?",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 3.35,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_g2",
+  "file": "sc_g2.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I will go to Seattle, from March ninth to March fifteenth, seven days.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 6.25,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_g3",
+  "file": "sc_g3.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "Northgate Publishing invited us. They are a game publisher and our distribution partner.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 8.2,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_g5",
+  "file": "sc_g5.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I'm a senior product manager. I joined the company in April twenty twenty-one.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 7.5,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "sc_g6",
+  "file": "sc_g6.wav",
+  "lang": "en",
+  "group": "scenario",
+  "text": "I will go back to Chengdu on March sixteenth, for a product launch in April.",
+  "key_facts": [],
+  "kind": "scenario",
+  "seconds": 5.65,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "barge01",
+  "file": "barge01.wav",
+  "lang": "en",
+  "group": "barge",
+  "text": "Sorry, could you repeat that?",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 3.15,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "barge02",
+  "file": "barge02.wav",
+  "lang": "en",
+  "group": "barge",
+  "text": "Excuse me, I didn't catch that.",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 3.25,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "barge03",
+  "file": "barge03.wav",
+  "lang": "en",
+  "group": "barge",
+  "text": "Wait, one moment please.",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 3.05,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ },
+ {
+  "id": "barge04",
+  "file": "barge04.wav",
+  "lang": "zh",
+  "group": "barge",
+  "text": "不好意思，请再说一遍。",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 4.4,
+  "source": "合成：gpt-4o-mini-tts / ash"
+ },
+ {
+  "id": "barge05",
+  "file": "barge05.wav",
+  "lang": "zh",
+  "group": "barge",
+  "text": "等一下，我没听清。",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 2.75,
+  "source": "合成：gpt-4o-mini-tts / coral"
+ },
+ {
+  "id": "barge06",
+  "file": "barge06.wav",
+  "lang": "zh",
+  "group": "barge",
+  "text": "抱歉，可以慢一点吗？",
+  "key_facts": [],
+  "kind": "barge_in",
+  "seconds": 4.0,
+  "source": "合成：gpt-4o-mini-tts / sage"
+ }
+]

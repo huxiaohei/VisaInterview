@@ -1,0 +1,192 @@
+{
+ "time": "2026-12-07 23:35:25",
+ "plan": "barge",
+ "说明": "把\"实时会话被中转站以 1008 usage_incomplete 关闭\"的问题测清楚。\n\n不经过浏览器，直接对实时接口回放合成音频（clips/en01.wav 去掉首尾静音后的那句话）。\n场景：\n  pause   说一句 → 停顿 gap 毫秒 → 接着说一句（模拟句中停顿），看会话是否被关\n  barge   让模型说一句长话，开口 delay 毫秒后申请人插话，看会话是否被关\n  early   模型刚被要求开口（还没出声）时申请人就开口\n  conc    同时开 5 个会话\n应答方式 mode：\n  auto          服务端自动应答 + 自动打断（默认配置）\n  no_interrupt  服务端自动应答，不自动打断\n  manual        关掉自动应答和自动打断，由中转在\"说完\"事件后手动触发应答；申请人再开口时不取消\n  manual_cancel 同上，但申请人再开口时由中转发 response.cancel\n结果写 results/realtime-close-probe.json\n用法：uv run python probe_realtime_close.py safe|barge      （full 是首次探测的计划，会触发账号封禁，不要再跑）\n",
+ "summary": {
+  "barge mode=auto gap=0 silence=500": {
+   "runs": 2,
+   "closed": 0,
+   "connect_error": 0
+  },
+  "barge mode=no_interrupt gap=0 silence=500": {
+   "runs": 1,
+   "closed": 0,
+   "connect_error": 1
+  }
+ },
+ "runs": [
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.4,
+     "session.updated",
+     ""
+    ],
+    [
+     0.7,
+     "response.created",
+     ""
+    ],
+    [
+     2.28,
+     "(申请人开口)"
+    ],
+    [
+     2.67,
+     "response.output_audio.done",
+     ""
+    ],
+    [
+     2.67,
+     "response.output_audio_transcript.done",
+     ""
+    ],
+    [
+     2.73,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     2.89,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     8.2,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     8.2,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     8.23,
+     "response.created",
+     ""
+    ],
+    [
+     8.74,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     8.78,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.34,
+     "session.updated",
+     ""
+    ],
+    [
+     0.7,
+     "response.created",
+     ""
+    ],
+    [
+     2.65,
+     "(申请人开口)"
+    ],
+    [
+     2.8,
+     "response.output_audio.done",
+     ""
+    ],
+    [
+     2.8,
+     "response.output_audio_transcript.done",
+     ""
+    ],
+    [
+     2.83,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     3.03,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     8.45,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     8.45,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     8.45,
+     "response.created",
+     ""
+    ],
+    [
+     9.06,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     9.1,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "gaierror"
+  }
+ ]
+}

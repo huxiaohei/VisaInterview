@@ -1,0 +1,80 @@
+{
+ "说明": "验证浏览器能否直连中转站的实时接口，以及实时对话会话当前是否可用。\n\n浏览器发起的 WebSocket 一定带 Origin 头，而且不能自定义 Authorization 头。这里用同一把密钥，\n分别带和不带 Origin 头去连，看网关怎么答。每次运行把结果追加到 results/direct-probe.json。\n用法：uv run python probe_direct.py\n",
+ "runs": [
+  {
+   "time": "2026-12-07 21:07:34",
+   "tries": [
+    {
+     "case": "流式识别，不带 Origin",
+     "ok": true,
+     "first_event": "session.created"
+    },
+    {
+     "case": "流式识别，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "InvalidStatus status=403 body={\"error\":{\"code\":\"browser_origin_not_allowed\",\"message\":\"browser origins are not allowed; realtime API is server-to-server only\",\"type\":\"invalid_request_error\"}}"
+    },
+    {
+     "case": "实时对话，不带 Origin",
+     "ok": true,
+     "first_event": "session.created"
+    },
+    {
+     "case": "实时对话，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "InvalidStatus status=403 body={\"error\":{\"code\":\"browser_origin_not_allowed\",\"message\":\"browser origins are not allowed; realtime API is server-to-server only\",\"type\":\"invalid_request_error\"}}"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07 23:35:26",
+   "tries": [
+    {
+     "case": "流式识别，不带 Origin",
+     "ok": false,
+     "error": "gaierror"
+    },
+    {
+     "case": "流式识别，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "gaierror"
+    },
+    {
+     "case": "实时对话，不带 Origin",
+     "ok": false,
+     "error": "gaierror"
+    },
+    {
+     "case": "实时对话，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "gaierror"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07 23:36:19",
+   "tries": [
+    {
+     "case": "流式识别，不带 Origin",
+     "ok": true,
+     "first_event": "session.created"
+    },
+    {
+     "case": "流式识别，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "InvalidStatus status=403 body={\"error\":{\"code\":\"browser_origin_not_allowed\",\"message\":\"browser origins are not allowed; realtime API is server-to-server only\",\"type\":\"invalid_request_error\"}}"
+    },
+    {
+     "case": "实时对话，不带 Origin",
+     "ok": true,
+     "first_event": "session.created"
+    },
+    {
+     "case": "实时对话，带 Origin（模拟浏览器）",
+     "ok": false,
+     "error": "InvalidStatus status=403 body={\"error\":{\"code\":\"browser_origin_not_allowed\",\"message\":\"browser origins are not allowed; realtime API is server-to-server only\",\"type\":\"invalid_request_error\"}}"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6007 @@
+{
+ "started": "2026-12-07 21:48:46 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "latency",
+  "silence_ms": 500,
+  "eager_ms": null,
+  "barge_mode": "server",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": "tts",
+  "ctrl": "instant",
+  "tts_cache": true,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8772,
+  "tag": "floor",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "latency": {
+   "ws_ping_ms": [
+    0.5,
+    0.39990234375,
+    0.400146484375,
+    0.300048828125,
+    0.400146484375
+   ],
+   "turns": [
+    {
+     "clip": "en01",
+     "group": "en",
+     "clip_seconds": 6.0,
+     "last_loud_end": 1796651341127.5999,
+     "play_start_t": 1796651342623.7,
+     "n1_ms": 1496.1,
+     "early_starts": 0,
+     "transcript": "I’m going to attend the Pacific Game Expo in Seattle.",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651342107.4062,
+      "t_call": 1796651342610.393,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651342610.402,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651342610.4883,
+      "t_tts_start": 1796651342610.574,
+      "t_tts_first": 1796651342610.576,
+      "tts_cached": true,
+      "t_first_audio": 1796651342610.6082
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651336687.7,
+       "detected_at": 1796651336727.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651338285
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651338644.9,
+       "detected_at": 1796651338684.9,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651341127.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651342610.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651342623.7,
+       "rid": 2,
+       "last_loud_end": 1796651341127.5999,
+       "n1": 1496.10009765625,
+       "clip_playing": true,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "transcript": "I’m going to attend the Pacific Game Expo in Seattle.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651342107.4062,
+         "t_call": 1796651342610.393,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651342610.402,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651342610.4883,
+         "t_tts_start": 1796651342610.574,
+         "t_tts_first": 1796651342610.576,
+         "tts_cached": true,
+         "t_first_audio": 1796651342610.6082
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651342652,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 505,
+         "input_tokens": 475,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 422,
+          "audio_tokens": 53,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+           "text_tokens": 0,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651346573,
+       "reason": "end",
+       "rid": 2
+      }
+     ],
+     "key_facts": [
+      "pacific game expo"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en02",
+     "group": "en",
+     "clip_seconds": 4.55,
+     "last_loud_end": 1796651350647.7,
+     "play_start_t": 1796651352355.5,
+     "n1_ms": 1707.8,
+     "early_starts": 0,
+     "transcript": "I will arrive on March 9th and leave on March 15th.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651351760.562,
+      "t_call": 1796651352343.123,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651352343.136,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651352343.242,
+      "t_tts_start": 1796651352343.3062,
+      "t_tts_first": 1796651352343.3079,
+      "tts_cached": true,
+      "t_first_audio": 1796651352343.346
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651346885,
+       "detected_at": 1796651346925,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651348466.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651349167.7,
+       "detected_at": 1796651349207.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651350647.7
+      },
+      {
+       "type": "usage",
+       "t": 1796651352343.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651352355.5,
+       "rid": 3,
+       "last_loud_end": 1796651350647.7,
+       "n1": 1707.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "transcript": "I will arrive on March 9th and leave on March 15th.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651351760.562,
+         "t_call": 1796651352343.123,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651352343.136,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651352343.242,
+         "t_tts_start": 1796651352343.3062,
+         "t_tts_first": 1796651352343.3079,
+         "tts_cached": true,
+         "t_first_audio": 1796651352343.346
+        },
+        "text": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651352455.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 616,
+         "input_tokens": 582,
+         "output_tokens": 34,
+         "input_token_details": {
+          "text_tokens": 483,
+          "audio_tokens": 99,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 448,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 34,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651355954.3,
+       "reason": "end",
+       "rid": 3
+      }
+     ],
+     "key_facts": [
+      "march 9|march ninth",
+      "march 15|march fifteenth"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "en03",
+     "group": "en",
+     "clip_seconds": 5.4,
+     "last_loud_end": 1796651361468.9,
+     "play_start_t": 1796651363015.3,
+     "n1_ms": 1546.4,
+     "early_starts": 0,
+     "transcript": "I was invited by Northgate Publishing, our distribution partner.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651362414.331,
+      "t_call": 1796651363003.2,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651363003.212,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651363003.3127,
+      "t_tts_start": 1796651363003.367,
+      "t_tts_first": 1796651363003.368,
+      "tts_cached": true,
+      "t_first_audio": 1796651363003.391
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651356266.4,
+       "detected_at": 1796651356306.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651357426.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651357829,
+       "detected_at": 1796651357869,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651359367.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651359887.7,
+       "detected_at": 1796651359927.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651361468.9
+      },
+      {
+       "type": "usage",
+       "t": 1796651363003.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651363015.3,
+       "rid": 4,
+       "last_loud_end": 1796651361468.9,
+       "n1": 1546.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "transcript": "I was invited by Northgate Publishing, our distribution partner.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651362414.331,
+         "t_call": 1796651363003.2,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651363003.212,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651363003.3127,
+         "t_tts_start": 1796651363003.367,
+         "t_tts_first": 1796651363003.368,
+         "tts_cached": true,
+         "t_first_audio": 1796651363003.391
+        },
+        "text": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651363033.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 735,
+         "input_tokens": 705,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 548,
+          "audio_tokens": 157,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 448,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651365970.3,
+       "reason": "end",
+       "rid": 4
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en04",
+     "group": "en",
+     "clip_seconds": 5.05,
+     "last_loud_end": 1796651370866.4,
+     "play_start_t": 1796651372483.5999,
+     "n1_ms": 1617.2,
+     "early_starts": 0,
+     "transcript": "My contact there is Daniel Mercer, the Director of Partnerships.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651371849.998,
+      "t_call": 1796651372470.016,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651372470.0251,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651372470.1062,
+      "t_tts_start": 1796651372470.1582,
+      "t_tts_first": 1796651372470.159,
+      "tts_cached": true,
+      "t_first_audio": 1796651372470.177
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651366309,
+       "detected_at": 1796651366349,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651368706.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651369247.5999,
+       "detected_at": 1796651369287.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651370866.4
+      },
+      {
+       "type": "usage",
+       "t": 1796651372470.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651372483.5999,
+       "rid": 5,
+       "last_loud_end": 1796651370866.4,
+       "n1": 1617.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "transcript": "My contact there is Daniel Mercer, the Director of Partnerships.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651371849.998,
+         "t_call": 1796651372470.016,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651372470.0251,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651372470.1062,
+         "t_tts_start": 1796651372470.1582,
+         "t_tts_first": 1796651372470.159,
+         "tts_cached": true,
+         "t_first_audio": 1796651372470.177
+        },
+        "text": "What is your position and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651372505.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 845,
+         "input_tokens": 815,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 605,
+          "audio_tokens": 210,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651376733,
+       "reason": "end",
+       "rid": 5
+      }
+     ],
+     "key_facts": [
+      "daniel mercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en05",
+     "group": "en",
+     "clip_seconds": 5.15,
+     "last_loud_end": 1796651381485.0999,
+     "play_start_t": 1796651383123.5999,
+     "n1_ms": 1638.5,
+     "early_starts": 0,
+     "transcript": "My company Starwave Interactive pays for everything.",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651382566.999,
+      "t_call": 1796651383110.762,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651383110.784,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651383111.229,
+      "t_tts_start": 1796651383111.354,
+      "t_tts_first": 1796651383111.357,
+      "tts_cached": true,
+      "t_first_audio": 1796651383111.396
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651377087.7,
+       "detected_at": 1796651377127.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651377927.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651378367.7,
+       "detected_at": 1796651378407.7,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651379750.3,
+       "d": {
+        "type": "merged",
+        "t": 1796651379750.081
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651379785.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 938,
+         "input_tokens": 892,
+         "output_tokens": 46,
+         "input_token_details": {
+          "text_tokens": 669,
+          "audio_tokens": 223,
+          "image_tokens": 0,
+          "cached_tokens": 704,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651379869
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651380506.4,
+       "detected_at": 1796651380546.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651381485.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796651383111.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651383123.5999,
+       "rid": 6,
+       "last_loud_end": 1796651381485.0999,
+       "n1": 1638.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "transcript": "My company Starwave Interactive pays for everything.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651382566.999,
+         "t_call": 1796651383110.762,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651383110.784,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651383111.229,
+         "t_tts_start": 1796651383111.354,
+         "t_tts_first": 1796651383111.357,
+         "tts_cached": true,
+         "t_first_audio": 1796651383111.396
+        },
+        "text": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651383142.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 995,
+         "input_tokens": 970,
+         "output_tokens": 25,
+         "input_token_details": {
+          "text_tokens": 709,
+          "audio_tokens": 261,
+          "image_tokens": 0,
+          "cached_tokens": 832,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 25,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651386573.0999,
+       "reason": "end",
+       "rid": 6
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en06",
+     "group": "en",
+     "clip_seconds": 5.35,
+     "last_loud_end": 1796651391847.7,
+     "play_start_t": 1796651393479.7,
+     "n1_ms": 1632,
+     "early_starts": 0,
+     "transcript": "The budget for this trip is about $4,800.",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651392833.7852,
+      "t_call": 1796651393464.4028,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651393464.418,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651393464.537,
+      "t_tts_start": 1796651393464.671,
+      "t_tts_first": 1796651393464.677,
+      "tts_cached": true,
+      "t_first_audio": 1796651393464.7368
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651386986.4,
+       "detected_at": 1796651387026.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651388487.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651388986.4,
+       "detected_at": 1796651389026.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651390349.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651390666.4,
+       "detected_at": 1796651390706.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651391847.7
+      },
+      {
+       "type": "usage",
+       "t": 1796651393464.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651393479.7,
+       "rid": 7,
+       "last_loud_end": 1796651391847.7,
+       "n1": 1632,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "transcript": "The budget for this trip is about $4,800.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651392833.7852,
+         "t_call": 1796651393464.4028,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651393464.418,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651393464.537,
+         "t_tts_start": 1796651393464.671,
+         "t_tts_first": 1796651393464.677,
+         "tts_cached": true,
+         "t_first_audio": 1796651393464.7368
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651393491,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1112,
+         "input_tokens": 1082,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 764,
+          "audio_tokens": 318,
+          "image_tokens": 0,
+          "cached_tokens": 832,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651398583.7,
+       "reason": "end",
+       "rid": 7
+      }
+     ],
+     "key_facts": [
+      "4800|four thousand eight hundred|4.8k"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en07",
+     "group": "en",
+     "clip_seconds": 4.1,
+     "last_loud_end": 1796651402626.4,
+     "play_start_t": 1796651404367.5999,
+     "n1_ms": 1741.2,
+     "early_starts": 0,
+     "transcript": "I joined the company in April 2021.",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651403682.56,
+      "t_call": 1796651404354.129,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651404354.1482,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651404354.482,
+      "t_tts_start": 1796651404354.667,
+      "t_tts_first": 1796651404354.671,
+      "tts_cached": true,
+      "t_first_audio": 1796651404354.7158
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651399429,
+       "detected_at": 1796651399469,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651402626.4
+      },
+      {
+       "type": "usage",
+       "t": 1796651404354.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651404354.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1210,
+         "input_tokens": 1182,
+         "output_tokens": 28,
+         "input_token_details": {
+          "text_tokens": 826,
+          "audio_tokens": 356,
+          "image_tokens": 0,
+          "cached_tokens": 1024,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 28,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651404367.5999,
+       "rid": 8,
+       "last_loud_end": 1796651402626.4,
+       "n1": 1741.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "transcript": "I joined the company in April 2021.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651403682.56,
+         "t_call": 1796651404354.129,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651404354.1482,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651404354.482,
+         "t_tts_start": 1796651404354.667,
+         "t_tts_first": 1796651404354.671,
+         "tts_cached": true,
+         "t_first_audio": 1796651404354.7158
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651408317.0999,
+       "reason": "end",
+       "rid": 8
+      }
+     ],
+     "key_facts": [
+      "april 2021|april twenty twenty-one|april twenty twenty one"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en08",
+     "group": "en",
+     "clip_seconds": 4.9,
+     "last_loud_end": 1796651412967.8,
+     "play_start_t": 1796651414755.4,
+     "n1_ms": 1787.6,
+     "early_starts": 0,
+     "transcript": "I will stay at the Harbor Pine Hotel in downtown Seattle.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651414048.531,
+      "t_call": 1796651414742.557,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651414742.584,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651414742.784,
+      "t_tts_start": 1796651414742.882,
+      "t_tts_first": 1796651414742.883,
+      "tts_cached": true,
+      "t_first_audio": 1796651414742.923
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651408645,
+       "detected_at": 1796651408685,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651411325.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651411829.0999,
+       "detected_at": 1796651411869.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651412967.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651414742.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651414755.4,
+       "rid": 9,
+       "last_loud_end": 1796651412967.8,
+       "n1": 1787.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "transcript": "I will stay at the Harbor Pine Hotel in downtown Seattle.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651414048.531,
+         "t_call": 1796651414742.557,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651414742.584,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651414742.784,
+         "t_tts_start": 1796651414742.882,
+         "t_tts_first": 1796651414742.883,
+         "tts_cached": true,
+         "t_first_audio": 1796651414742.923
+        },
+        "text": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651414851.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1322,
+         "input_tokens": 1292,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 885,
+          "audio_tokens": 407,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651418354.4,
+       "reason": "end",
+       "rid": 9
+      }
+     ],
+     "key_facts": [
+      "harbor pine|harbour pine"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en09",
+     "group": "en",
+     "clip_seconds": 4.6,
+     "last_loud_end": 1796651423085,
+     "play_start_t": 1796651424910.2,
+     "n1_ms": 1825.2,
+     "early_starts": 0,
+     "transcript": "I’m a Senior Product Manager, and I report to the VP of Product.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651424276.1863,
+      "t_call": 1796651424898.968,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651424898.977,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651424899.07,
+      "t_tts_start": 1796651424899.117,
+      "t_tts_first": 1796651424899.1182,
+      "tts_cached": true,
+      "t_first_audio": 1796651424899.137
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651418965,
+       "detected_at": 1796651419005,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651420589
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651421045,
+       "detected_at": 1796651421085,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651423085
+      },
+      {
+       "type": "usage",
+       "t": 1796651424899.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651424910.2,
+       "rid": 10,
+       "last_loud_end": 1796651423085,
+       "n1": 1825.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 10,
+        "transcript": "I’m a Senior Product Manager, and I report to the VP of Product.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651424276.1863,
+         "t_call": 1796651424898.968,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651424898.977,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651424899.07,
+         "t_tts_start": 1796651424899.117,
+         "t_tts_first": 1796651424899.1182,
+         "tts_cached": true,
+         "t_first_audio": 1796651424899.137
+        },
+        "text": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651424935.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1436,
+         "input_tokens": 1402,
+         "output_tokens": 34,
+         "input_token_details": {
+          "text_tokens": 946,
+          "audio_tokens": 456,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 896,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 34,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651427863.8,
+       "reason": "end",
+       "rid": 10
+      }
+     ],
+     "key_facts": [
+      "senior product manager"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "en10",
+     "group": "en",
+     "clip_seconds": 6.05,
+     "last_loud_end": 1796651433527.8,
+     "play_start_t": 1796651435393.8,
+     "n1_ms": 1866,
+     "early_starts": 0,
+     "transcript": "I’ll fly back on March 16th for a product launch in April.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651434626.1692,
+      "t_call": 1796651435380.39,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651435380.401,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651435380.532,
+      "t_tts_start": 1796651435380.625,
+      "t_tts_first": 1796651435380.627,
+      "tts_cached": true,
+      "t_first_audio": 1796651435380.651
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651428186.4,
+       "detected_at": 1796651428226.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651429367.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651429829,
+       "detected_at": 1796651429869,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651431005
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651431669.0999,
+       "detected_at": 1796651431709.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651433527.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651435380.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651435393.8,
+       "rid": 11,
+       "last_loud_end": 1796651433527.8,
+       "n1": 1866,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 11,
+        "transcript": "I’ll fly back on March 16th for a product launch in April.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651434626.1692,
+         "t_call": 1796651435380.39,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651435380.401,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651435380.532,
+         "t_tts_start": 1796651435380.625,
+         "t_tts_first": 1796651435380.627,
+         "tts_cached": true,
+         "t_first_audio": 1796651435380.651
+        },
+        "text": "What is your position and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651435420.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1553,
+         "input_tokens": 1519,
+         "output_tokens": 34,
+         "input_token_details": {
+          "text_tokens": 1007,
+          "audio_tokens": 512,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+           "text_tokens": 0,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 34,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651439639.7,
+       "reason": "end",
+       "rid": 11
+      }
+     ],
+     "key_facts": [
+      "march 16|march sixteenth"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh01",
+     "group": "zh",
+     "clip_seconds": 4.5,
+     "last_loud_end": 1796651443847.7,
+     "play_start_t": 1796651445673.4,
+     "n1_ms": 1825.7,
+     "early_starts": 0,
+     "transcript": "我去西雅图参加太平洋游戏展。",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651444878.466,
+      "t_call": 1796651445661.5342,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651445661.55,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651445661.688,
+      "t_tts_start": 1796651445661.86,
+      "t_tts_first": 1796651445661.8628,
+      "tts_cached": true,
+      "t_first_audio": 1796651445661.9001
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651439989.0999,
+       "detected_at": 1796651440029.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651443847.7
+      },
+      {
+       "type": "usage",
+       "t": 1796651445661.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651445673.4,
+       "rid": 12,
+       "last_loud_end": 1796651443847.7,
+       "n1": 1825.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 12,
+        "transcript": "我去西雅图参加太平洋游戏展。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651444878.466,
+         "t_call": 1796651445661.5342,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651445661.55,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651445661.688,
+         "t_tts_start": 1796651445661.86,
+         "t_tts_first": 1796651445661.8628,
+         "tts_cached": true,
+         "t_first_audio": 1796651445661.9001
+        },
+        "text": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651445770.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1664,
+         "input_tokens": 1634,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 1075,
+          "audio_tokens": 559,
+          "image_tokens": 0,
+          "cached_tokens": 1536,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 512,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651449122.4,
+       "reason": "end",
+       "rid": 12
+      }
+     ],
+     "key_facts": [
+      "太平洋游戏展"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh02",
+     "group": "zh",
+     "clip_seconds": 7.0,
+     "last_loud_end": 1796651456109.0999,
+     "play_start_t": null,
+     "n1_ms": null,
+     "early_starts": 0,
+     "transcript": null,
+     "interviewer_text": null,
+     "action": null,
+     "relay_timings": null,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651449466.5,
+       "detected_at": 1796651449506.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651451346.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651452085.0999,
+       "detected_at": 1796651452125.0999,
+       "was_playing": false
+      },
+      {
+       "type": "usage",
+       "t": 1796651453900.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 0,
+         "input_tokens": 0,
+         "output_tokens": 0,
+         "input_token_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+           "text_tokens": 0,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0
+         }
+        },
+        "status": "failed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651454029.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651454687.8,
+       "detected_at": 1796651454727.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651456109.0999
+      },
+      {
+       "type": "error",
+       "t": 1796651457319.8,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTPC8bTXiQGYpEGffr2Q. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651465059.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 0,
+         "input_tokens": 0,
+         "output_tokens": 0,
+         "input_token_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+           "text_tokens": 0,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0
+         }
+        },
+        "status": "failed"
+       }
+      }
+     ],
+     "key_facts": [
+      "3月9|三月九",
+      "3月15|三月十五"
+     ],
+     "key_facts_hit": [
+      false,
+      false
+     ]
+    },
+    {
+     "clip": "zh03",
+     "group": "zh",
+     "clip_seconds": 6.45,
+     "last_loud_end": 1796651482824.0999,
+     "play_start_t": 1796651486939.4,
+     "n1_ms": 4115.3,
+     "early_starts": 0,
+     "transcript": "我3月9号到\n3月15号离开\n一共7天\n邀请我们的",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651483869.621,
+      "t_call": 1796651486924.582,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651486924.595,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651486924.716,
+      "t_tts_start": 1796651486924.786,
+      "t_tts_first": 1796651486924.789,
+      "tts_cached": true,
+      "t_first_audio": 1796651486924.8208
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651476805,
+       "detected_at": 1796651476845,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651477927.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651478367.8,
+       "detected_at": 1796651478407.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651480243.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651480944,
+       "detected_at": 1796651480984,
+       "was_playing": false
+      },
+      {
+       "type": "error",
+       "t": 1796651481537.4,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTPamsSF7BZf2OC6kzQ5. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651481661.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651482001.0999,
+       "detected_at": 1796651482041.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651482824.0999
+      },
+      {
+       "type": "error",
+       "t": 1796651484170.3,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTPamsSF7BZf2OC6kzQ5. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651486924.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651486939.4,
+       "rid": 13,
+       "last_loud_end": 1796651482824.0999,
+       "n1": 4115.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 13,
+        "transcript": "我3月9号到\n3月15号离开\n一共7天\n邀请我们的",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651483869.621,
+         "t_call": 1796651486924.582,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651486924.595,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651486924.716,
+         "t_tts_start": 1796651486924.786,
+         "t_tts_first": 1796651486924.789,
+         "tts_cached": true,
+         "t_first_audio": 1796651486924.8208
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651486953,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2030,
+         "input_tokens": 1812,
+         "output_tokens": 218,
+         "input_token_details": {
+          "text_tokens": 1159,
+          "audio_tokens": 653,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 137,
+          "audio_tokens": 81,
+          "reasoning_tokens": 65
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651492039.8,
+       "reason": "end",
+       "rid": 13
+      }
+     ],
+     "key_facts": [
+      "北门发行"
+     ],
+     "key_facts_hit": [
+      false
+     ]
+    },
+    {
+     "clip": "zh04",
+     "group": "zh",
+     "clip_seconds": 5.9,
+     "last_loud_end": 1796651497821.0999,
+     "play_start_t": 1796651501238.4,
+     "n1_ms": 3417.3,
+     "early_starts": 0,
+     "transcript": "对方的联系人是丹尼尔·默瑟。 对方的联系人是丹尼尔·默瑟。\n他是合作总监。",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651498782.775,
+      "t_call": 1796651501224.3618,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651501224.3782,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651501224.4658,
+      "t_tts_start": 1796651501224.519,
+      "t_tts_first": 1796651501224.521,
+      "tts_cached": true,
+      "t_first_audio": 1796651501224.54
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651492682.4,
+       "detected_at": 1796651492722.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651493981
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651494362.4,
+       "detected_at": 1796651494402.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651495799.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651496479.7,
+       "detected_at": 1796651496519.7,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651497810.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651497810.552
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651497848.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2090,
+         "input_tokens": 2015,
+         "output_tokens": 75,
+         "input_token_details": {
+          "text_tokens": 1269,
+          "audio_tokens": 746,
+          "image_tokens": 0,
+          "cached_tokens": 1792,
+          "cached_tokens_details": {
+           "text_tokens": 1152,
+           "audio_tokens": 640,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 75,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651497821.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796651501224.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651501238.4,
+       "rid": 14,
+       "last_loud_end": 1796651497821.0999,
+       "n1": 3417.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 14,
+        "transcript": "对方的联系人是丹尼尔·默瑟。 对方的联系人是丹尼尔·默瑟。\n他是合作总监。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651498782.775,
+         "t_call": 1796651501224.3618,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651501224.3782,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651501224.4658,
+         "t_tts_start": 1796651501224.519,
+         "t_tts_first": 1796651501224.521,
+         "tts_cached": true,
+         "t_first_audio": 1796651501224.54
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651501347.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2354,
+         "input_tokens": 2087,
+         "output_tokens": 267,
+         "input_token_details": {
+          "text_tokens": 1320,
+          "audio_tokens": 767,
+          "image_tokens": 0,
+          "cached_tokens": 1920,
+          "cached_tokens_details": {
+           "text_tokens": 1216,
+           "audio_tokens": 704,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 267,
+          "audio_tokens": 0,
+          "reasoning_tokens": 229
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651505186.4,
+       "reason": "end",
+       "rid": 14
+      }
+     ],
+     "key_facts": [
+      "丹尼尔默瑟|丹尼尔莫瑟|丹尼尔墨瑟|danielmercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh05",
+     "group": "zh",
+     "clip_seconds": 5.85,
+     "last_loud_end": 1796651510679.7,
+     "play_start_t": 1796651512373.9,
+     "n1_ms": 1694.2,
+     "early_starts": 0,
+     "transcript": "所有费用都由我们公司星潮互动承担。",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651511673.3062,
+      "t_call": 1796651512360.846,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651512360.862,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651512360.993,
+      "t_tts_start": 1796651512361.0508,
+      "t_tts_first": 1796651512361.0518,
+      "tts_cached": true,
+      "t_first_audio": 1796651512361.0728
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651505541.0999,
+       "detected_at": 1796651505581.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651506722.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651507119.8,
+       "detected_at": 1796651507159.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651508322.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651508661,
+       "detected_at": 1796651508701,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651510679.7
+      },
+      {
+       "type": "usage",
+       "t": 1796651512361.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651512373.9,
+       "rid": 15,
+       "last_loud_end": 1796651510679.7,
+       "n1": 1694.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 15,
+        "transcript": "所有费用都由我们公司星潮互动承担。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651511673.3062,
+         "t_call": 1796651512360.846,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651512360.862,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651512360.993,
+         "t_tts_start": 1796651512361.0508,
+         "t_tts_first": 1796651512361.0518,
+         "tts_cached": true,
+         "t_first_audio": 1796651512361.0728
+        },
+        "text": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651512409.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2243,
+         "input_tokens": 2214,
+         "output_tokens": 29,
+         "input_token_details": {
+          "text_tokens": 1389,
+          "audio_tokens": 825,
+          "image_tokens": 0,
+          "cached_tokens": 2048,
+          "cached_tokens_details": {
+           "text_tokens": 1280,
+           "audio_tokens": 768,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651515970.3,
+       "reason": "end",
+       "rid": 15
+      }
+     ],
+     "key_facts": [
+      "星潮互动"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh06",
+     "group": "zh",
+     "clip_seconds": 5.05,
+     "last_loud_end": 1796651520679.8,
+     "play_start_t": 1796651522329.5,
+     "n1_ms": 1649.7,
+     "early_starts": 0,
+     "transcript": "这次出差的预算大概是4800美元。",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651521620.5088,
+      "t_call": 1796651522316.096,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651522316.245,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651522316.614,
+      "t_tts_start": 1796651522316.712,
+      "t_tts_first": 1796651522316.714,
+      "tts_cached": true,
+      "t_first_audio": 1796651522316.761
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651516581.0999,
+       "detected_at": 1796651516621.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651520679.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651522316.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651522329.5,
+       "rid": 16,
+       "last_loud_end": 1796651520679.8,
+       "n1": 1649.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 16,
+        "transcript": "这次出差的预算大概是4800美元。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651521620.5088,
+         "t_call": 1796651522316.096,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651522316.245,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651522316.614,
+         "t_tts_start": 1796651522316.712,
+         "t_tts_first": 1796651522316.714,
+         "tts_cached": true,
+         "t_first_audio": 1796651522316.761
+        },
+        "text": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651522332.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2352,
+         "input_tokens": 2321,
+         "output_tokens": 31,
+         "input_token_details": {
+          "text_tokens": 1449,
+          "audio_tokens": 872,
+          "image_tokens": 0,
+          "cached_tokens": 2176,
+          "cached_tokens_details": {
+           "text_tokens": 1408,
+           "audio_tokens": 768,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 31,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651525282.4,
+       "reason": "end",
+       "rid": 16
+      }
+     ],
+     "key_facts": [
+      "4800|四千八百|4,800"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh07",
+     "group": "zh",
+     "clip_seconds": 4.1,
+     "last_loud_end": 1796651529362.3,
+     "play_start_t": 1796651530940,
+     "n1_ms": 1577.7,
+     "early_starts": 0,
+     "transcript": "我是2021年 我是2021年\n4月入职的。",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651530309.952,
+      "t_call": 1796651530919.413,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651530919.444,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651530919.7922,
+      "t_tts_start": 1796651530920.712,
+      "t_tts_first": 1796651530920.716,
+      "tts_cached": true,
+      "t_first_audio": 1796651530924.213
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651525663.7,
+       "detected_at": 1796651525703.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651527661.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651528021,
+       "detected_at": 1796651528061,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651529192.4,
+       "d": {
+        "type": "merged",
+        "t": 1796651529192.227
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651529216.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2428,
+         "input_tokens": 2406,
+         "output_tokens": 22,
+         "input_token_details": {
+          "text_tokens": 1507,
+          "audio_tokens": 899,
+          "image_tokens": 0,
+          "cached_tokens": 2304,
+          "cached_tokens_details": {
+           "text_tokens": 1472,
+           "audio_tokens": 832,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 22,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651529362.3
+      },
+      {
+       "type": "usage",
+       "t": 1796651530919.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651530940,
+       "rid": 17,
+       "last_loud_end": 1796651529362.3,
+       "n1": 1577.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 17,
+        "transcript": "我是2021年 我是2021年\n4月入职的。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651530309.952,
+         "t_call": 1796651530919.413,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651530919.444,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651530919.7922,
+         "t_tts_start": 1796651530920.712,
+         "t_tts_first": 1796651530920.716,
+         "tts_cached": true,
+         "t_first_audio": 1796651530924.213
+        },
+        "text": "What is your position and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651530948.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2496,
+         "input_tokens": 2467,
+         "output_tokens": 29,
+         "input_token_details": {
+          "text_tokens": 1549,
+          "audio_tokens": 918,
+          "image_tokens": 0,
+          "cached_tokens": 2432,
+          "cached_tokens_details": {
+           "text_tokens": 1536,
+           "audio_tokens": 896,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651535186.4,
+       "reason": "end",
+       "rid": 17
+      }
+     ],
+     "key_facts": [
+      "2021年4月|二零二一年四月|二〇二一年四月"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh08",
+     "group": "zh",
+     "clip_seconds": 5.25,
+     "last_loud_end": 1796651540242.5,
+     "play_start_t": 1796651541935,
+     "n1_ms": 1692.5,
+     "early_starts": 0,
+     "transcript": "我住在西雅图市中心的海港松酒店。",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651541188.66,
+      "t_call": 1796651541920.6409,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651541920.6619,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651541920.8052,
+      "t_tts_start": 1796651541923.317,
+      "t_tts_first": 1796651541923.32,
+      "tts_cached": true,
+      "t_first_audio": 1796651541923.41
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651535541.0999,
+       "detected_at": 1796651535581.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651535943.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651536341,
+       "detected_at": 1796651536381,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651540242.5
+      },
+      {
+       "type": "usage",
+       "t": 1796651541920.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651541935,
+       "rid": 18,
+       "last_loud_end": 1796651540242.5,
+       "n1": 1692.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 18,
+        "transcript": "我住在西雅图市中心的海港松酒店。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651541188.66,
+         "t_call": 1796651541920.6409,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651541920.6619,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651541920.8052,
+         "t_tts_start": 1796651541923.317,
+         "t_tts_first": 1796651541923.32,
+         "tts_cached": true,
+         "t_first_audio": 1796651541923.41
+        },
+        "text": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651541951.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2616,
+         "input_tokens": 2584,
+         "output_tokens": 32,
+         "input_token_details": {
+          "text_tokens": 1612,
+          "audio_tokens": 972,
+          "image_tokens": 0,
+          "cached_tokens": 2432,
+          "cached_tokens_details": {
+           "text_tokens": 1536,
+           "audio_tokens": 896,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 32,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651545383.8,
+       "reason": "end",
+       "rid": 18
+      }
+     ],
+     "key_facts": [
+      "海港松"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh09",
+     "group": "zh",
+     "clip_seconds": 5.4,
+     "last_loud_end": 1796651550461.0999,
+     "play_start_t": 1796651552552.3,
+     "n1_ms": 2091.2,
+     "early_starts": 0,
+     "transcript": "我是高级产品经理，向产品副总裁汇报。",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651551515.049,
+      "t_call": 1796651552534.4583,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651552534.4907,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651552534.658,
+      "t_tts_start": 1796651552535.194,
+      "t_tts_first": 1796651552535.198,
+      "tts_cached": true,
+      "t_first_audio": 1796651552535.417
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651545722.4,
+       "detected_at": 1796651545762.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651547879.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651548421.0999,
+       "detected_at": 1796651548461.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651550461.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796651552534.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651552552.3,
+       "rid": 19,
+       "last_loud_end": 1796651550461.0999,
+       "n1": 2091.2001953125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 19,
+        "transcript": "我是高级产品经理，向产品副总裁汇报。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651551515.049,
+         "t_call": 1796651552534.4583,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651552534.4907,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651552534.658,
+         "t_tts_start": 1796651552535.194,
+         "t_tts_first": 1796651552535.198,
+         "tts_cached": true,
+         "t_first_audio": 1796651552535.417
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651552566.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2759,
+         "input_tokens": 2701,
+         "output_tokens": 58,
+         "input_token_details": {
+          "text_tokens": 1674,
+          "audio_tokens": 1027,
+          "image_tokens": 0,
+          "cached_tokens": 2560,
+          "cached_tokens_details": {
+           "text_tokens": 1600,
+           "audio_tokens": 960,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 58,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651557655.5999,
+       "reason": "end",
+       "rid": 19
+      }
+     ],
+     "key_facts": [
+      "高级产品经理"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "zh10",
+     "group": "zh",
+     "clip_seconds": 6.65,
+     "last_loud_end": 1796651563863.5999,
+     "play_start_t": 1796651565609.4,
+     "n1_ms": 1745.8,
+     "early_starts": 0,
+     "transcript": "我3月16号回成都， 我3月16号回成都，\n4月有一个产品要上线。",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651564819.5461,
+      "t_call": 1796651565595.687,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651565595.7,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651565595.8591,
+      "t_tts_start": 1796651565595.9338,
+      "t_tts_first": 1796651565595.936,
+      "tts_cached": true,
+      "t_first_audio": 1796651565595.958
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651557999.7,
+       "detected_at": 1796651558039.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651560701.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651561322.4,
+       "detected_at": 1796651561362.4,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651562846.4,
+       "d": {
+        "type": "merged",
+        "t": 1796651562846.2222
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651562875,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2886,
+         "input_tokens": 2799,
+         "output_tokens": 87,
+         "input_token_details": {
+          "text_tokens": 1737,
+          "audio_tokens": 1062,
+          "image_tokens": 0,
+          "cached_tokens": 2688,
+          "cached_tokens_details": {
+           "text_tokens": 1664,
+           "audio_tokens": 1024,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 87,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651563863.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651565596,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651565609.4,
+       "rid": 20,
+       "last_loud_end": 1796651563863.5999,
+       "n1": 1745.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 20,
+        "transcript": "我3月16号回成都， 我3月16号回成都，\n4月有一个产品要上线。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651564819.5461,
+         "t_call": 1796651565595.687,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651565595.7,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651565595.8591,
+         "t_tts_start": 1796651565595.9338,
+         "t_tts_first": 1796651565595.936,
+         "tts_cached": true,
+         "t_first_audio": 1796651565595.958
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651565633.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2914,
+         "input_tokens": 2878,
+         "output_tokens": 36,
+         "input_token_details": {
+          "text_tokens": 1783,
+          "audio_tokens": 1095,
+          "image_tokens": 0,
+          "cached_tokens": 2688,
+          "cached_tokens_details": {
+           "text_tokens": 1664,
+           "audio_tokens": 1024,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 36,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651569559.7,
+       "reason": "end",
+       "rid": 20
+      }
+     ],
+     "key_facts": [
+      "3月16|三月十六"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix01",
+     "group": "mix",
+     "clip_seconds": 5.85,
+     "last_loud_end": 1796651575661,
+     "play_start_t": 1796651577423.5999,
+     "n1_ms": 1762.6,
+     "early_starts": 0,
+     "transcript": "我去参加 Pacific Game Expo 我去参加 Pacific Game Expo\n在西雅图",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651576669.0923,
+      "t_call": 1796651577405.169,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651577405.231,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651577405.542,
+      "t_tts_start": 1796651577406.806,
+      "t_tts_first": 1796651577406.81,
+      "tts_cached": true,
+      "t_first_audio": 1796651577407.193
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651569983.5999,
+       "detected_at": 1796651570023.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651571623.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651572063.5999,
+       "detected_at": 1796651572103.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651572599.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651572959.5999,
+       "detected_at": 1796651572999.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651573901
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651574479.7,
+       "detected_at": 1796651574519.7,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651575546.0999,
+       "d": {
+        "type": "merged",
+        "t": 1796651575545.852
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651575581.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3016,
+         "input_tokens": 2992,
+         "output_tokens": 24,
+         "input_token_details": {
+          "text_tokens": 1850,
+          "audio_tokens": 1142,
+          "image_tokens": 0,
+          "cached_tokens": 2816,
+          "cached_tokens_details": {
+           "text_tokens": 1728,
+           "audio_tokens": 1088,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651575661
+      },
+      {
+       "type": "usage",
+       "t": 1796651577405.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651577423.5999,
+       "rid": 21,
+       "last_loud_end": 1796651575661,
+       "n1": 1762.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 21,
+        "transcript": "我去参加 Pacific Game Expo 我去参加 Pacific Game Expo\n在西雅图",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651576669.0923,
+         "t_call": 1796651577405.169,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651577405.231,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651577405.542,
+         "t_tts_start": 1796651577406.806,
+         "t_tts_first": 1796651577406.81,
+         "tts_cached": true,
+         "t_first_audio": 1796651577407.193
+        },
+        "text": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651577437.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3084,
+         "input_tokens": 3055,
+         "output_tokens": 29,
+         "input_token_details": {
+          "text_tokens": 1894,
+          "audio_tokens": 1161,
+          "image_tokens": 0,
+          "cached_tokens": 2944,
+          "cached_tokens_details": {
+           "text_tokens": 1856,
+           "audio_tokens": 1088,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651581021,
+       "reason": "end",
+       "rid": 21
+      }
+     ],
+     "key_facts": [
+      "pacific game expo"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix02",
+     "group": "mix",
+     "clip_seconds": 6.1,
+     "last_loud_end": 1796651586999.5999,
+     "play_start_t": 1796651590486.5999,
+     "n1_ms": 3487,
+     "early_starts": 0,
+     "transcript": "邀请方是 Northgate Publishing 邀请方是 Northgate Publishing\n他们是我们的发行伙伴。",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651587960.7073,
+      "t_call": 1796651590473.072,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651590473.0999,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651590473.3389,
+      "t_tts_start": 1796651590474.0142,
+      "t_tts_first": 1796651590474.019,
+      "tts_cached": true,
+      "t_first_audio": 1796651590474.05
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651581381,
+       "detected_at": 1796651581421,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651584141.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651584682.3,
+       "detected_at": 1796651584722.3,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651585781.4,
+       "d": {
+        "type": "merged",
+        "t": 1796651585781.014
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651585819.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3174,
+         "input_tokens": 3150,
+         "output_tokens": 24,
+         "input_token_details": {
+          "text_tokens": 1954,
+          "audio_tokens": 1196,
+          "image_tokens": 0,
+          "cached_tokens": 3072,
+          "cached_tokens_details": {
+           "text_tokens": 1920,
+           "audio_tokens": 1152,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651585639.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651585983.7,
+       "detected_at": 1796651586023.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651586999.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651590472.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3471,
+         "input_tokens": 3225,
+         "output_tokens": 246,
+         "input_token_details": {
+          "text_tokens": 1998,
+          "audio_tokens": 1227,
+          "image_tokens": 0,
+          "cached_tokens": 3072,
+          "cached_tokens_details": {
+           "text_tokens": 1920,
+           "audio_tokens": 1152,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 181,
+          "audio_tokens": 65,
+          "reasoning_tokens": 121
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651590473.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651590486.5999,
+       "rid": 22,
+       "last_loud_end": 1796651586999.5999,
+       "n1": 3487,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 22,
+        "transcript": "邀请方是 Northgate Publishing 邀请方是 Northgate Publishing\n他们是我们的发行伙伴。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651587960.7073,
+         "t_call": 1796651590473.072,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651590473.0999,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651590473.3389,
+         "t_tts_start": 1796651590474.0142,
+         "t_tts_first": 1796651590474.019,
+         "tts_cached": true,
+         "t_first_audio": 1796651590474.05
+        },
+        "text": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651593436.9,
+       "reason": "end",
+       "rid": 22
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix03",
+     "group": "mix",
+     "clip_seconds": 5.75,
+     "last_loud_end": 1796651599143.5999,
+     "play_start_t": 1796651601500,
+     "n1_ms": 2356.4,
+     "early_starts": 0,
+     "transcript": "我在 Starwave Interactive 做 Senior Product Manager.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651600272.037,
+      "t_call": 1796651601485.223,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651601485.243,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651601485.379,
+      "t_tts_start": 1796651601485.524,
+      "t_tts_first": 1796651601485.5261,
+      "tts_cached": true,
+      "t_first_audio": 1796651601485.556
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651593839.5999,
+       "detected_at": 1796651593879.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651596359.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651596821,
+       "detected_at": 1796651596861,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651599143.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651601485.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651601500,
+       "rid": 23,
+       "last_loud_end": 1796651599143.5999,
+       "n1": 2356.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 23,
+        "transcript": "我在 Starwave Interactive 做 Senior Product Manager.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651600272.037,
+         "t_call": 1796651601485.223,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651601485.243,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651601485.379,
+         "t_tts_start": 1796651601485.524,
+         "t_tts_first": 1796651601485.5261,
+         "tts_cached": true,
+         "t_first_audio": 1796651601485.556
+        },
+        "text": "What is your position and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651601522.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3445,
+         "input_tokens": 3364,
+         "output_tokens": 81,
+         "input_token_details": {
+          "text_tokens": 2075,
+          "audio_tokens": 1289,
+          "image_tokens": 0,
+          "cached_tokens": 3200,
+          "cached_tokens_details": {
+           "text_tokens": 1984,
+           "audio_tokens": 1216,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 81,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651605746.3,
+       "reason": "end",
+       "rid": 23
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive",
+      "senior product manager"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "mix04",
+     "group": "mix",
+     "clip_seconds": 5.0,
+     "last_loud_end": 1796651610663.5999,
+     "play_start_t": 1796651612374.0999,
+     "n1_ms": 1710.5,
+     "early_starts": 0,
+     "transcript": "我住 Harbor Pine Hotel，离展馆很近。",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651611593.806,
+      "t_call": 1796651612359.31,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651612359.326,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651612359.451,
+      "t_tts_start": 1796651612360.718,
+      "t_tts_first": 1796651612360.721,
+      "tts_cached": true,
+      "t_first_audio": 1796651612360.971
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651606122.4,
+       "detected_at": 1796651606162.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651606743.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651607183.7,
+       "detected_at": 1796651607223.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651608621
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651609199.7,
+       "detected_at": 1796651609239.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651610663.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651612360.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651612374.0999,
+       "rid": 24,
+       "last_loud_end": 1796651610663.5999,
+       "n1": 1710.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 24,
+        "transcript": "我住 Harbor Pine Hotel，离展馆很近。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651611593.806,
+         "t_call": 1796651612359.31,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651612359.326,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651612359.451,
+         "t_tts_start": 1796651612360.718,
+         "t_tts_first": 1796651612360.721,
+         "tts_cached": true,
+         "t_first_audio": 1796651612360.971
+        },
+        "text": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651612489.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3509,
+         "input_tokens": 3479,
+         "output_tokens": 30,
+         "input_token_details": {
+          "text_tokens": 2137,
+          "audio_tokens": 1342,
+          "image_tokens": 0,
+          "cached_tokens": 3264,
+          "cached_tokens_details": {
+           "text_tokens": 2048,
+           "audio_tokens": 1216,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 30,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651615821.0999,
+       "reason": "end",
+       "rid": 24
+      }
+     ],
+     "key_facts": [
+      "harbor pine|harbour pine"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "mix05",
+     "group": "mix",
+     "clip_seconds": 7.2,
+     "last_loud_end": 1796651621959.5999,
+     "play_start_t": 1796651623751.3,
+     "n1_ms": 1791.7,
+     "early_starts": 0,
+     "transcript": "对方的联系人是 Daniel Mercer，我们开过两次视频会议。",
+     "interviewer_text": "What is the purpose of your trip to the United States?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651622992.856,
+      "t_call": 1796651623734.9329,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651623734.963,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651623735.142,
+      "t_tts_start": 1796651623735.2322,
+      "t_tts_first": 1796651623735.2332,
+      "tts_cached": true,
+      "t_first_audio": 1796651623735.288
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651616362.3,
+       "detected_at": 1796651616402.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651618002.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651618383.7,
+       "detected_at": 1796651618423.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651619319.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651619781,
+       "detected_at": 1796651619821,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651621959.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651623736.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651623751.3,
+       "rid": 25,
+       "last_loud_end": 1796651621959.5999,
+       "n1": 1791.7001953125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 25,
+        "transcript": "对方的联系人是 Daniel Mercer，我们开过两次视频会议。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651622992.856,
+         "t_call": 1796651623734.9329,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651623734.963,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651623735.142,
+         "t_tts_start": 1796651623735.2322,
+         "t_tts_first": 1796651623735.2332,
+         "tts_cached": true,
+         "t_first_audio": 1796651623735.288
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651623772.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3634,
+         "input_tokens": 3601,
+         "output_tokens": 33,
+         "input_token_details": {
+          "text_tokens": 2197,
+          "audio_tokens": 1404,
+          "image_tokens": 0,
+          "cached_tokens": 3392,
+          "cached_tokens_details": {
+           "text_tokens": 2112,
+           "audio_tokens": 1280,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 33,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651628855.5999,
+       "reason": "end",
+       "rid": 25
+      }
+     ],
+     "key_facts": [
+      "daniel mercer"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc01",
+     "group": "accent",
+     "clip_seconds": 5.35,
+     "last_loud_end": 1796651634301.0999,
+     "play_start_t": 1796651636099.5999,
+     "n1_ms": 1798.5,
+     "early_starts": 0,
+     "transcript": "I go to Seattle for the Pacific Game Expo for seven days.",
+     "interviewer_text": "Where will you go and how long will you stay?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651635260.555,
+      "t_call": 1796651636081.6892,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651636081.7039,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651636081.8281,
+      "t_tts_start": 1796651636082.398,
+      "t_tts_first": 1796651636082.405,
+      "tts_cached": true,
+      "t_first_audio": 1796651636082.573
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651629199.7,
+       "detected_at": 1796651629239.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651630743.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651631141,
+       "detected_at": 1796651631181,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651632679.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651633221,
+       "detected_at": 1796651633261,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651634301.0999
+      },
+      {
+       "type": "usage",
+       "t": 1796651636083.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651636099.5999,
+       "rid": 26,
+       "last_loud_end": 1796651634301.0999,
+       "n1": 1798.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 26,
+        "transcript": "I go to Seattle for the Pacific Game Expo for seven days.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651635260.555,
+         "t_call": 1796651636081.6892,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651636081.7039,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651636081.8281,
+         "t_tts_start": 1796651636082.398,
+         "t_tts_first": 1796651636082.405,
+         "tts_cached": true,
+         "t_first_audio": 1796651636082.573
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651636109.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3753,
+         "input_tokens": 3722,
+         "output_tokens": 31,
+         "input_token_details": {
+          "text_tokens": 2262,
+          "audio_tokens": 1460,
+          "image_tokens": 0,
+          "cached_tokens": 3584,
+          "cached_tokens_details": {
+           "text_tokens": 2176,
+           "audio_tokens": 1408,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 31,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651640050.2,
+       "reason": "end",
+       "rid": 26
+      }
+     ],
+     "key_facts": [
+      "pacific game expo",
+      "seven days|7 days"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "acc02",
+     "group": "accent",
+     "clip_seconds": 4.35,
+     "last_loud_end": 1796651644519.5999,
+     "play_start_t": 1796651646782.4,
+     "n1_ms": 2262.8,
+     "early_starts": 0,
+     "transcript": "Northgate Publishing invited us. Northgate Publishing invited us.\nThey are a game publisher.",
+     "interviewer_text": "Who invited you, and what does that company do?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651645722.485,
+      "t_call": 1796651646768.164,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651646768.179,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651646768.311,
+      "t_tts_start": 1796651646768.384,
+      "t_tts_first": 1796651646768.385,
+      "tts_cached": true,
+      "t_first_audio": 1796651646768.404
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651640421,
+       "detected_at": 1796651640461,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651642599.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651643263.5999,
+       "detected_at": 1796651643303.5999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651644355.2,
+       "d": {
+        "type": "merged",
+        "t": 1796651644353.7249
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651644470.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3834,
+         "input_tokens": 3810,
+         "output_tokens": 24,
+         "input_token_details": {
+          "text_tokens": 2324,
+          "audio_tokens": 1486,
+          "image_tokens": 0,
+          "cached_tokens": 3712,
+          "cached_tokens_details": {
+           "text_tokens": 2240,
+           "audio_tokens": 1472,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651644519.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651646769.5999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651646782.4,
+       "rid": 27,
+       "last_loud_end": 1796651644519.5999,
+       "n1": 2262.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 27,
+        "transcript": "Northgate Publishing invited us. Northgate Publishing invited us.\nThey are a game publisher.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651645722.485,
+         "t_call": 1796651646768.164,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651646768.179,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651646768.311,
+         "t_tts_start": 1796651646768.384,
+         "t_tts_first": 1796651646768.385,
+         "tts_cached": true,
+         "t_first_audio": 1796651646768.404
+        },
+        "text": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651646801.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3906,
+         "input_tokens": 3875,
+         "output_tokens": 31,
+         "input_token_details": {
+          "text_tokens": 2368,
+          "audio_tokens": 1507,
+          "image_tokens": 0,
+          "cached_tokens": 3840,
+          "cached_tokens_details": {
+           "text_tokens": 2368,
+           "audio_tokens": 1472,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 31,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651650381.0999,
+       "reason": "end",
+       "rid": 27
+      }
+     ],
+     "key_facts": [
+      "northgate publishing"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc03",
+     "group": "accent",
+     "clip_seconds": 6.2,
+     "last_loud_end": 1796651656199.5999,
+     "play_start_t": 1796651658117.2,
+     "n1_ms": 1917.6,
+     "early_starts": 0,
+     "transcript": "The company pays. The company pays.\nThe budget is $4,800.",
+     "interviewer_text": "Who is paying for this trip?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651657180.7969,
+      "t_call": 1796651658102.75,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651658102.7788,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651658102.929,
+      "t_tts_start": 1796651658103.152,
+      "t_tts_first": 1796651658103.1548,
+      "tts_cached": true,
+      "t_first_audio": 1796651658103.204
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651650783.5999,
+       "detected_at": 1796651650823.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651652199.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651652879.5999,
+       "detected_at": 1796651652919.5999,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651654016.4,
+       "d": {
+        "type": "merged",
+        "t": 1796651654014.9583
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651654049.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3978,
+         "input_tokens": 3956,
+         "output_tokens": 22,
+         "input_token_details": {
+          "text_tokens": 2430,
+          "audio_tokens": 1526,
+          "image_tokens": 0,
+          "cached_tokens": 3840,
+          "cached_tokens_details": {
+           "text_tokens": 2368,
+           "audio_tokens": 1472,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 22,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651656199.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651658104.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 4071,
+         "input_tokens": 4040,
+         "output_tokens": 31,
+         "input_token_details": {
+          "text_tokens": 2472,
+          "audio_tokens": 1568,
+          "image_tokens": 0,
+          "cached_tokens": 3968,
+          "cached_tokens_details": {
+           "text_tokens": 2432,
+           "audio_tokens": 1536,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 31,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651658104.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651658117.2,
+       "rid": 28,
+       "last_loud_end": 1796651656199.5999,
+       "n1": 1917.60009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 28,
+        "transcript": "The company pays. The company pays.\nThe budget is $4,800.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651657180.7969,
+         "t_call": 1796651658102.75,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651658102.7788,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651658102.929,
+         "t_tts_start": 1796651658103.152,
+         "t_tts_first": 1796651658103.1548,
+         "tts_cached": true,
+         "t_first_audio": 1796651658103.204
+        },
+        "text": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651661068.9,
+       "reason": "end",
+       "rid": 28
+      }
+     ],
+     "key_facts": [
+      "4800|four thousand eight hundred"
+     ],
+     "key_facts_hit": [
+      true
+     ]
+    },
+    {
+     "clip": "acc04",
+     "group": "accent",
+     "clip_seconds": 5.15,
+     "last_loud_end": 1796651665943.5999,
+     "play_start_t": 1796651667713.3,
+     "n1_ms": 1769.7,
+     "early_starts": 0,
+     "transcript": "I joined Starwave Interactive in April 2021.",
+     "interviewer_text": "What is your position and how long have you worked at your company?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651666901.6562,
+      "t_call": 1796651667697.126,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651667697.142,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651667697.307,
+      "t_tts_start": 1796651667697.64,
+      "t_tts_first": 1796651667697.645,
+      "tts_cached": true,
+      "t_first_audio": 1796651667697.707
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651661503.5999,
+       "detected_at": 1796651661543.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651663879.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651664303.5999,
+       "detected_at": 1796651664343.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651665943.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796651667698.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651667713.3,
+       "rid": 29,
+       "last_loud_end": 1796651665943.5999,
+       "n1": 1769.7001953125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 29,
+        "transcript": "I joined Starwave Interactive in April 2021.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651666901.6562,
+         "t_call": 1796651667697.126,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651667697.142,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651667697.307,
+         "t_tts_start": 1796651667697.64,
+         "t_tts_first": 1796651667697.645,
+         "tts_cached": true,
+         "t_first_audio": 1796651667697.707
+        },
+        "text": "What is your position and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651667721.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 4178,
+         "input_tokens": 4149,
+         "output_tokens": 29,
+         "input_token_details": {
+          "text_tokens": 2530,
+          "audio_tokens": 1619,
+          "image_tokens": 0,
+          "cached_tokens": 3968,
+          "cached_tokens_details": {
+           "text_tokens": 2432,
+           "audio_tokens": 1536,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651671959.7,
+       "reason": "end",
+       "rid": 29
+      }
+     ],
+     "key_facts": [
+      "starwave interactive|star wave interactive",
+      "april 2021|april twenty twenty-one|april twenty twenty one"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    },
+    {
+     "clip": "acc05",
+     "group": "accent",
+     "clip_seconds": 5.1,
+     "last_loud_end": 1796651677100.9,
+     "play_start_t": 1796651678948.5999,
+     "n1_ms": 1847.7,
+     "early_starts": 0,
+     "transcript": "I come back on March 16th. I come back on March 16th.\nMy daughter is in Chengdu.",
+     "interviewer_text": "What will you do after you return to China?",
+     "action": "next",
+     "relay_timings": {
+      "t_vad_stop": 1796651678073.031,
+      "t_call": 1796651678934.476,
+      "silence_ms": 500,
+      "t_ctrl_done": 1796651678934.498,
+      "ctrl_ok": true,
+      "t_say_sent": 1796651678934.657,
+      "t_tts_start": 1796651678934.886,
+      "t_tts_first": 1796651678934.888,
+      "tts_cached": true,
+      "t_first_audio": 1796651678934.958
+     },
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651672282.3,
+       "detected_at": 1796651672322.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651674423.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651675220.9,
+       "detected_at": 1796651675260.9,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651676480.9,
+       "d": {
+        "type": "merged",
+        "t": 1796651676479.288
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651676509.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 4279,
+         "input_tokens": 4242,
+         "output_tokens": 37,
+         "input_token_details": {
+          "text_tokens": 2593,
+          "audio_tokens": 1649,
+          "image_tokens": 0,
+          "cached_tokens": 4032,
+          "cached_tokens_details": {
+           "text_tokens": 2496,
+           "audio_tokens": 1536,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 37,
+          "audio_tokens": 0,
+          "reasoning_tokens": 10
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651677100.9
+      },
+      {
+       "type": "usage",
+       "t": 1796651678936.0999,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "instant",
+        "usage": null
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651678948.5999,
+       "rid": 30,
+       "last_loud_end": 1796651677100.9,
+       "n1": 1847.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 30,
+        "transcript": "I come back on March 16th. I come back on March 16th.\nMy daughter is in Chengdu.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796651678073.031,
+         "t_call": 1796651678934.476,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796651678934.498,
+         "ctrl_ok": true,
+         "t_say_sent": 1796651678934.657,
+         "t_tts_start": 1796651678934.886,
+         "t_tts_first": 1796651678934.888,
+         "tts_cached": true,
+         "t_first_audio": 1796651678934.958
+        },
+        "text": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651678979.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 4351,
+         "input_tokens": 4316,
+         "output_tokens": 35,
+         "input_token_details": {
+          "text_tokens": 2640,
+          "audio_tokens": 1676,
+          "image_tokens": 0,
+          "cached_tokens": 4160,
+          "cached_tokens_details": {
+           "text_tokens": 2560,
+           "audio_tokens": 1600,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 35,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651682396.9,
+       "reason": "end",
+       "rid": 30
+      }
+     ],
+     "key_facts": [
+      "march 16|march sixteenth",
+      "chengdu"
+     ],
+     "key_facts_hit": [
+      true,
+      true
+     ]
+    }
+   ],
+   "session_events": [
+    {
+     "type": "upstream",
+     "t": 1796651329386.8,
+     "d": {
+      "type": "upstream",
+      "what": "realtime_connected",
+      "ms": 1178
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330659.4,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 19,
+       "output_tokens": 76,
+       "total_tokens": 95
+      },
+      "chars": 28
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330715.2,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 23,
+       "output_tokens": 95,
+       "total_tokens": 118
+      },
+      "chars": 47
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330721.0999,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 26,
+       "output_tokens": 111,
+       "total_tokens": 137
+      },
+      "chars": 67
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330726.5,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 23,
+       "output_tokens": 102,
+       "total_tokens": 125
+      },
+      "chars": 45
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330742.3,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 22,
+       "output_tokens": 91,
+       "total_tokens": 113
+      },
+      "chars": 43
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651330979.4,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 126,
+       "total_tokens": 150
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "ready",
+     "t": 1796651330980.0999,
+     "connect_ms": 2775.199951171875,
+     "resumed": false,
+     "history_len": 1
+    },
+    {
+     "type": "usage",
+     "t": 1796651342610.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651342652,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 505,
+       "input_tokens": 475,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 422,
+        "audio_tokens": 53,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651352343.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651352455.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 616,
+       "input_tokens": 582,
+       "output_tokens": 34,
+       "input_token_details": {
+        "text_tokens": 483,
+        "audio_tokens": 99,
+        "image_tokens": 0,
+        "cached_tokens": 512,
+        "cached_tokens_details": {
+         "text_tokens": 448,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 34,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651363003.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651363033.7,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 735,
+       "input_tokens": 705,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 548,
+        "audio_tokens": 157,
+        "image_tokens": 0,
+        "cached_tokens": 512,
+        "cached_tokens_details": {
+         "text_tokens": 448,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651372470.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651372505.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 845,
+       "input_tokens": 815,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 605,
+        "audio_tokens": 210,
+        "image_tokens": 0,
+        "cached_tokens": 640,
+        "cached_tokens_details": {
+         "text_tokens": 512,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651379750.3,
+     "d": {
+      "type": "merged",
+      "t": 1796651379750.081
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651379785.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 938,
+       "input_tokens": 892,
+       "output_tokens": 46,
+       "input_token_details": {
+        "text_tokens": 669,
+        "audio_tokens": 223,
+        "image_tokens": 0,
+        "cached_tokens": 704,
+        "cached_tokens_details": {
+         "text_tokens": 576,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 46,
+        "audio_tokens": 0,
+        "reasoning_tokens": 26
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651383111.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651383142.5999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 995,
+       "input_tokens": 970,
+       "output_tokens": 25,
+       "input_token_details": {
+        "text_tokens": 709,
+        "audio_tokens": 261,
+        "image_tokens": 0,
+        "cached_tokens": 832,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651393464.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651393491,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1112,
+       "input_tokens": 1082,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 764,
+        "audio_tokens": 318,
+        "image_tokens": 0,
+        "cached_tokens": 832,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651404354.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651404354.7,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1210,
+       "input_tokens": 1182,
+       "output_tokens": 28,
+       "input_token_details": {
+        "text_tokens": 826,
+        "audio_tokens": 356,
+        "image_tokens": 0,
+        "cached_tokens": 1024,
+        "cached_tokens_details": {
+         "text_tokens": 768,
+         "audio_tokens": 256,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 28,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651414742.9,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651414851.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1322,
+       "input_tokens": 1292,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 885,
+        "audio_tokens": 407,
+        "image_tokens": 0,
+        "cached_tokens": 1152,
+        "cached_tokens_details": {
+         "text_tokens": 832,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651424899.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651424935.7,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1436,
+       "input_tokens": 1402,
+       "output_tokens": 34,
+       "input_token_details": {
+        "text_tokens": 946,
+        "audio_tokens": 456,
+        "image_tokens": 0,
+        "cached_tokens": 1280,
+        "cached_tokens_details": {
+         "text_tokens": 896,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 34,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651435380.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651435420.2,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1553,
+       "input_tokens": 1519,
+       "output_tokens": 34,
+       "input_token_details": {
+        "text_tokens": 1007,
+        "audio_tokens": 512,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 34,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651445661.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651445770.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1664,
+       "input_tokens": 1634,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 1075,
+        "audio_tokens": 559,
+        "image_tokens": 0,
+        "cached_tokens": 1536,
+        "cached_tokens_details": {
+         "text_tokens": 1024,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651453900.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 0,
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "input_token_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0
+       }
+      },
+      "status": "failed"
+     }
+    },
+    {
+     "type": "error",
+     "t": 1796651457319.8,
+     "d": {
+      "type": "error",
+      "where": "realtime",
+      "detail": "Conversation already has an active response in progress: resp_EsTPC8bTXiQGYpEGffr2Q. Wait until the response is finished before creating a new one."
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651465059.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 0,
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "input_token_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0
+       }
+      },
+      "status": "failed"
+     }
+    },
+    {
+     "type": "error",
+     "t": 1796651481537.4,
+     "d": {
+      "type": "error",
+      "where": "realtime",
+      "detail": "Conversation already has an active response in progress: resp_EsTPamsSF7BZf2OC6kzQ5. Wait until the response is finished before creating a new one."
+     }
+    },
+    {
+     "type": "error",
+     "t": 1796651484170.3,
+     "d": {
+      "type": "error",
+      "where": "realtime",
+      "detail": "Conversation already has an active response in progress: resp_EsTPamsSF7BZf2OC6kzQ5. Wait until the response is finished before creating a new one."
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651486924.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651486953,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2030,
+       "input_tokens": 1812,
+       "output_tokens": 218,
+       "input_token_details": {
+        "text_tokens": 1159,
+        "audio_tokens": 653,
+        "image_tokens": 0,
+        "cached_tokens": 1408,
+        "cached_tokens_details": {
+         "text_tokens": 960,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 137,
+        "audio_tokens": 81,
+        "reasoning_tokens": 65
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651497810.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651497810.552
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651497848.5999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2090,
+       "input_tokens": 2015,
+       "output_tokens": 75,
+       "input_token_details": {
+        "text_tokens": 1269,
+        "audio_tokens": 746,
+        "image_tokens": 0,
+        "cached_tokens": 1792,
+        "cached_tokens_details": {
+         "text_tokens": 1152,
+         "audio_tokens": 640,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 75,
+        "audio_tokens": 0,
+        "reasoning_tokens": 44
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651501224.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651501347.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2354,
+       "input_tokens": 2087,
+       "output_tokens": 267,
+       "input_token_details": {
+        "text_tokens": 1320,
+        "audio_tokens": 767,
+        "image_tokens": 0,
+        "cached_tokens": 1920,
+        "cached_tokens_details": {
+         "text_tokens": 1216,
+         "audio_tokens": 704,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 267,
+        "audio_tokens": 0,
+        "reasoning_tokens": 229
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651512361.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651512409.2,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2243,
+       "input_tokens": 2214,
+       "output_tokens": 29,
+       "input_token_details": {
+        "text_tokens": 1389,
+        "audio_tokens": 825,
+        "image_tokens": 0,
+        "cached_tokens": 2048,
+        "cached_tokens_details": {
+         "text_tokens": 1280,
+         "audio_tokens": 768,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 29,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651522316.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651522332.2,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2352,
+       "input_tokens": 2321,
+       "output_tokens": 31,
+       "input_token_details": {
+        "text_tokens": 1449,
+        "audio_tokens": 872,
+        "image_tokens": 0,
+        "cached_tokens": 2176,
+        "cached_tokens_details": {
+         "text_tokens": 1408,
+         "audio_tokens": 768,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 31,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651529192.4,
+     "d": {
+      "type": "merged",
+      "t": 1796651529192.227
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651529216.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2428,
+       "input_tokens": 2406,
+       "output_tokens": 22,
+       "input_token_details": {
+        "text_tokens": 1507,
+        "audio_tokens": 899,
+        "image_tokens": 0,
+        "cached_tokens": 2304,
+        "cached_tokens_details": {
+         "text_tokens": 1472,
+         "audio_tokens": 832,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 22,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651530919.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651530948.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2496,
+       "input_tokens": 2467,
+       "output_tokens": 29,
+       "input_token_details": {
+        "text_tokens": 1549,
+        "audio_tokens": 918,
+        "image_tokens": 0,
+        "cached_tokens": 2432,
+        "cached_tokens_details": {
+         "text_tokens": 1536,
+         "audio_tokens": 896,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 29,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651541920.9,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651541951.5999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2616,
+       "input_tokens": 2584,
+       "output_tokens": 32,
+       "input_token_details": {
+        "text_tokens": 1612,
+        "audio_tokens": 972,
+        "image_tokens": 0,
+        "cached_tokens": 2432,
+        "cached_tokens_details": {
+         "text_tokens": 1536,
+         "audio_tokens": 896,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 32,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651552534.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651552566.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2759,
+       "input_tokens": 2701,
+       "output_tokens": 58,
+       "input_token_details": {
+        "text_tokens": 1674,
+        "audio_tokens": 1027,
+        "image_tokens": 0,
+        "cached_tokens": 2560,
+        "cached_tokens_details": {
+         "text_tokens": 1600,
+         "audio_tokens": 960,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 58,
+        "audio_tokens": 0,
+        "reasoning_tokens": 27
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651562846.4,
+     "d": {
+      "type": "merged",
+      "t": 1796651562846.2222
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651562875,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2886,
+       "input_tokens": 2799,
+       "output_tokens": 87,
+       "input_token_details": {
+        "text_tokens": 1737,
+        "audio_tokens": 1062,
+        "image_tokens": 0,
+        "cached_tokens": 2688,
+        "cached_tokens_details": {
+         "text_tokens": 1664,
+         "audio_tokens": 1024,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 87,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651565596,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651565633.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2914,
+       "input_tokens": 2878,
+       "output_tokens": 36,
+       "input_token_details": {
+        "text_tokens": 1783,
+        "audio_tokens": 1095,
+        "image_tokens": 0,
+        "cached_tokens": 2688,
+        "cached_tokens_details": {
+         "text_tokens": 1664,
+         "audio_tokens": 1024,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 36,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651575546.0999,
+     "d": {
+      "type": "merged",
+      "t": 1796651575545.852
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651575581.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3016,
+       "input_tokens": 2992,
+       "output_tokens": 24,
+       "input_token_details": {
+        "text_tokens": 1850,
+        "audio_tokens": 1142,
+        "image_tokens": 0,
+        "cached_tokens": 2816,
+        "cached_tokens_details": {
+         "text_tokens": 1728,
+         "audio_tokens": 1088,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 24,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651577405.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651577437.4,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3084,
+       "input_tokens": 3055,
+       "output_tokens": 29,
+       "input_token_details": {
+        "text_tokens": 1894,
+        "audio_tokens": 1161,
+        "image_tokens": 0,
+        "cached_tokens": 2944,
+        "cached_tokens_details": {
+         "text_tokens": 1856,
+         "audio_tokens": 1088,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 29,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651585781.4,
+     "d": {
+      "type": "merged",
+      "t": 1796651585781.014
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651585819.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3174,
+       "input_tokens": 3150,
+       "output_tokens": 24,
+       "input_token_details": {
+        "text_tokens": 1954,
+        "audio_tokens": 1196,
+        "image_tokens": 0,
+        "cached_tokens": 3072,
+        "cached_tokens_details": {
+         "text_tokens": 1920,
+         "audio_tokens": 1152,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 24,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651590472.4,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3471,
+       "input_tokens": 3225,
+       "output_tokens": 246,
+       "input_token_details": {
+        "text_tokens": 1998,
+        "audio_tokens": 1227,
+        "image_tokens": 0,
+        "cached_tokens": 3072,
+        "cached_tokens_details": {
+         "text_tokens": 1920,
+         "audio_tokens": 1152,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 181,
+        "audio_tokens": 65,
+        "reasoning_tokens": 121
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651590473.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651601485.4,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651601522.7,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3445,
+       "input_tokens": 3364,
+       "output_tokens": 81,
+       "input_token_details": {
+        "text_tokens": 2075,
+        "audio_tokens": 1289,
+        "image_tokens": 0,
+        "cached_tokens": 3200,
+        "cached_tokens_details": {
+         "text_tokens": 1984,
+         "audio_tokens": 1216,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 81,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651612360.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651612489.4,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3509,
+       "input_tokens": 3479,
+       "output_tokens": 30,
+       "input_token_details": {
+        "text_tokens": 2137,
+        "audio_tokens": 1342,
+        "image_tokens": 0,
+        "cached_tokens": 3264,
+        "cached_tokens_details": {
+         "text_tokens": 2048,
+         "audio_tokens": 1216,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 30,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651623736.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651623772.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3634,
+       "input_tokens": 3601,
+       "output_tokens": 33,
+       "input_token_details": {
+        "text_tokens": 2197,
+        "audio_tokens": 1404,
+        "image_tokens": 0,
+        "cached_tokens": 3392,
+        "cached_tokens_details": {
+         "text_tokens": 2112,
+         "audio_tokens": 1280,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 33,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651636083.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651636109.2,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3753,
+       "input_tokens": 3722,
+       "output_tokens": 31,
+       "input_token_details": {
+        "text_tokens": 2262,
+        "audio_tokens": 1460,
+        "image_tokens": 0,
+        "cached_tokens": 3584,
+        "cached_tokens_details": {
+         "text_tokens": 2176,
+         "audio_tokens": 1408,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 31,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651644355.2,
+     "d": {
+      "type": "merged",
+      "t": 1796651644353.7249
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651644470.4,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3834,
+       "input_tokens": 3810,
+       "output_tokens": 24,
+       "input_token_details": {
+        "text_tokens": 2324,
+        "audio_tokens": 1486,
+        "image_tokens": 0,
+        "cached_tokens": 3712,
+        "cached_tokens_details": {
+         "text_tokens": 2240,
+         "audio_tokens": 1472,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 24,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651646769.5999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651646801.5999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3906,
+       "input_tokens": 3875,
+       "output_tokens": 31,
+       "input_token_details": {
+        "text_tokens": 2368,
+        "audio_tokens": 1507,
+        "image_tokens": 0,
+        "cached_tokens": 3840,
+        "cached_tokens_details": {
+         "text_tokens": 2368,
+         "audio_tokens": 1472,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 31,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651654016.4,
+     "d": {
+      "type": "merged",
+      "t": 1796651654014.9583
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651654049.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3978,
+       "input_tokens": 3956,
+       "output_tokens": 22,
+       "input_token_details": {
+        "text_tokens": 2430,
+        "audio_tokens": 1526,
+        "image_tokens": 0,
+        "cached_tokens": 3840,
+        "cached_tokens_details": {
+         "text_tokens": 2368,
+         "audio_tokens": 1472,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 22,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651658104.0999,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 4071,
+       "input_tokens": 4040,
+       "output_tokens": 31,
+       "input_token_details": {
+        "text_tokens": 2472,
+        "audio_tokens": 1568,
+        "image_tokens": 0,
+        "cached_tokens": 3968,
+        "cached_tokens_details": {
+         "text_tokens": 2432,
+         "audio_tokens": 1536,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 31,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651658104.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651667698.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651667721.2,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 4178,
+       "input_tokens": 4149,
+       "output_tokens": 29,
+       "input_token_details": {
+        "text_tokens": 2530,
+        "audio_tokens": 1619,
+        "image_tokens": 0,
+        "cached_tokens": 3968,
+        "cached_tokens_details": {
+         "text_tokens": 2432,
+         "audio_tokens": 1536,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 29,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651676480.9,
+     "d": {
+      "type": "merged",
+      "t": 1796651676479.288
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651676509.7,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 4279,
+       "input_tokens": 4242,
+       "output_tokens": 37,
+       "input_token_details": {
+        "text_tokens": 2593,
+        "audio_tokens": 1649,
+        "image_tokens": 0,
+        "cached_tokens": 4032,
+        "cached_tokens_details": {
+         "text_tokens": 2496,
+         "audio_tokens": 1536,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 37,
+        "audio_tokens": 0,
+        "reasoning_tokens": 10
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651678936.0999,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "instant",
+      "usage": null
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651678979.4,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 4351,
+       "input_tokens": 4316,
+       "output_tokens": 35,
+       "input_token_details": {
+        "text_tokens": 2640,
+        "audio_tokens": 1676,
+        "image_tokens": 0,
+        "cached_tokens": 4160,
+        "cached_tokens_details": {
+         "text_tokens": 2560,
+         "audio_tokens": 1600,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 35,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    }
+   ],
+   "summary": {
+    "n1_ms": {
+     "n": 29,
+     "median": 1770,
+     "p95": 3487,
+     "max": 4115,
+     "min": 1496
+    },
+    "no_response": 1,
+    "early_starts": 0
+   }
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   42.2,
+   26.6,
+   35.7,
+   31.1,
+   19
+  ],
+  "median_ms": 31.1
+ },
+ "finished": "2026-12-07 21:54:43 +0800"
+}

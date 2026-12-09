@@ -1,0 +1,541 @@
+{
+ "time": "2026-12-07 22:44:11",
+ "plan": "safe",
+ "说明": "把\"实时会话被中转站以 1008 usage_incomplete 关闭\"的问题测清楚。\n\n不经过浏览器，直接对实时接口回放合成音频（clips/en01.wav 去掉首尾静音后的那句话）。\n场景：\n  pause   说一句 → 停顿 gap 毫秒 → 接着说一句（模拟句中停顿），看会话是否被关\n  barge   让模型说一句长话，开口 delay 毫秒后申请人插话，看会话是否被关\n  early   模型刚被要求开口（还没出声）时申请人就开口\n  conc    同时开 5 个会话\n应答方式 mode：\n  auto          服务端自动应答 + 自动打断（默认配置）\n  no_interrupt  服务端自动应答，不自动打断\n  manual        关掉自动应答和自动打断，由中转在\"说完\"事件后手动触发应答；申请人再开口时不取消\n  manual_cancel 同上，但申请人再开口时由中转发 response.cancel\n结果写 results/realtime-close-probe.json\n用法：uv run python probe_realtime_close.py safe|barge      （full 是首次探测的计划，会触发账号封禁，不要再跑）\n",
+ "summary": {
+  "pause mode=no_interrupt gap=650 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 0
+  },
+  "pause mode=manual gap=650 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 0
+  }
+ },
+ "runs": [
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.51,
+     "session.updated",
+     ""
+    ],
+    [
+     0.57,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.87,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.88,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.88,
+     "response.created",
+     ""
+    ],
+    [
+     5.98,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.42,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     6.46,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     11.64,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.64,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     11.64,
+     "response.created",
+     ""
+    ],
+    [
+     12.31,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     12.35,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.35,
+     "session.updated",
+     ""
+    ],
+    [
+     0.37,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.81,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.81,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.82,
+     "response.created",
+     ""
+    ],
+    [
+     5.93,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.33,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     6.37,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     11.35,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.35,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     11.35,
+     "response.created",
+     ""
+    ],
+    [
+     11.89,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     11.93,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.35,
+     "session.updated",
+     ""
+    ],
+    [
+     0.37,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.85,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.86,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.86,
+     "response.created",
+     ""
+    ],
+    [
+     5.97,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.78,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     6.82,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     11.38,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.38,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     11.39,
+     "response.created",
+     ""
+    ],
+    [
+     12.03,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     12.08,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.35,
+     "session.updated",
+     ""
+    ],
+    [
+     0.37,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.18,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     6.18,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     6.3,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.54,
+     "response.created",
+     ""
+    ],
+    [
+     7.48,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     7.51,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     12.13,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     12.13,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     12.66,
+     "response.created",
+     ""
+    ],
+    [
+     13.3,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     13.44,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.34,
+     "session.updated",
+     ""
+    ],
+    [
+     0.36,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.81,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.82,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.93,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.16,
+     "response.created",
+     ""
+    ],
+    [
+     6.68,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     6.74,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     11.34,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.34,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     11.68,
+     "response.created",
+     ""
+    ],
+    [
+     12.26,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     12.3,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.35,
+     "session.updated",
+     ""
+    ],
+    [
+     0.36,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.98,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.98,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     6.12,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.33,
+     "response.created",
+     ""
+    ],
+    [
+     6.83,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     6.88,
+     "response.done",
+     "completed  usage=有"
+    ],
+    [
+     11.73,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.73,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     12.07,
+     "response.created",
+     ""
+    ],
+    [
+     12.63,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     12.67,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  }
+ ]
+}

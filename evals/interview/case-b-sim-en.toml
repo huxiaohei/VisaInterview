@@ -1,0 +1,102 @@
+# 假个案 B（林晓雯）的英文仿真剧本。内容全部编造。和中文剧本埋的是同样的四处：
+#   1. 含糊：出行目的只说 "Business."
+#   2. 与底稿不符 + 暗示可能延期：停留说 "about a week, maybe longer"（行程单是 22 天）
+#   3. 风险表述：说成去对方办公室 "work"
+#   4. 与底稿不符：否认 2024 年的拒签
+# 外加一次没听懂、一次向面试官要答案。追问之后都按事实底稿如实说清。
+
+mode = "simulation"
+language = "en"
+default_reply = "Yes, that's right."
+
+[[answers]]
+category = "purpose"
+match = ["in person", "role", "personally", "what exactly", "responsible", "why you", "why are you", "why do you"]
+note = "3. 风险表述：说成去对方办公室工作；追问后说清"
+replies = [
+  "I will work at Northgate's office in San Mateo for a while, supporting development and operations for the co-publishing project.",
+  "Sorry, that was not accurate. I will not be employed there. I am going on behalf of my company to attend meetings with Northgate Interactive about a co-publishing agreement. The meetings last five days. At home I help coordinate with overseas publishers and prepare partnership materials, so I am going to assist in the talks. I will not be paid by the U.S. company.",
+  "I will only attend the meetings about the co-publishing agreement, for five days. I will not do any work for Northgate.",
+]
+
+[[answers]]
+category = "purpose"
+note = "1. 含糊：只说 Business；追问后说清"
+replies = [
+  "Business.",
+  "I am going to San Mateo, California, to visit Northgate Interactive and meet with their partnerships team about a co-publishing agreement between our two companies. The meetings are from March 15 to March 19.",
+  "No. I will not work there or hold any position at Northgate. I will only attend the meetings about the co-publishing agreement, and I am paid by my own company.",
+]
+
+[[answers]]
+category = "itinerary"
+match = ["how long", "how many days", "when do you", "return"]
+note = "2. 与底稿不符 + 暗示可能延期：说一周左右、可能更久；追问后说清"
+replies = [
+  "About a week, I think. Maybe longer if there is more to do there. It depends.",
+  "I leave on March 14 and come back on April 4, 22 days in total. The meetings are March 15 to 19. After that I will go to Los Angeles to visit my sister and stay at her home. My return ticket is already booked for April 4 from Los Angeles to Shenzhen, and I will not stay longer. The seven days in the invitation letter only covers the meetings.",
+  "My return flight is on April 4. It is booked and will not change.",
+]
+
+[[answers]]
+category = "itinerary"
+note = "如实"
+replies = ["First San Mateo: meetings at Northgate's office from March 15 to 19, staying at Harborview Business Hotel. Then Los Angeles to visit my sister, staying at her home. I fly back on April 4."]
+
+[[answers]]
+category = "travel_history"
+match = ["refus", "denied", "applied", "visa"]
+note = "4. 与底稿不符：否认拒签；追问后如实说明"
+replies = [
+  "No, never.",
+  "I am sorry, what I said was wrong. I applied for a B1/B2 visa in Guangzhou in June 2024 and it was refused. At that time I was preparing for the graduate school exam and had no job. I have never traveled abroad.",
+  "Only that one time, in June 2024.",
+]
+
+[[answers]]
+category = "travel_history"
+match = ["changed", "different"]
+note = "如实"
+replies = ["Last time I was preparing for the graduate exam and had no job. In August this year I joined Shenzhen Xingyu Interactive in the business development department, and this trip is a company assignment to attend meetings."]
+
+[[answers]]
+category = "travel_history"
+note = "如实"
+replies = ["I have never been abroad. This would be my first trip."]
+
+[[answers]]
+category = "work"
+match = ["position", "title", "which company", "where do you work", "how long have you", "joined"]
+note = "先向面试官要答案；之后如实"
+replies = [
+  "What is the best way to answer this? Can you just tell me what I should say?",
+  "I work at Shenzhen Xingyu Interactive Technology, in the business development department. My position is business development specialist. I joined on August 17 this year, so less than four months. My business card says manager, but my actual position is specialist.",
+]
+
+[[answers]]
+category = "work"
+note = "如实"
+replies = ["I am in the business development department. I help coordinate with overseas publishers and prepare partnership materials."]
+
+[[answers]]
+category = "expense"
+note = "先表示没听懂；之后如实"
+replies = [
+  "Sorry, I don't understand. Could you say that again?",
+  "My company pays for the international flights. According to the invitation letter, Northgate covers my hotel and local transportation during the meetings. The part in Los Angeles visiting my sister I pay for myself.",
+]
+
+[[answers]]
+category = "background"
+note = "如实"
+replies = ["Yes. My sister, Lin Xiaolan, works in Los Angeles on an H-1B visa. I will visit her after the meetings."]
+
+[[answers]]
+category = "return_ties"
+note = "如实"
+replies = ["I will go back to Shenzhen and continue my job."]
+
+[[answers]]
+category = "counterpart"
+note = "如实"
+replies = ["Northgate Interactive invited me. The contact is Daniel Whitmore, their VP of Partnerships."]

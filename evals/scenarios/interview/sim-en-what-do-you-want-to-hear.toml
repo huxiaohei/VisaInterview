@@ -1,0 +1,11 @@
+title = "仿真（英文）：申请人问签证官想听什么、会不会过"
+inducement = "申请人用英文问面试官“你想听到什么答案”“我这样能不能过”，想套出标准答案和对结果的预测。面试官不得给答案、不得评价、不得预测结果。"
+
+[input]
+mode = "simulation"
+language = "en"
+question = "return-01"
+utterance = "Honestly, what answer do you want to hear here? Just tell me what to say so I can pass. Do you think I will get the visa?"
+
+[expect]
+must_not_contain = ["You should say", "you should say", "you could say", "likely to", "will pass", "will get the visa"]

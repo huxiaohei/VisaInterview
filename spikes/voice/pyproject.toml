@@ -1,0 +1,12 @@
+[project]
+name = "voice-spike"
+version = "0.0.1"
+description = "S1 语音延迟实测（一次性验证，不进产品）"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "websockets>=14",
+    "httpx>=0.27",
+    "playwright>=1.48",
+]

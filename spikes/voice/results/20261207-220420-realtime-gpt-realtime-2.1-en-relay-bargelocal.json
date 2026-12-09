@@ -1,0 +1,5370 @@
+{
+ "started": "2026-12-07 22:04:20 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "barge",
+  "silence_ms": 500,
+  "eager_ms": null,
+  "barge_mode": "local",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": null,
+  "ctrl": null,
+  "tts_cache": false,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8772,
+  "tag": "bargelocal",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "barge": {
+   "mode": "local",
+   "tries": [
+    {
+     "i": 0,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40.2,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652266750,
+     "stop_t": 1796652266790.2002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652266750,
+       "detected_at": 1796652266790,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652266790.2002,
+       "reason": "local",
+       "rid": 1,
+       "since_speech_start": 40.2001953125
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652267168.7002
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652267688.6,
+       "detected_at": 1796652267728.6,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652268571.3
+      },
+      {
+       "type": "usage",
+       "t": 1796652270048.9001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 492,
+         "input_tokens": 467,
+         "output_tokens": 25,
+         "input_token_details": {
+          "text_tokens": 440,
+          "audio_tokens": 27,
+          "image_tokens": 0,
+          "cached_tokens": 384,
+          "cached_tokens_details": {
+           "text_tokens": 384,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 25,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652273426.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 640,
+         "completion_tokens": 22,
+         "total_tokens": 662,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652274380.7002,
+       "rid": 2,
+       "last_loud_end": 1796652268571.3,
+       "n1": 5809.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "transcript": "Sorry, could you repeat that?",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652269578.3901,
+         "t_call": 1796652270004.279,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652273426.27,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652273426.4177,
+         "t_first_audio": 1796652274374.6187
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40.2,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652275491.2002,
+     "stop_t": 1796652275531.4001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652275491.2002,
+       "detected_at": 1796652275531.2002,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652275531.4001,
+       "reason": "local",
+       "rid": 2,
+       "since_speech_start": 40.199951171875
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652276112.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652276691.4001,
+       "detected_at": 1796652276731.4001,
+       "was_playing": false
+      },
+      {
+       "type": "spoken",
+       "t": 1796652276954.2002,
+       "d": {
+        "type": "spoken",
+        "rid": 2,
+        "expected": "What is the purpose of your trip to the United States?",
+        "actual": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652276979.1,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 607,
+         "input_tokens": 499,
+         "output_tokens": 108,
+         "input_token_details": {
+          "text_tokens": 472,
+          "audio_tokens": 27,
+          "image_tokens": 0,
+          "cached_tokens": 256,
+          "cached_tokens_details": {
+           "text_tokens": 256,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 39,
+          "audio_tokens": 69,
+          "reasoning_tokens": 13
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652277644.9001,
+       "d": {
+        "type": "merged",
+        "t": 1796652277644.6772
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652277679.9001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 594,
+         "input_tokens": 556,
+         "output_tokens": 38,
+         "input_token_details": {
+          "text_tokens": 515,
+          "audio_tokens": 41,
+          "image_tokens": 0,
+          "cached_tokens": 384,
+          "cached_tokens_details": {
+           "text_tokens": 384,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 38,
+          "audio_tokens": 0,
+          "reasoning_tokens": 16
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652277488.7002
+      },
+      {
+       "type": "usage",
+       "t": 1796652279264.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 638,
+         "input_tokens": 615,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 557,
+          "audio_tokens": 58,
+          "image_tokens": 0,
+          "cached_tokens": 448,
+          "cached_tokens_details": {
+           "text_tokens": 448,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652280252,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 669,
+         "completion_tokens": 24,
+         "total_tokens": 693,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652281262.2002,
+       "rid": 3,
+       "last_loud_end": 1796652277488.7002,
+       "n1": 3773.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "transcript": "Excuse me? I didn't catch that.",
+        "action": "follow_up",
+        "timings": {
+         "t_vad_stop": 1796652278590.891,
+         "t_call": 1796652279234.127,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652280251.769,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652280251.969,
+         "t_first_audio": 1796652281255.884
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652282312.6,
+     "stop_t": 1796652282352.7002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652282312.6,
+       "detected_at": 1796652282352.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652282352.7002,
+       "reason": "local",
+       "rid": 3,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652282688.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652283331.3,
+       "detected_at": 1796652283371.3,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652284087,
+       "d": {
+        "type": "merged",
+        "t": 1796652284086.832
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652284127,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 719,
+         "input_tokens": 699,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 630,
+          "audio_tokens": 69,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652284672.6
+      },
+      {
+       "type": "usage",
+       "t": 1796652286133.2002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 783,
+         "input_tokens": 760,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 670,
+          "audio_tokens": 90,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652287646.7002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 695,
+         "completion_tokens": 22,
+         "total_tokens": 717,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652288688.8,
+       "rid": 4,
+       "last_loud_end": 1796652284672.6,
+       "n1": 4016.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "transcript": "Wait— One moment, please.",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652285632.931,
+         "t_call": 1796652286101.578,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652287646.505,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652287646.6428,
+         "t_first_audio": 1796652288682.6482
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652290088.5,
+     "stop_t": 1796652290128.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652290088.5,
+       "detected_at": 1796652290128.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652290128.5,
+       "reason": "local",
+       "rid": 4,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652290768.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652291272.5,
+       "detected_at": 1796652291312.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652292368.6
+      },
+      {
+       "type": "usage",
+       "t": 1796652294114.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 912,
+         "input_tokens": 864,
+         "output_tokens": 48,
+         "input_token_details": {
+          "text_tokens": 743,
+          "audio_tokens": 121,
+          "image_tokens": 0,
+          "cached_tokens": 704,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 0,
+          "reasoning_tokens": 22
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652295096.7002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 722,
+         "completion_tokens": 22,
+         "total_tokens": 744,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652296159.5,
+       "rid": 5,
+       "last_loud_end": 1796652292368.6,
+       "n1": 3790.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "transcript": "不好意思，请再说一遍。",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652293393.797,
+         "t_call": 1796652294074.358,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652295096.3909,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652295096.523,
+         "t_first_audio": 1796652296153.107
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652297469.8,
+     "stop_t": 1796652297509.9001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652297469.8,
+       "detected_at": 1796652297509.8,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652297509.9001,
+       "reason": "local",
+       "rid": 5,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652297931.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652298488.6,
+       "detected_at": 1796652298528.6,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652299418.4001,
+       "d": {
+        "type": "merged",
+        "t": 1796652299418.231
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652299456,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 972,
+         "input_tokens": 952,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 819,
+          "audio_tokens": 133,
+          "image_tokens": 0,
+          "cached_tokens": 704,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652299269.9001
+      },
+      {
+       "type": "usage",
+       "t": 1796652300766.9001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1031,
+         "input_tokens": 1008,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 859,
+          "audio_tokens": 149,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652301996,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 748,
+         "completion_tokens": 22,
+         "total_tokens": 770,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652303447.2002,
+       "rid": 6,
+       "last_loud_end": 1796652299269.9001,
+       "n1": 4177.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "transcript": "等一下 我没听清。",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652300246.0051,
+         "t_call": 1796652300730.6528,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652301995.882,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652301996.002,
+         "t_first_audio": 1796652303441.035
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652305149.8,
+     "stop_t": 1796652305189.9001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652305149.8,
+       "detected_at": 1796652305189.8,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652305189.9001,
+       "reason": "local",
+       "rid": 6,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652305632.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652306451.2002,
+       "detected_at": 1796652306491.2002,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652307082.5,
+       "d": {
+        "type": "merged",
+        "t": 1796652307082.2668
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652307126,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1111,
+         "input_tokens": 1091,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 932,
+          "audio_tokens": 159,
+          "image_tokens": 0,
+          "cached_tokens": 960,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652307531.2002
+      },
+      {
+       "type": "usage",
+       "t": 1796652309102.7002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1173,
+         "input_tokens": 1150,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 972,
+          "audio_tokens": 178,
+          "image_tokens": 0,
+          "cached_tokens": 960,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652309962.7002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 775,
+         "completion_tokens": 22,
+         "total_tokens": 797,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652311403.7002,
+       "rid": 7,
+       "last_loud_end": 1796652307531.2002,
+       "n1": 3872.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "transcript": "抱歉 可以慢一点吗？",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652308514.5203,
+         "t_call": 1796652309059.333,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652309962.542,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652309962.672,
+         "t_first_audio": 1796652311397.592
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652312851.2002,
+     "stop_t": 1796652312891.2002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652312851.2002,
+       "detected_at": 1796652312891.2002,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652312891.2002,
+       "reason": "local",
+       "rid": 7,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652313291.1
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652313789.8,
+       "detected_at": 1796652313829.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652314672.5
+      },
+      {
+       "type": "usage",
+       "t": 1796652316281.2002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1274,
+         "input_tokens": 1249,
+         "output_tokens": 25,
+         "input_token_details": {
+          "text_tokens": 1045,
+          "audio_tokens": 204,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 25,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652317433.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 801,
+         "completion_tokens": 22,
+         "total_tokens": 823,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652318381.1,
+       "rid": 8,
+       "last_loud_end": 1796652314672.5,
+       "n1": 3708.60009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "transcript": "Sorry, could you repeat that?",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652315689.8088,
+         "t_call": 1796652316246.336,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652317433.423,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652317433.5518,
+         "t_first_audio": 1796652318375.011
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652319491.2002,
+     "stop_t": 1796652319531.2002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652319491.2002,
+       "detected_at": 1796652319531.2002,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652319531.2002,
+       "reason": "local",
+       "rid": 8,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652320091.1
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652320691.2002,
+       "detected_at": 1796652320731.2002,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652321488.5
+      },
+      {
+       "type": "error",
+       "t": 1796652323347.1,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTdCJY6mFyfz7Ict9sRi. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652323487.2002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1371,
+         "input_tokens": 1338,
+         "output_tokens": 33,
+         "input_token_details": {
+          "text_tokens": 1120,
+          "audio_tokens": 218,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 33,
+          "audio_tokens": 0,
+          "reasoning_tokens": 12
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652324644.7002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 822,
+         "completion_tokens": 22,
+         "total_tokens": 844,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652326002,
+       "rid": 9,
+       "last_loud_end": 1796652321488.5,
+       "n1": 4513.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "transcript": "Excuse me",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652323039.289,
+         "t_call": 1796652323451.398,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652324644.4558,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652324644.579,
+         "t_first_audio": 1796652325995.984
+        },
+        "text": "What is the purpose of your trip to the United States?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652327048.7002,
+     "stop_t": 1796652327088.7002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652327048.7002,
+       "detected_at": 1796652327088.7002,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652327088.7002,
+       "reason": "local",
+       "rid": 9,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652327429.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652328051.2002,
+       "detected_at": 1796652328091.2002,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652329118.3,
+       "d": {
+        "type": "merged",
+        "t": 1796652329118.0889
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652329142.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1485,
+         "input_tokens": 1445,
+         "output_tokens": 40,
+         "input_token_details": {
+          "text_tokens": 1199,
+          "audio_tokens": 246,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 40,
+          "audio_tokens": 0,
+          "reasoning_tokens": 20
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652329408.5
+      },
+      {
+       "type": "usage",
+       "t": 1796652330992.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1529,
+         "input_tokens": 1506,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1239,
+          "audio_tokens": 267,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 1152,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652348986,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 848,
+         "completion_tokens": 22,
+         "total_tokens": 870,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652359891.2002,
+     "stop_t": 1796652359931.2002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652359891.2002,
+       "detected_at": 1796652359931.2002,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652359931.2002,
+       "reason": "local",
+       "rid": 11,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652360592.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652361069.9001,
+       "detected_at": 1796652361109.9001,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652362171.2002
+      },
+      {
+       "type": "usage",
+       "t": 1796652363751.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1765,
+         "input_tokens": 1739,
+         "output_tokens": 26,
+         "input_token_details": {
+          "text_tokens": 1389,
+          "audio_tokens": 350,
+          "image_tokens": 0,
+          "cached_tokens": 1664,
+          "cached_tokens_details": {
+           "text_tokens": 1344,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 26,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652364645.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 906,
+         "completion_tokens": 21,
+         "total_tokens": 927,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652365890.8,
+       "rid": 12,
+       "last_loud_end": 1796652362171.2002,
+       "n1": 3719.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 12,
+        "transcript": "不好意思，请再说一遍。",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652363143.6238,
+         "t_call": 1796652363711.982,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652364645.558,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652364645.695,
+         "t_first_audio": 1796652365884.807
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652367192.6,
+     "stop_t": 1796652367232.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652367192.6,
+       "detected_at": 1796652367232.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652367232.6,
+       "reason": "local",
+       "rid": 12,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652367648.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652368232.5,
+       "detected_at": 1796652368272.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652369229.7002,
+       "d": {
+        "type": "merged",
+        "t": 1796652369229.506
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652369258.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1845,
+         "input_tokens": 1825,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 1463,
+          "audio_tokens": 362,
+          "image_tokens": 0,
+          "cached_tokens": 1664,
+          "cached_tokens_details": {
+           "text_tokens": 1344,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652368992.6
+      },
+      {
+       "type": "usage",
+       "t": 1796652370454.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1904,
+         "input_tokens": 1881,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1503,
+          "audio_tokens": 378,
+          "image_tokens": 0,
+          "cached_tokens": 1728,
+          "cached_tokens_details": {
+           "text_tokens": 1408,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652371537.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 931,
+         "completion_tokens": 21,
+         "total_tokens": 952,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652372628,
+       "rid": 13,
+       "last_loud_end": 1796652368992.6,
+       "n1": 3635.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 13,
+        "transcript": "等一下 我没听清。",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796652369959.3699,
+         "t_call": 1796652370419.313,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652371537.5737,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652371537.684,
+         "t_first_audio": 1796652372621.8518
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652374328.5,
+     "stop_t": 1796652374368.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652374328.5,
+       "detected_at": 1796652374368.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652374368.5,
+       "reason": "local",
+       "rid": 13,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652374811.2002
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652375629.8,
+       "detected_at": 1796652375669.8,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652376348.3,
+       "d": {
+        "type": "merged",
+        "t": 1796652376348.1548
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652376387.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1982,
+         "input_tokens": 1962,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 1574,
+          "audio_tokens": 388,
+          "image_tokens": 0,
+          "cached_tokens": 1728,
+          "cached_tokens_details": {
+           "text_tokens": 1408,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652376709.8
+      },
+      {
+       "type": "usage",
+       "t": 1796652378245.7002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2044,
+         "input_tokens": 2021,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1614,
+          "audio_tokens": 407,
+          "image_tokens": 0,
+          "cached_tokens": 1920,
+          "cached_tokens_details": {
+           "text_tokens": 1536,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652379158.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 957,
+         "completion_tokens": 21,
+         "total_tokens": 978,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652380737.2002,
+       "rid": 14,
+       "last_loud_end": 1796652376709.8,
+       "n1": 4027.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 14,
+        "transcript": "抱歉 可以慢一点吗？",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796652377674.9011,
+         "t_call": 1796652378209.37,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652379158.581,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652379158.725,
+         "t_first_audio": 1796652380730.9922
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652382189.9001,
+     "stop_t": 1796652382229.9001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652382189.9001,
+       "detected_at": 1796652382229.9001,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652382229.9001,
+       "reason": "local",
+       "rid": 14,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652382608.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652383128.5,
+       "detected_at": 1796652383168.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652384287.1,
+       "d": {
+        "type": "merged",
+        "t": 1796652384286.8481
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652384316.6,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2149,
+         "input_tokens": 2103,
+         "output_tokens": 46,
+         "input_token_details": {
+          "text_tokens": 1685,
+          "audio_tokens": 418,
+          "image_tokens": 0,
+          "cached_tokens": 1984,
+          "cached_tokens_details": {
+           "text_tokens": 1600,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652384011.3
+      },
+      {
+       "type": "usage",
+       "t": 1796652385649,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2182,
+         "input_tokens": 2159,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1724,
+          "audio_tokens": 435,
+          "image_tokens": 0,
+          "cached_tokens": 1984,
+          "cached_tokens_details": {
+           "text_tokens": 1600,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652386592,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 981,
+         "completion_tokens": 23,
+         "total_tokens": 1004,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652388206.3,
+       "rid": 15,
+       "last_loud_end": 1796652384011.3,
+       "n1": 4195,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 15,
+        "transcript": "Sorry Could you repeat that?",
+        "action": "follow_up",
+        "timings": {
+         "t_vad_stop": 1796652384996.652,
+         "t_call": 1796652385621.938,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652386591.688,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652386591.921,
+         "t_first_audio": 1796652388199.754
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652389310,
+     "stop_t": 1796652389350,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652389310,
+       "detected_at": 1796652389350,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652389350,
+       "reason": "local",
+       "rid": 15,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652389931.2002
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652390510,
+       "detected_at": 1796652390550,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652391312.6
+      },
+      {
+       "type": "merged",
+       "t": 1796652391732,
+       "d": {
+        "type": "merged",
+        "t": 1796652391731.6038
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652391760.7002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2281,
+         "input_tokens": 2244,
+         "output_tokens": 37,
+         "input_token_details": {
+          "text_tokens": 1795,
+          "audio_tokens": 449,
+          "image_tokens": 0,
+          "cached_tokens": 2176,
+          "cached_tokens_details": {
+           "text_tokens": 1728,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 37,
+          "audio_tokens": 0,
+          "reasoning_tokens": 16
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652393093.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2325,
+         "input_tokens": 2302,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1836,
+          "audio_tokens": 466,
+          "image_tokens": 0,
+          "cached_tokens": 2176,
+          "cached_tokens_details": {
+           "text_tokens": 1728,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652394043.2002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1008,
+         "completion_tokens": 21,
+         "total_tokens": 1029,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652395315.3,
+       "rid": 16,
+       "last_loud_end": 1796652391312.6,
+       "n1": 4002.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 16,
+        "transcript": "Excuse me I didn't catch that.",
+        "action": "next",
+        "timings": {
+         "t_vad_stop": 1796652392415.82,
+         "t_call": 1796652393033.987,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652394042.83,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652394043.212,
+         "t_first_audio": 1796652395308.79
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652396371.3,
+     "stop_t": 1796652396411.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652396371.3,
+       "detected_at": 1796652396411.3,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652396411.3,
+       "reason": "local",
+       "rid": 16,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652396752.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652397368.7002,
+       "detected_at": 1796652397408.7002,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652398291.7002,
+       "d": {
+        "type": "merged",
+        "t": 1796652398291.451
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652398322.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2404,
+         "input_tokens": 2384,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 1907,
+          "audio_tokens": 477,
+          "image_tokens": 0,
+          "cached_tokens": 2304,
+          "cached_tokens_details": {
+           "text_tokens": 1856,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652398731.3
+      },
+      {
+       "type": "usage",
+       "t": 1796652400337.7002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2468,
+         "input_tokens": 2445,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 1947,
+          "audio_tokens": 498,
+          "image_tokens": 0,
+          "cached_tokens": 2304,
+          "cached_tokens_details": {
+           "text_tokens": 1856,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652401083.2002,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1033,
+         "completion_tokens": 21,
+         "total_tokens": 1054,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652402724.2002,
+       "rid": 17,
+       "last_loud_end": 1796652398731.3,
+       "n1": 3992.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 17,
+        "transcript": "Wait— One moment, please.",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652399696.299,
+         "t_call": 1796652400304.801,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652401082.815,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652401083.195,
+         "t_first_audio": 1796652402717.7998
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652404131.3,
+     "stop_t": 1796652404171.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652404131.3,
+       "detected_at": 1796652404171.3,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652404171.3,
+       "reason": "local",
+       "rid": 17,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652404811.2002
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652405288.6,
+       "detected_at": 1796652405328.6,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652406411.3
+      },
+      {
+       "type": "usage",
+       "t": 1796652408110.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2573,
+         "input_tokens": 2547,
+         "output_tokens": 26,
+         "input_token_details": {
+          "text_tokens": 2018,
+          "audio_tokens": 529,
+          "image_tokens": 0,
+          "cached_tokens": 2368,
+          "cached_tokens_details": {
+           "text_tokens": 1920,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 26,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652408904.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1059,
+         "completion_tokens": 21,
+         "total_tokens": 1080,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652410309.2002,
+       "rid": 18,
+       "last_loud_end": 1796652406411.3,
+       "n1": 3897.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 18,
+        "transcript": "不好意思，请再说一遍。",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652407378.3318,
+         "t_call": 1796652408077.11,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652408904.2,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652408904.569,
+         "t_first_audio": 1796652410302.389
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652411608.6,
+     "stop_t": 1796652411648.7002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652411608.6,
+       "detected_at": 1796652411648.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652411648.7002,
+       "reason": "local",
+       "rid": 18,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652412070
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652412648.6,
+       "detected_at": 1796652412688.6,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652413615.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652413615.333
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652413658.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2652,
+         "input_tokens": 2632,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 2092,
+          "audio_tokens": 540,
+          "image_tokens": 0,
+          "cached_tokens": 2560,
+          "cached_tokens_details": {
+           "text_tokens": 2048,
+           "audio_tokens": 512,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652413408.7002
+      },
+      {
+       "type": "usage",
+       "t": 1796652415275.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2711,
+         "input_tokens": 2688,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 2132,
+          "audio_tokens": 556,
+          "image_tokens": 0,
+          "cached_tokens": 2560,
+          "cached_tokens_details": {
+           "text_tokens": 2048,
+           "audio_tokens": 512,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652416076.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1084,
+         "completion_tokens": 21,
+         "total_tokens": 1105,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652417500.1,
+       "rid": 19,
+       "last_loud_end": 1796652413408.7002,
+       "n1": 4091.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 19,
+        "transcript": "等一下 我没听清。",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652414381.561,
+         "t_call": 1796652415247.768,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652416075.863,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652416076.0178,
+         "t_first_audio": 1796652417493.7642
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 17,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652419208.6,
+     "stop_t": 1796652419248.7002,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652419208.6,
+       "detected_at": 1796652419248.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652419248.7002,
+       "reason": "local",
+       "rid": 19,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652419670
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652420510,
+       "detected_at": 1796652420550,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652421238,
+       "d": {
+        "type": "merged",
+        "t": 1796652421237.6353
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652421280.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2789,
+         "input_tokens": 2769,
+         "output_tokens": 20,
+         "input_token_details": {
+          "text_tokens": 2203,
+          "audio_tokens": 566,
+          "image_tokens": 0,
+          "cached_tokens": 2624,
+          "cached_tokens_details": {
+           "text_tokens": 2112,
+           "audio_tokens": 512,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 20,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652421589.9001
+      },
+      {
+       "type": "usage",
+       "t": 1796652423262.4001,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2851,
+         "input_tokens": 2828,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 2243,
+          "audio_tokens": 585,
+          "image_tokens": 0,
+          "cached_tokens": 2688,
+          "cached_tokens_details": {
+           "text_tokens": 2112,
+           "audio_tokens": 576,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652424105.4001,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1110,
+         "completion_tokens": 21,
+         "total_tokens": 1131,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652425739.6,
+       "rid": 20,
+       "last_loud_end": 1796652421589.9001,
+       "n1": 4149.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 20,
+        "transcript": "抱歉 可以慢一点吗？",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652422582.041,
+         "t_call": 1796652423222.7368,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652424105.0261,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652424105.396,
+         "t_first_audio": 1796652425732.542
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 18,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652427192.6,
+     "stop_t": 1796652427232.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652427192.6,
+       "detected_at": 1796652427232.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652427232.6,
+       "reason": "local",
+       "rid": 20,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652427611.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652428131.3,
+       "detected_at": 1796652428171.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652429008.6
+      },
+      {
+       "type": "usage",
+       "t": 1796652430712.2002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 2950,
+         "input_tokens": 2925,
+         "output_tokens": 25,
+         "input_token_details": {
+          "text_tokens": 2314,
+          "audio_tokens": 611,
+          "image_tokens": 0,
+          "cached_tokens": 2816,
+          "cached_tokens_details": {
+           "text_tokens": 2240,
+           "audio_tokens": 576,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 25,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652432094.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1135,
+         "completion_tokens": 21,
+         "total_tokens": 1156,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652433489.6,
+       "rid": 21,
+       "last_loud_end": 1796652429008.6,
+       "n1": 4481,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 21,
+        "transcript": "Sorry, could you repeat that?",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652430018.272,
+         "t_call": 1796652430676.5198,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652432093.929,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652432094.321,
+         "t_first_audio": 1796652433483.4749
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    },
+    {
+     "i": 19,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652434611.3,
+     "stop_t": 1796652434651.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652434611.3,
+       "detected_at": 1796652434651.3,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652434651.3,
+       "reason": "local",
+       "rid": 21,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652435211.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652435790,
+       "detected_at": 1796652435830,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652436870.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652436870.2358
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652436893.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3033,
+         "input_tokens": 3012,
+         "output_tokens": 21,
+         "input_token_details": {
+          "text_tokens": 2387,
+          "audio_tokens": 625,
+          "image_tokens": 0,
+          "cached_tokens": 2880,
+          "cached_tokens_details": {
+           "text_tokens": 2304,
+           "audio_tokens": 576,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 21,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652436592.7002
+      },
+      {
+       "type": "usage",
+       "t": 1796652438328.2002,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 3093,
+         "input_tokens": 3070,
+         "output_tokens": 23,
+         "input_token_details": {
+          "text_tokens": 2428,
+          "audio_tokens": 642,
+          "image_tokens": 0,
+          "cached_tokens": 2944,
+          "cached_tokens_details": {
+           "text_tokens": 2304,
+           "audio_tokens": 640,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 0
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652444364.4001,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1162,
+         "completion_tokens": 21,
+         "total_tokens": 1183,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652446261.1,
+       "rid": 22,
+       "last_loud_end": 1796652436592.7002,
+       "n1": 9668.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 22,
+        "transcript": "Excuse me I didn't catch that.",
+        "action": "ask",
+        "timings": {
+         "t_vad_stop": 1796652437694.5679,
+         "t_call": 1796652438302.312,
+         "silence_ms": 500,
+         "t_ctrl_done": 1796652444364.007,
+         "ctrl_ok": true,
+         "t_say_sent": 1796652444364.502,
+         "t_first_audio": 1796652446255.004
+        },
+        "text": "Where will you go and how long will you stay?"
+       }
+      }
+     ]
+    }
+   ],
+   "session_events": [
+    {
+     "type": "upstream",
+     "t": 1796652262946.6,
+     "d": {
+      "type": "upstream",
+      "what": "realtime_connected",
+      "ms": 974
+     }
+    },
+    {
+     "type": "ready",
+     "t": 1796652264099,
+     "connect_ms": 2130.5,
+     "resumed": false,
+     "history_len": 1
+    },
+    {
+     "type": "spoken",
+     "t": 1796652265713.5,
+     "d": {
+      "type": "spoken",
+      "rid": 1,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652265729.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 512,
+       "input_tokens": 397,
+       "output_tokens": 115,
+       "input_token_details": {
+        "text_tokens": 397,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 43,
+        "audio_tokens": 72,
+        "reasoning_tokens": 17
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652270048.9001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 492,
+       "input_tokens": 467,
+       "output_tokens": 25,
+       "input_token_details": {
+        "text_tokens": 440,
+        "audio_tokens": 27,
+        "image_tokens": 0,
+        "cached_tokens": 384,
+        "cached_tokens_details": {
+         "text_tokens": 384,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652273426.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 640,
+       "completion_tokens": 22,
+       "total_tokens": 662,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652276954.2002,
+     "d": {
+      "type": "spoken",
+      "rid": 2,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652276979.1,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 607,
+       "input_tokens": 499,
+       "output_tokens": 108,
+       "input_token_details": {
+        "text_tokens": 472,
+        "audio_tokens": 27,
+        "image_tokens": 0,
+        "cached_tokens": 256,
+        "cached_tokens_details": {
+         "text_tokens": 256,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 39,
+        "audio_tokens": 69,
+        "reasoning_tokens": 13
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652277644.9001,
+     "d": {
+      "type": "merged",
+      "t": 1796652277644.6772
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652277679.9001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 594,
+       "input_tokens": 556,
+       "output_tokens": 38,
+       "input_token_details": {
+        "text_tokens": 515,
+        "audio_tokens": 41,
+        "image_tokens": 0,
+        "cached_tokens": 384,
+        "cached_tokens_details": {
+         "text_tokens": 384,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 38,
+        "audio_tokens": 0,
+        "reasoning_tokens": 16
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652279264.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 638,
+       "input_tokens": 615,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 557,
+        "audio_tokens": 58,
+        "image_tokens": 0,
+        "cached_tokens": 448,
+        "cached_tokens_details": {
+         "text_tokens": 448,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652280252,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 669,
+       "completion_tokens": 24,
+       "total_tokens": 693,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652281703.7002,
+     "d": {
+      "type": "spoken",
+      "rid": 3,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652281738.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 742,
+       "input_tokens": 645,
+       "output_tokens": 97,
+       "input_token_details": {
+        "text_tokens": 587,
+        "audio_tokens": 58,
+        "image_tokens": 0,
+        "cached_tokens": 384,
+        "cached_tokens_details": {
+         "text_tokens": 384,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 39,
+        "audio_tokens": 58,
+        "reasoning_tokens": 13
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652284087,
+     "d": {
+      "type": "merged",
+      "t": 1796652284086.832
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652284127,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 719,
+       "input_tokens": 699,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 630,
+        "audio_tokens": 69,
+        "image_tokens": 0,
+        "cached_tokens": 640,
+        "cached_tokens_details": {
+         "text_tokens": 576,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652286133.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 783,
+       "input_tokens": 760,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 670,
+        "audio_tokens": 90,
+        "image_tokens": 0,
+        "cached_tokens": 640,
+        "cached_tokens_details": {
+         "text_tokens": 576,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652287646.7002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 695,
+       "completion_tokens": 22,
+       "total_tokens": 717,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652289295.7002,
+     "d": {
+      "type": "spoken",
+      "rid": 4,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652289319.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 900,
+       "input_tokens": 790,
+       "output_tokens": 110,
+       "input_token_details": {
+        "text_tokens": 700,
+        "audio_tokens": 90,
+        "image_tokens": 0,
+        "cached_tokens": 512,
+        "cached_tokens_details": {
+         "text_tokens": 448,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 36,
+        "audio_tokens": 74,
+        "reasoning_tokens": 10
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652294114.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 912,
+       "input_tokens": 864,
+       "output_tokens": 48,
+       "input_token_details": {
+        "text_tokens": 743,
+        "audio_tokens": 121,
+        "image_tokens": 0,
+        "cached_tokens": 704,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 48,
+        "audio_tokens": 0,
+        "reasoning_tokens": 22
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652295096.7002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 722,
+       "completion_tokens": 22,
+       "total_tokens": 744,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652296723.1,
+     "d": {
+      "type": "spoken",
+      "rid": 5,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652296762.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1007,
+       "input_tokens": 897,
+       "output_tokens": 110,
+       "input_token_details": {
+        "text_tokens": 776,
+        "audio_tokens": 121,
+        "image_tokens": 0,
+        "cached_tokens": 704,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 43,
+        "audio_tokens": 67,
+        "reasoning_tokens": 17
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652299418.4001,
+     "d": {
+      "type": "merged",
+      "t": 1796652299418.231
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652299456,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 972,
+       "input_tokens": 952,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 819,
+        "audio_tokens": 133,
+        "image_tokens": 0,
+        "cached_tokens": 704,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652300766.9001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1031,
+       "input_tokens": 1008,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 859,
+        "audio_tokens": 149,
+        "image_tokens": 0,
+        "cached_tokens": 896,
+        "cached_tokens_details": {
+         "text_tokens": 768,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652301996,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 748,
+       "completion_tokens": 22,
+       "total_tokens": 770,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652303978.1,
+     "d": {
+      "type": "spoken",
+      "rid": 6,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652303995.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1185,
+       "input_tokens": 1038,
+       "output_tokens": 147,
+       "input_token_details": {
+        "text_tokens": 889,
+        "audio_tokens": 149,
+        "image_tokens": 0,
+        "cached_tokens": 704,
+        "cached_tokens_details": {
+         "text_tokens": 640,
+         "audio_tokens": 64,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 84,
+        "audio_tokens": 63,
+        "reasoning_tokens": 58
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652307082.5,
+     "d": {
+      "type": "merged",
+      "t": 1796652307082.2668
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652307126,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1111,
+       "input_tokens": 1091,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 932,
+        "audio_tokens": 159,
+        "image_tokens": 0,
+        "cached_tokens": 960,
+        "cached_tokens_details": {
+         "text_tokens": 832,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652309102.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1173,
+       "input_tokens": 1150,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 972,
+        "audio_tokens": 178,
+        "image_tokens": 0,
+        "cached_tokens": 960,
+        "cached_tokens_details": {
+         "text_tokens": 832,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652309962.7002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 775,
+       "completion_tokens": 22,
+       "total_tokens": 797,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652312061.4001,
+     "d": {
+      "type": "spoken",
+      "rid": 7,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652312118.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1320,
+       "input_tokens": 1180,
+       "output_tokens": 140,
+       "input_token_details": {
+        "text_tokens": 1002,
+        "audio_tokens": 178,
+        "image_tokens": 0,
+        "cached_tokens": 896,
+        "cached_tokens_details": {
+         "text_tokens": 768,
+         "audio_tokens": 128,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 77,
+        "audio_tokens": 63,
+        "reasoning_tokens": 51
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652316281.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1274,
+       "input_tokens": 1249,
+       "output_tokens": 25,
+       "input_token_details": {
+        "text_tokens": 1045,
+        "audio_tokens": 204,
+        "image_tokens": 0,
+        "cached_tokens": 1152,
+        "cached_tokens_details": {
+         "text_tokens": 960,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652317433.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 801,
+       "completion_tokens": 22,
+       "total_tokens": 823,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652319140.1,
+     "d": {
+      "type": "spoken",
+      "rid": 8,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652319162.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1400,
+       "input_tokens": 1281,
+       "output_tokens": 119,
+       "input_token_details": {
+        "text_tokens": 1077,
+        "audio_tokens": 204,
+        "image_tokens": 0,
+        "cached_tokens": 1152,
+        "cached_tokens_details": {
+         "text_tokens": 960,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 26,
+        "audio_tokens": 93
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "error",
+     "t": 1796652323347.1,
+     "d": {
+      "type": "error",
+      "where": "realtime",
+      "detail": "Conversation already has an active response in progress: resp_EsTdCJY6mFyfz7Ict9sRi. Wait until the response is finished before creating a new one."
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652323487.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1371,
+       "input_tokens": 1338,
+       "output_tokens": 33,
+       "input_token_details": {
+        "text_tokens": 1120,
+        "audio_tokens": 218,
+        "image_tokens": 0,
+        "cached_tokens": 1280,
+        "cached_tokens_details": {
+         "text_tokens": 1088,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 33,
+        "audio_tokens": 0,
+        "reasoning_tokens": 12
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652324644.7002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 822,
+       "completion_tokens": 22,
+       "total_tokens": 844,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652326581.3,
+     "d": {
+      "type": "spoken",
+      "rid": 9,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652326595.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1536,
+       "input_tokens": 1391,
+       "output_tokens": 145,
+       "input_token_details": {
+        "text_tokens": 1156,
+        "audio_tokens": 235,
+        "image_tokens": 0,
+        "cached_tokens": 1152,
+        "cached_tokens_details": {
+         "text_tokens": 960,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 75,
+        "audio_tokens": 70,
+        "reasoning_tokens": 49
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652329118.3,
+     "d": {
+      "type": "merged",
+      "t": 1796652329118.0889
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652329142.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1485,
+       "input_tokens": 1445,
+       "output_tokens": 40,
+       "input_token_details": {
+        "text_tokens": 1199,
+        "audio_tokens": 246,
+        "image_tokens": 0,
+        "cached_tokens": 1280,
+        "cached_tokens_details": {
+         "text_tokens": 1088,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 40,
+        "audio_tokens": 0,
+        "reasoning_tokens": 20
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652330992.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1529,
+       "input_tokens": 1506,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1239,
+        "audio_tokens": 267,
+        "image_tokens": 0,
+        "cached_tokens": 1408,
+        "cached_tokens_details": {
+         "text_tokens": 1152,
+         "audio_tokens": 256,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652348986,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 848,
+       "completion_tokens": 22,
+       "total_tokens": 870,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652350471.3,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652350470.426
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652350903.1,
+     "d": {
+      "type": "spoken",
+      "rid": 10,
+      "expected": "What is the purpose of your trip to the United States?",
+      "actual": "What is the purpose of your trip to the United States?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652350940.6,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1675,
+       "input_tokens": 1536,
+       "output_tokens": 139,
+       "input_token_details": {
+        "text_tokens": 1269,
+        "audio_tokens": 267,
+        "image_tokens": 0,
+        "cached_tokens": 1280,
+        "cached_tokens_details": {
+         "text_tokens": 1088,
+         "audio_tokens": 192,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 77,
+        "audio_tokens": 62,
+        "reasoning_tokens": 51
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652356259.1,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1660,
+       "input_tokens": 1631,
+       "output_tokens": 29,
+       "input_token_details": {
+        "text_tokens": 1312,
+        "audio_tokens": 319,
+        "image_tokens": 0,
+        "cached_tokens": 1536,
+        "cached_tokens_details": {
+         "text_tokens": 1280,
+         "audio_tokens": 256,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 29,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652357262.9001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 880,
+       "completion_tokens": 21,
+       "total_tokens": 901,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652358997.4001,
+     "d": {
+      "type": "spoken",
+      "rid": 11,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652359034.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1779,
+       "input_tokens": 1665,
+       "output_tokens": 114,
+       "input_token_details": {
+        "text_tokens": 1346,
+        "audio_tokens": 319,
+        "image_tokens": 0,
+        "cached_tokens": 0,
+        "cached_tokens_details": {
+         "text_tokens": 0,
+         "audio_tokens": 0,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 54,
+        "audio_tokens": 60,
+        "reasoning_tokens": 29
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652363751.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1765,
+       "input_tokens": 1739,
+       "output_tokens": 26,
+       "input_token_details": {
+        "text_tokens": 1389,
+        "audio_tokens": 350,
+        "image_tokens": 0,
+        "cached_tokens": 1664,
+        "cached_tokens_details": {
+         "text_tokens": 1344,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 26,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652364645.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 906,
+       "completion_tokens": 21,
+       "total_tokens": 927,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652366324.8,
+     "d": {
+      "type": "spoken",
+      "rid": 12,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652366350.9001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1882,
+       "input_tokens": 1770,
+       "output_tokens": 112,
+       "input_token_details": {
+        "text_tokens": 1420,
+        "audio_tokens": 350,
+        "image_tokens": 0,
+        "cached_tokens": 1536,
+        "cached_tokens_details": {
+         "text_tokens": 1280,
+         "audio_tokens": 256,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 56,
+        "audio_tokens": 56,
+        "reasoning_tokens": 33
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652369229.7002,
+     "d": {
+      "type": "merged",
+      "t": 1796652369229.506
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652369258.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1845,
+       "input_tokens": 1825,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 1463,
+        "audio_tokens": 362,
+        "image_tokens": 0,
+        "cached_tokens": 1664,
+        "cached_tokens_details": {
+         "text_tokens": 1344,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652370454.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1904,
+       "input_tokens": 1881,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1503,
+        "audio_tokens": 378,
+        "image_tokens": 0,
+        "cached_tokens": 1728,
+        "cached_tokens_details": {
+         "text_tokens": 1408,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652371537.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 931,
+       "completion_tokens": 21,
+       "total_tokens": 952,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652373181.4001,
+     "d": {
+      "type": "spoken",
+      "rid": 13,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652373200.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2006,
+       "input_tokens": 1909,
+       "output_tokens": 97,
+       "input_token_details": {
+        "text_tokens": 1531,
+        "audio_tokens": 378,
+        "image_tokens": 0,
+        "cached_tokens": 1664,
+        "cached_tokens_details": {
+         "text_tokens": 1344,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 72
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652376348.3,
+     "d": {
+      "type": "merged",
+      "t": 1796652376348.1548
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652376387.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 1982,
+       "input_tokens": 1962,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 1574,
+        "audio_tokens": 388,
+        "image_tokens": 0,
+        "cached_tokens": 1728,
+        "cached_tokens_details": {
+         "text_tokens": 1408,
+         "audio_tokens": 320,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652378245.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2044,
+       "input_tokens": 2021,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1614,
+        "audio_tokens": 407,
+        "image_tokens": 0,
+        "cached_tokens": 1920,
+        "cached_tokens_details": {
+         "text_tokens": 1536,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652379158.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 957,
+       "completion_tokens": 21,
+       "total_tokens": 978,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652381676.8,
+     "d": {
+      "type": "spoken",
+      "rid": 14,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652381681.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2258,
+       "input_tokens": 2049,
+       "output_tokens": 209,
+       "input_token_details": {
+        "text_tokens": 1642,
+        "audio_tokens": 407,
+        "image_tokens": 0,
+        "cached_tokens": 1792,
+        "cached_tokens_details": {
+         "text_tokens": 1408,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 100,
+        "audio_tokens": 109,
+        "reasoning_tokens": 73
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652384287.1,
+     "d": {
+      "type": "merged",
+      "t": 1796652384286.8481
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652384316.6,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2149,
+       "input_tokens": 2103,
+       "output_tokens": 46,
+       "input_token_details": {
+        "text_tokens": 1685,
+        "audio_tokens": 418,
+        "image_tokens": 0,
+        "cached_tokens": 1984,
+        "cached_tokens_details": {
+         "text_tokens": 1600,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 46,
+        "audio_tokens": 0,
+        "reasoning_tokens": 27
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652385649,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2182,
+       "input_tokens": 2159,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1724,
+        "audio_tokens": 435,
+        "image_tokens": 0,
+        "cached_tokens": 1984,
+        "cached_tokens_details": {
+         "text_tokens": 1600,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652386592,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 981,
+       "completion_tokens": 23,
+       "total_tokens": 1004,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652388630,
+     "d": {
+      "type": "spoken",
+      "rid": 15,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652388653.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2340,
+       "input_tokens": 2187,
+       "output_tokens": 153,
+       "input_token_details": {
+        "text_tokens": 1752,
+        "audio_tokens": 435,
+        "image_tokens": 0,
+        "cached_tokens": 1920,
+        "cached_tokens_details": {
+         "text_tokens": 1536,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 99,
+        "audio_tokens": 54,
+        "reasoning_tokens": 76
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652391732,
+     "d": {
+      "type": "merged",
+      "t": 1796652391731.6038
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652391760.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2281,
+       "input_tokens": 2244,
+       "output_tokens": 37,
+       "input_token_details": {
+        "text_tokens": 1795,
+        "audio_tokens": 449,
+        "image_tokens": 0,
+        "cached_tokens": 2176,
+        "cached_tokens_details": {
+         "text_tokens": 1728,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 37,
+        "audio_tokens": 0,
+        "reasoning_tokens": 16
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652393093.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2325,
+       "input_tokens": 2302,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1836,
+        "audio_tokens": 466,
+        "image_tokens": 0,
+        "cached_tokens": 2176,
+        "cached_tokens_details": {
+         "text_tokens": 1728,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652394043.2002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1008,
+       "completion_tokens": 21,
+       "total_tokens": 1029,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652395831.5,
+     "d": {
+      "type": "spoken",
+      "rid": 16,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652395869.9001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2453,
+       "input_tokens": 2330,
+       "output_tokens": 123,
+       "input_token_details": {
+        "text_tokens": 1864,
+        "audio_tokens": 466,
+        "image_tokens": 0,
+        "cached_tokens": 1984,
+        "cached_tokens_details": {
+         "text_tokens": 1600,
+         "audio_tokens": 384,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 57,
+        "audio_tokens": 66,
+        "reasoning_tokens": 32
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652398291.7002,
+     "d": {
+      "type": "merged",
+      "t": 1796652398291.451
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652398322.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2404,
+       "input_tokens": 2384,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 1907,
+        "audio_tokens": 477,
+        "image_tokens": 0,
+        "cached_tokens": 2304,
+        "cached_tokens_details": {
+         "text_tokens": 1856,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652400337.7002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2468,
+       "input_tokens": 2445,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 1947,
+        "audio_tokens": 498,
+        "image_tokens": 0,
+        "cached_tokens": 2304,
+        "cached_tokens_details": {
+         "text_tokens": 1856,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652401083.2002,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1033,
+       "completion_tokens": 21,
+       "total_tokens": 1054,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652403232.9001,
+     "d": {
+      "type": "spoken",
+      "rid": 17,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652403260.3,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2632,
+       "input_tokens": 2473,
+       "output_tokens": 159,
+       "input_token_details": {
+        "text_tokens": 1975,
+        "audio_tokens": 498,
+        "image_tokens": 0,
+        "cached_tokens": 2304,
+        "cached_tokens_details": {
+         "text_tokens": 1856,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 98,
+        "audio_tokens": 61,
+        "reasoning_tokens": 73
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652408110.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2573,
+       "input_tokens": 2547,
+       "output_tokens": 26,
+       "input_token_details": {
+        "text_tokens": 2018,
+        "audio_tokens": 529,
+        "image_tokens": 0,
+        "cached_tokens": 2368,
+        "cached_tokens_details": {
+         "text_tokens": 1920,
+         "audio_tokens": 448,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 26,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652408904.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1059,
+       "completion_tokens": 21,
+       "total_tokens": 1080,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652410602.6,
+     "d": {
+      "type": "spoken",
+      "rid": 18,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652410636.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2660,
+       "input_tokens": 2578,
+       "output_tokens": 82,
+       "input_token_details": {
+        "text_tokens": 2049,
+        "audio_tokens": 529,
+        "image_tokens": 0,
+        "cached_tokens": 2432,
+        "cached_tokens_details": {
+         "text_tokens": 1920,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 57
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652413615.6,
+     "d": {
+      "type": "merged",
+      "t": 1796652413615.333
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652413658.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2652,
+       "input_tokens": 2632,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 2092,
+        "audio_tokens": 540,
+        "image_tokens": 0,
+        "cached_tokens": 2560,
+        "cached_tokens_details": {
+         "text_tokens": 2048,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652415275.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2711,
+       "input_tokens": 2688,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 2132,
+        "audio_tokens": 556,
+        "image_tokens": 0,
+        "cached_tokens": 2560,
+        "cached_tokens_details": {
+         "text_tokens": 2048,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652416076.1,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1084,
+       "completion_tokens": 21,
+       "total_tokens": 1105,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652418101.2002,
+     "d": {
+      "type": "spoken",
+      "rid": 19,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652418125.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2858,
+       "input_tokens": 2716,
+       "output_tokens": 142,
+       "input_token_details": {
+        "text_tokens": 2160,
+        "audio_tokens": 556,
+        "image_tokens": 0,
+        "cached_tokens": 2432,
+        "cached_tokens_details": {
+         "text_tokens": 1920,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 70,
+        "audio_tokens": 72,
+        "reasoning_tokens": 45
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652421238,
+     "d": {
+      "type": "merged",
+      "t": 1796652421237.6353
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652421280.5,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2789,
+       "input_tokens": 2769,
+       "output_tokens": 20,
+       "input_token_details": {
+        "text_tokens": 2203,
+        "audio_tokens": 566,
+        "image_tokens": 0,
+        "cached_tokens": 2624,
+        "cached_tokens_details": {
+         "text_tokens": 2112,
+         "audio_tokens": 512,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 20,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652423262.4001,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2851,
+       "input_tokens": 2828,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 2243,
+        "audio_tokens": 585,
+        "image_tokens": 0,
+        "cached_tokens": 2688,
+        "cached_tokens_details": {
+         "text_tokens": 2112,
+         "audio_tokens": 576,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652424105.4001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1110,
+       "completion_tokens": 21,
+       "total_tokens": 1131,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652426278.2002,
+     "d": {
+      "type": "spoken",
+      "rid": 20,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652426307.1,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3004,
+       "input_tokens": 2856,
+       "output_tokens": 148,
+       "input_token_details": {
+        "text_tokens": 2271,
+        "audio_tokens": 585,
+        "image_tokens": 0,
+        "cached_tokens": 2688,
+        "cached_tokens_details": {
+         "text_tokens": 2112,
+         "audio_tokens": 576,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 81,
+        "audio_tokens": 67,
+        "reasoning_tokens": 56
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652430712.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 2950,
+       "input_tokens": 2925,
+       "output_tokens": 25,
+       "input_token_details": {
+        "text_tokens": 2314,
+        "audio_tokens": 611,
+        "image_tokens": 0,
+        "cached_tokens": 2816,
+        "cached_tokens_details": {
+         "text_tokens": 2240,
+         "audio_tokens": 576,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 25,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652432094.3,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1135,
+       "completion_tokens": 21,
+       "total_tokens": 1156,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "spoken",
+     "t": 1796652434145.7002,
+     "d": {
+      "type": "spoken",
+      "rid": 21,
+      "expected": "Where will you go and how long will you stay?",
+      "actual": "Where will you go and how long will you stay?"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652434169.6,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3090,
+       "input_tokens": 2955,
+       "output_tokens": 135,
+       "input_token_details": {
+        "text_tokens": 2344,
+        "audio_tokens": 611,
+        "image_tokens": 0,
+        "cached_tokens": 2816,
+        "cached_tokens_details": {
+         "text_tokens": 2240,
+         "audio_tokens": 576,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 57,
+        "audio_tokens": 78,
+        "reasoning_tokens": 32
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652436870.6,
+     "d": {
+      "type": "merged",
+      "t": 1796652436870.2358
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652436893.8,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3033,
+       "input_tokens": 3012,
+       "output_tokens": 21,
+       "input_token_details": {
+        "text_tokens": 2387,
+        "audio_tokens": 625,
+        "image_tokens": 0,
+        "cached_tokens": 2880,
+        "cached_tokens_details": {
+         "text_tokens": 2304,
+         "audio_tokens": 576,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 21,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652438328.2002,
+     "d": {
+      "type": "usage",
+      "kind": "realtime",
+      "model": "gpt-realtime-2.1",
+      "usage": {
+       "total_tokens": 3093,
+       "input_tokens": 3070,
+       "output_tokens": 23,
+       "input_token_details": {
+        "text_tokens": 2428,
+        "audio_tokens": 642,
+        "image_tokens": 0,
+        "cached_tokens": 2944,
+        "cached_tokens_details": {
+         "text_tokens": 2304,
+         "audio_tokens": 640,
+         "image_tokens": 0
+        }
+       },
+       "output_token_details": {
+        "text_tokens": 23,
+        "audio_tokens": 0
+       }
+      },
+      "status": "completed"
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652444364.4001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1162,
+       "completion_tokens": 21,
+       "total_tokens": 1183,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    }
+   ],
+   "summary": {
+    "n2_ms": {
+     "n": 20,
+     "median": 40,
+     "p95": 40,
+     "max": 40,
+     "min": 40
+    },
+    "not_stopped": 0,
+    "tries": 20
+   }
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   50.2,
+   18.6,
+   19.3,
+   19.4,
+   22.9
+  ],
+  "median_ms": 19.4
+ },
+ "finished": "2026-12-07 22:07:56 +0800"
+}

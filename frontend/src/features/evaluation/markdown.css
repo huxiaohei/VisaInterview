@@ -1,0 +1,65 @@
+/* 报告正文（Markdown 渲染出来的内容）的排版 */
+.evaluation-markdown {
+  line-height: 1.75;
+  font-size: 14px;
+}
+.evaluation-markdown h1 {
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+.evaluation-markdown h2 {
+  font-size: 18px;
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.evaluation-markdown h3 {
+  font-size: 15px;
+  margin: 20px 0 8px;
+}
+.evaluation-markdown blockquote {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  background: #fffbe6;
+  border-left: 3px solid #faad14;
+  color: #595959;
+}
+.evaluation-markdown blockquote p {
+  margin: 0;
+}
+.evaluation-markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+.evaluation-markdown th,
+.evaluation-markdown td {
+  border: 1px solid #e8e8e8;
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.evaluation-markdown th {
+  background: #fafafa;
+}
+.evaluation-markdown ul,
+.evaluation-markdown ol {
+  padding-left: 22px;
+}
+.evaluation-markdown li {
+  margin: 4px 0;
+}
+.evaluation-markdown code {
+  background: #f5f5f5;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+/* 每道题下面的问答原文：灰底；只有报告开头的“仅供参考”保留黄底 */
+.evaluation-markdown blockquote {
+  background: #fafafa;
+  border-left-color: #d9d9d9;
+}
+.evaluation-markdown h1 + blockquote {
+  background: #fffbe6;
+  border-left-color: #faad14;
+}

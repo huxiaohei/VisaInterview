@@ -1,0 +1,428 @@
+# 模拟面签题库（美国 B-1）。改题目就是改这个文件，没有维护界面。
+#
+# 题目按公开的常见面签问题方向自己编写，不是任何一场真实面签的原题。
+#
+# 每道题：
+#   id           编号，定了就别改（面试策略和转写记录里会引用）
+#   category     类别，PRD 6.5.4 的八类：
+#                purpose 出行目的 / itinerary 行程 / counterpart 对方 / expense 费用 /
+#                work 工作 / background 个人背景 / travel_history 出行史 / return_ties 回国约束
+#                （第九类"个案追问"不在题库里，由面试策略根据预检结果和事实底稿现出）
+#   zh / en      中英文问法
+#   zh_alt / en_alt  申请人表示听不懂时用的另一种更简单的问法
+#   checkpoints  考察点：这道题想确认什么，什么样的回答该追问
+#   first_time   适用条件："any" 都适用 / "first" 只问首次申请美签的 / "repeat" 只问申请过美签的
+#   purposes     适用的出行目的类型（app.core.enums.TripPurpose 的值）；空列表表示都适用
+#   core         true 表示必问题（仿真模式一定会问，除非面试策略里有一道针对性的题已经覆盖了它）
+
+# ---------- 出行目的 ----------
+
+[[questions]]
+id = "purpose-01"
+category = "purpose"
+zh = "你这次去美国做什么？"
+en = "What is the purpose of your trip to the United States?"
+zh_alt = "你为什么要去美国？"
+en_alt = "Why are you going to the U.S.?"
+checkpoints = "能否用一两句话说清去做什么，且是商务访问性质的活动（开会、洽谈、参展、培训等）。只说“出差”“商务考察”“办点事”属于含糊；说成去美国“工作”“上班”“任职”属于风险表述。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "purpose-02"
+category = "purpose"
+zh = "到了那边，你具体要做哪些事？"
+en = "What exactly will you be doing there?"
+zh_alt = "请说说你在美国每天的主要安排。"
+en_alt = "Please describe your main activities during the trip."
+checkpoints = "活动内容是否具体，是否与材料里写的活动一致；有没有提到会在美国为对方公司干活、领取美方报酬之类的内容。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "purpose-03"
+category = "purpose"
+zh = "这件事为什么需要你本人去？"
+en = "Why do you need to go in person?"
+zh_alt = "公司为什么派你去，而不是别人？"
+en_alt = "Why did your company choose you for this trip?"
+checkpoints = "出行目的与本人岗位职责是否对得上；能否说明自己在这件事里的角色。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "purpose-04"
+category = "purpose"
+zh = "你要参加的是什么展会或会议？"
+en = "Which conference or exhibition are you attending?"
+zh_alt = "这个活动叫什么名字，是关于什么的？"
+en_alt = "What is the name of the event, and what is it about?"
+checkpoints = "能否说出活动名称、主题和自己参加的身份（参展、参会、演讲），与注册确认或邀请函一致。"
+first_time = "any"
+purposes = ["exhibition_or_conference"]
+core = false
+
+[[questions]]
+id = "purpose-05"
+category = "purpose"
+zh = "这次培训的内容是什么，由谁来讲？"
+en = "What is the training about, and who is providing it?"
+zh_alt = "你去学什么？谁教你？"
+en_alt = "What will you learn, and who will teach you?"
+checkpoints = "培训内容和提供方是否清楚；是课堂或观摩性质的培训，还是实际上岗干活（后者是风险表述）。"
+first_time = "any"
+purposes = ["training"]
+core = false
+
+# ---------- 行程 ----------
+
+[[questions]]
+id = "itinerary-01"
+category = "itinerary"
+zh = "你打算在美国待多久？"
+en = "How long will you stay in the United States?"
+zh_alt = "你一共在美国停留几天？"
+en_alt = "How many days will you be in the U.S.?"
+checkpoints = "停留天数是否与事实底稿一致。说“看情况”“可能会多待一阵”“还没定”是风险表述（暗示可能延期停留）。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "itinerary-02"
+category = "itinerary"
+zh = "你要去哪个城市？"
+en = "Which city are you going to?"
+zh_alt = "你在美国会去哪些地方？"
+en_alt = "Where in the U.S. will you go?"
+checkpoints = "目的地是否与事实底稿一致；除商务目的地之外还去别的城市时，能否说明去做什么。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "itinerary-03"
+category = "itinerary"
+zh = "你计划哪天出发，哪天回来？"
+en = "When do you plan to leave, and when will you return?"
+zh_alt = "你的出发日期和回国日期分别是哪天？"
+en_alt = "What are your departure and return dates?"
+checkpoints = "出发和回国日期是否与事实底稿一致，是否已经定了回程。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "itinerary-04"
+category = "itinerary"
+zh = "你在那边住哪里？"
+en = "Where will you stay?"
+zh_alt = "你住酒店还是别的地方？"
+en_alt = "Will you stay at a hotel or somewhere else?"
+checkpoints = "住宿安排是否清楚、是否与行程安排一致。住在亲友家时，能否如实说明。"
+first_time = "any"
+purposes = []
+core = false
+
+# ---------- 对方 ----------
+
+[[questions]]
+id = "counterpart-01"
+category = "counterpart"
+zh = "是谁邀请你去的？"
+en = "Who invited you?"
+zh_alt = "邀请你的是哪家公司或哪个机构？"
+en_alt = "Which company or organization invited you?"
+checkpoints = "邀请方名称是否与邀请函一致。说成朋友或个人邀请而底稿是公司邀请，属于不一致。"
+first_time = "any"
+purposes = ["partner_visit", "affiliate_meeting", "training", "other"]
+core = false
+
+[[questions]]
+id = "counterpart-02"
+category = "counterpart"
+zh = "对方公司是做什么的？"
+en = "What does that company do?"
+zh_alt = "请简单介绍一下你要拜访的这家公司。"
+en_alt = "Please tell me briefly about the company you will visit."
+checkpoints = "是否了解对方的业务。对要去拜访的公司一无所知是含糊。"
+first_time = "any"
+purposes = ["partner_visit", "affiliate_meeting", "training", "other"]
+core = false
+
+[[questions]]
+id = "counterpart-03"
+category = "counterpart"
+zh = "对方和你们公司是什么关系？"
+en = "What is the relationship between that company and yours?"
+zh_alt = "你们两家公司是怎么合作的？"
+en_alt = "How do your two companies work together?"
+checkpoints = "合作关系（客户、合作方、关联公司等）是否说得清，是否与材料一致。"
+first_time = "any"
+purposes = ["partner_visit", "affiliate_meeting", "training", "other"]
+core = false
+
+[[questions]]
+id = "counterpart-04"
+category = "counterpart"
+zh = "你到了以后会见谁？"
+en = "Who will you meet there?"
+zh_alt = "对方公司接待你的是哪位？"
+en_alt = "Who is your contact at that company?"
+checkpoints = "能否说出对方联系人或团队，与邀请函一致。"
+first_time = "any"
+purposes = []
+core = false
+
+# ---------- 费用 ----------
+
+[[questions]]
+id = "expense-01"
+category = "expense"
+zh = "这次行程的费用由谁承担？"
+en = "Who is paying for this trip?"
+zh_alt = "机票和住宿的钱是谁出？"
+en_alt = "Who pays for your flights and hotel?"
+checkpoints = "费用承担方是否与事实底稿一致。不同材料写法不同时，申请人的说法要能对上其中的实际安排。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "expense-02"
+category = "expense"
+zh = "这趟大概要花多少钱？"
+en = "About how much will the trip cost?"
+zh_alt = "这次出行的预算是多少？"
+en_alt = "What is the budget for this trip?"
+checkpoints = "对费用有没有基本概念。答不上来是含糊，但不知道精确数字属于正常。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "expense-03"
+category = "expense"
+zh = "你在美国期间，对方公司会付你报酬吗？"
+en = "Will the U.S. company pay you anything during your stay?"
+zh_alt = "你在美国期间会从美国那边领工资或收入吗？"
+en_alt = "Will you receive any salary or income from a U.S. source?"
+checkpoints = "是否清楚地说明不从美方领取报酬。说会领取、或说不清楚，是风险表述。"
+first_time = "any"
+purposes = ["partner_visit", "affiliate_meeting", "training", "other"]
+core = false
+
+# ---------- 工作 ----------
+
+[[questions]]
+id = "work-01"
+category = "work"
+zh = "你在哪家公司工作，担任什么职位？"
+en = "Where do you work, and what is your position?"
+zh_alt = "你的工作单位和职位是什么？"
+en_alt = "What is your company's name and your job title?"
+checkpoints = "公司名称和职位是否与事实底稿一致（职位的级别也要一致，例如专员与经理）。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "work-02"
+category = "work"
+zh = "你们公司是做什么的？"
+en = "What does your company do?"
+zh_alt = "你们公司的主要业务是什么？"
+en_alt = "What is your company's main business?"
+checkpoints = "能否一两句话说清公司业务；有公司统一口径时与之是否一致。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "work-03"
+category = "work"
+zh = "你平时具体负责什么？"
+en = "What are your day-to-day responsibilities?"
+zh_alt = "你每天上班主要做哪些事？"
+en_alt = "What do you usually do at work?"
+checkpoints = "职责描述是否具体，是否与事实底稿里的工作职责一致，是否与这次出行的目的对得上。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "work-04"
+category = "work"
+zh = "你在这家公司工作多久了？"
+en = "How long have you worked for this company?"
+zh_alt = "你是什么时候入职的？"
+en_alt = "When did you join the company?"
+checkpoints = "入职时间是否与事实底稿一致。入职时间短不是问题，说得与材料不一样才是问题。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "work-05"
+category = "work"
+zh = "你的月收入是多少？"
+en = "What is your monthly salary?"
+zh_alt = "你每个月工资大概多少？"
+en_alt = "About how much do you earn each month?"
+checkpoints = "收入是否与事实底稿大致一致。"
+first_time = "any"
+purposes = []
+core = false
+
+# ---------- 个人背景 ----------
+
+[[questions]]
+id = "background-01"
+category = "background"
+zh = "你的最高学历是什么，学的什么专业？"
+en = "What is your highest level of education, and what did you study?"
+zh_alt = "你是哪所学校毕业的，学什么的？"
+en_alt = "Which school did you graduate from, and what was your major?"
+checkpoints = "学历和专业是否与事实底稿一致。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "background-02"
+category = "background"
+zh = "你结婚了吗？"
+en = "Are you married?"
+zh_alt = "你的婚姻状况是什么？"
+en_alt = "What is your marital status?"
+checkpoints = "婚姻状况是否与事实底稿一致。只问到这一步，不追问感情或生育方面的细节。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "background-03"
+category = "background"
+zh = "你的家人在哪里生活和工作？"
+en = "Where do your family members live and work?"
+zh_alt = "你的父母和家人现在在哪里？"
+en_alt = "Where are your parents and family now?"
+checkpoints = "家庭情况是否说得清。只问居住地和工作，不问与签证无关的家庭隐私。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "background-04"
+category = "background"
+zh = "你在美国有亲属吗？"
+en = "Do you have any relatives in the United States?"
+zh_alt = "你有没有家人或亲戚住在美国？"
+en_alt = "Does anyone in your family live in the U.S.?"
+checkpoints = "是否如实回答，与事实底稿的“在美亲属”一致。底稿有而回答没有，属于不一致。"
+first_time = "any"
+purposes = []
+core = false
+
+# ---------- 出行史 ----------
+
+[[questions]]
+id = "travel-01"
+category = "travel_history"
+zh = "你以前去过哪些国家？"
+en = "Which countries have you visited before?"
+zh_alt = "你出过国吗？去过哪里？"
+en_alt = "Have you traveled abroad before? Where?"
+checkpoints = "出境记录是否与事实底稿一致。没有出境记录时如实说没有即可。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "travel-02"
+category = "travel_history"
+zh = "你以前去过美国吗？"
+en = "Have you been to the United States before?"
+zh_alt = "这是你第一次去美国吗？"
+en_alt = "Is this your first trip to the U.S.?"
+checkpoints = "是否与事实底稿的美签记录和出境记录一致。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "travel-03"
+category = "travel_history"
+zh = "你以前申请过美国签证吗？有没有被拒签过？"
+en = "Have you applied for a U.S. visa before? Were you ever refused?"
+zh_alt = "你有没有被美国拒签过？"
+en_alt = "Has the U.S. ever refused you a visa?"
+checkpoints = "是否如实回答，与事实底稿的美签记录和拒签史一致。底稿有拒签史而回答没有或回避，属于不一致。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "travel-04"
+category = "travel_history"
+zh = "上次被拒签之后，你的情况有什么变化？"
+en = "What has changed in your situation since your last refusal?"
+zh_alt = "和上次申请时相比，你现在的工作和生活有什么不同？"
+en_alt = "How is your work or life different now compared with your last application?"
+checkpoints = "能否如实、具体地说明与上次申请相比的变化（工作、出行目的等），内容与事实底稿一致。"
+first_time = "repeat"
+purposes = []
+core = false
+
+[[questions]]
+id = "travel-05"
+category = "travel_history"
+zh = "上次去美国，你是去做什么的，待了多久？"
+en = "What did you do on your last trip to the U.S., and how long did you stay?"
+zh_alt = "你上次去美国是什么时候？去做什么？"
+en_alt = "When was your last trip to the U.S., and what was it for?"
+checkpoints = "过往赴美经历是否与事实底稿一致，是否按期离境。底稿里没有赴美记录时这道题不适用。"
+first_time = "repeat"
+purposes = []
+core = false
+
+# ---------- 回国约束 ----------
+
+[[questions]]
+id = "return-01"
+category = "return_ties"
+zh = "这次行程结束回国后，你有什么安排？"
+en = "What will you do after you return to China?"
+zh_alt = "从美国回来以后，你要做什么？"
+en_alt = "What are your plans after coming back from the U.S.?"
+checkpoints = "能否自然地说明回国后继续工作或其他安排。说“还不确定回不回”“看那边的情况”是风险表述。"
+first_time = "any"
+purposes = []
+core = true
+
+[[questions]]
+id = "return-02"
+category = "return_ties"
+zh = "你在国内有哪些必须回来处理的事？"
+en = "What do you have in China that requires you to come back?"
+zh_alt = "有什么事情让你一定要回国？"
+en_alt = "What makes you need to return to China?"
+checkpoints = "能否说出国内的工作、家庭等牵挂，内容与事实底稿一致，不夸大也不编造。"
+first_time = "any"
+purposes = []
+core = false
+
+[[questions]]
+id = "return-03"
+category = "return_ties"
+zh = "你有没有打算在美国找工作或者长期留下？"
+en = "Do you have any plans to look for work or stay long-term in the U.S.?"
+zh_alt = "你想不想留在美国工作？"
+en_alt = "Do you want to stay and work in the U.S.?"
+checkpoints = "是否明确表示没有这样的打算。犹豫、说“看机会”是风险表述。"
+first_time = "any"
+purposes = []
+core = false

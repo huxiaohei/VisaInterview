@@ -1,0 +1,306 @@
+# 初始政策条目（美国 B-1）。全部以"未核实"导入，由人逐条对照来源核实后，在"资料库"页面点"标为已核实"。
+#
+# 起草规则：
+# - 每条的内容都出自 source_url 指向的那一个页面，起草人于 2026-12-07 在浏览器里实际打开读过。
+# - 只用官方来源。本批全部来自美国驻华使领馆授权的官方签证信息网站 ustraveldocs.com 的中国站点
+#   （该站点的页面本身就是中文，引号里的是页面原句）。
+# - 美国国务院 travel.state.gov、EVUS 官网、美国驻华使领馆网站在起草时打不开，
+#   依赖它们的条目没有写，清单见 K2 的交付说明。
+# - key 一旦定下就不要改：导入靠它判断某条是否已经导入过。
+# - 该网站的页面要用浏览器打开（脚本直接抓取会得到 404）。
+
+# ---------- 申请流程 ----------
+
+[[entries]]
+key = "policy.process.six_steps"
+category = "process"
+source_url = "https://www.ustraveldocs.com/cn/zh/nonimmigrant-visa"
+content = """
+非移民签证的申请步骤（中国）
+官方签证信息网站列出的六个步骤，依次为：
+1. 确定您申请的签证类型
+2. 填写申请表（DS-160）
+3. 缴纳签证申请费
+4. 预约面谈时间
+5. 参加面谈
+6. 追踪护照
+面谈在美国驻北京大使馆或驻上海、广州、沈阳、武汉总领事馆进行，通过该网站预约。"""
+
+[[entries]]
+key = "policy.process.ds160"
+category = "process"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-2"
+content = """
+DS-160 表的填写与提交要求
+- 每位申请人（包括儿童）都必须有自己的 DS-160，在面谈前在线完成并提交；使领馆不接受手写或机打的申请表。
+- 预约面谈时要用到 DS-160 确认页上的条形码编号；面谈时须携带打印清楚的确认页，没有确认页不能参加面谈。
+- 除按要求用中文填写全名（并填写对应的中文电报码）外，所有问题必须用英语作答。
+- DS-160 开头选择的使领馆必须与预约面谈的使领馆一致。
+- 填写时须上传一张最近六个月内的照片。
+- 页面原句：“在DS-160表上进行电子签名，即表明您确认所有信息均准确无误。填写任何虚假信息可能导致您丧失入境资格。”"""
+
+[[entries]]
+key = "policy.process.consular_districts"
+category = "process"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-2"
+content = """
+中国大陆各使领馆的领区划分（填 DS-160 时按居住地选择）
+- 美国驻华大使馆（北京）：北京、天津、甘肃、河北、宁夏、青海、山西、山东、陕西、新疆、重庆、四川、西藏
+- 驻广州总领事馆：福建、广东、广西、贵州、海南、云南
+- 驻上海总领事馆：上海、安徽、江苏、浙江
+- 驻沈阳总领事馆：黑龙江、内蒙古、吉林、辽宁
+- 驻武汉总领事馆：河南、湖北、湖南、江西"""
+
+[[entries]]
+key = "policy.process.apply_where_and_when"
+category = "process"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-4"
+content = """
+在哪里申请、提前多久申请
+- 页面原句：“申请人应在其居住国或国籍国所属的美国大使馆或领事馆申请美国非移民签证并预约面谈。”
+- 申请人需亲自前往美国驻华大使馆或领事馆进行签证面谈，通过官方签证信息网站在线预约。
+- 页面原句：“鼓励非移民签证申请人在预定旅行日期前至少三个月提出申请。”"""
+
+[[entries]]
+key = "policy.process.evus"
+category = "process"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+EVUS（签证更新电子系统）登记要求
+- 页面原句：“自2016年11月29日起，凡持有10 年 B1，B2 或 B1/B2签证的中华人民共和国护照持有人需要每两年或在获取新护照时（无论哪种情况先发生），通过网站更新他们签证申请上的个人资料及其他信息。”
+- 登记网站为 www.EVUS.gov。
+- 关于费用，该页面写的是“CBP目前不会收取注册费”“预计最终会收取EVUS注册费，但时间还没有确定”。这段文字可能没有随政策更新，当前是否收费、收多少，核实时请以 EVUS 官网为准。"""
+
+# ---------- 材料要求 ----------
+
+[[entries]]
+key = "policy.materials.required"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+申请 B-1/B-2 签证必须提交的材料
+缴纳申请费后须提交：
+1. 非移民签证电子申请表 DS-160（确认页）。
+2. 有效护照（有效期要求见“护照有效期要求”条目）。
+3. 一张最近六个月内拍摄的 2 英寸 x 2 英寸（5.1 厘米 x 5.1 厘米）照片。
+此外还应出示面谈预约信。也可以向签证官提供其他支持性文件。
+如果签证获发，视申请人国籍可能还需缴纳签证互惠费。"""
+
+[[entries]]
+key = "policy.materials.passport_validity"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+护照有效期要求
+页面原句：“前往美国旅行的有效护照，有效期需超出在美预定停留期至少六个月（享受豁免的特殊协议国除外）。如果护照中包含的人数多于一人，则每个签证申请人都需要提交单独的申请。”
+说明：页面提到有“享受豁免的特殊协议国”，但没有列出名单；中国是否在其中，本条没有依据，核实时请查美国国务院的说明。"""
+
+[[entries]]
+key = "policy.materials.photo_spec"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-5"
+content = """
+签证照片规格
+页面原句：“您提供的的照片是最近6个月内拍摄的, 尺寸为50mmX50mm的白底彩色正面照，没有用电脑软件修饰过，没有佩戴美瞳修饰隐形眼镜。自2016年11月1日起，签证照片头像将不允许戴眼镜。”
+要点：最近 6 个月内拍摄；50mm x 50mm；白底、彩色、正面；不得用软件修饰；不戴美瞳类隐形眼镜；不戴眼镜。
+头部大小、像素等更细的要求该页面没有写，见美国国务院的照片要求页面。"""
+
+[[entries]]
+key = "policy.materials.photo_unedited"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-2"
+content = """
+照片必须是近照且不得修改
+- 照片必须是最近六个月内拍摄的；续签时，这次的照片应与旧签证上的照片不同。
+- 页面原句：“请勿使用电脑软件、手机应用程序、滤镜或超级智能修改照片。修改照片将延误您的签证申请处理，并可能对申请结果产生不利影响。”
+- 页面原句：“如您的照片不符合规格，即使签证申请系统已接受您的电子照片，在您签证处理前，您依然必须递交新的照片。”"""
+
+[[entries]]
+key = "policy.materials.supporting_documents"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+支持性文件（非必需，面谈时携带）
+页面说明：支持性文件只是签证官面谈时考虑的众多因素之一；尽量带原件；不要通过传真、电子邮件或邮寄方式向使领馆递交。页面列出的有：
+- 当前收入证明、纳税单、房产证或企业产权证、资产证明。
+- 行程表和/或其他有关旅行计划的说明。
+- 申请人所在单位的介绍信，页面原句：“详细说明申请人的职位、工资、入职时间、是否获准休假、赴美参加商务活动的目的（如有）等”。
+- 犯罪/法庭记录（如有）。
+- 在职人员：单位开具的就职证明以及最近三个月的工资单。
+- 企业家和公司高管：所在公司的职位证明以及薪酬证明。
+- 以前去过美国的：相应身份或签证状态的证明文件，特别是以前使用过的所有美国签证（包括过期签证）。"""
+
+[[entries]]
+key = "policy.materials.no_false_documents"
+category = "materials"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+不得使用虚假材料
+页面原句：“请勿使用虚假材料。欺骗或歪曲事实可能导致永久拒签。”"""
+
+# ---------- 面谈规则 ----------
+
+[[entries]]
+key = "policy.interview.who_must_interview"
+category = "interview_rules"
+source_url = "https://www.ustraveldocs.com/cn/zh/renew-visa"
+content = """
+哪些人需要面谈、B 类签证的免面谈条件
+- 页面原句：“自2025年10月1日起，所有签证申请人，包括14岁以下儿童和80岁以上成人，均须亲自前往美国驻华大使馆/领事馆参加签证面谈，除非符合免面谈资格”。
+- B-1、B-2、B-1/B-2 签证可能免面谈的条件（须同时满足）：
+  1. 续签具有完整有效期的 B-1、B-2 或 B-1/B-2 签证，原签证仍有效或过期未超过 12 个月，且上次获签时已满 18 周岁；
+  2. 在居住地所属领事辖区递交申请；
+  3. 上一张签证签发时已采集十指指纹；
+  4. 原签证没有丢失、被盗或被撤销；
+  5. 从未被拒签（拒签已被推翻或获得领事官员豁免的除外）；
+  6. 符合其他适用的资格要求。
+- 符合免面谈条件不保证签证签发；领事官员对申请存疑时仍会通知面谈。
+- 起草人的推论（不是页面原话）：首次申请 B-1 签证的人不属于上述续签情形，需要面谈。"""
+
+[[entries]]
+key = "policy.interview.assessment_214b"
+category = "interview_rules"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+签证官依据什么判断（《移民与国籍法》214(b) 条款）
+页面原句：“根据INA法案214(b)条款，所有B-1/B-2签证申请人一律被视为‘有移民倾向’，除非申请人能够证明自己符合下述条件”：
+- 赴美目的是短期访问，比如参加商务/休闲/医疗活动；
+- 计划在美停留的时间有限且确定；
+- 有足够资金支付在美停留期间的所有开销；
+- 在美国境外有居所并具有牢固的社会、经济联系，能够确保在赴美行程结束后如期返回。
+页面还说明：签证官会综合职业、社会、文化等因素，对每位申请人的具体情况作个案判断。"""
+
+[[entries]]
+key = "policy.interview.day_rules"
+category = "interview_rules"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-5"
+content = """
+面谈当天的到场规则
+- 面谈确认信上的时间是到达使领馆的时间，不是与签证官面谈的时间。
+- 每位申请人当天必须携带面谈确认信；确认信上没有名字的人不能进入使领馆。
+- 页面原句：“早于预约时间到达您将无法进馆。如果您在面谈预约时间的 30分钟后才到达美国驻华使领馆，您必须重新预约。”
+- 受签证厅面积所限，律师等陪同人员不能进入参与面谈；年长或行动不便的申请人经使领馆决定可带一位陪同人员。
+- 须携带与预约时所用编号一致的 DS-160 确认页（见“DS-160 条形码须与预约一致”条目）。"""
+
+[[entries]]
+key = "policy.interview.prohibited_items"
+category = "interview_rules"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-5"
+content = """
+面谈当天不得带入使领馆的物品
+使领馆不代为保管禁带物品。页面列出的禁带物品包括：
+- 手机、智能手表、智能眼镜、笔记本电脑、照相机、录音笔、U 盘等一切电子设备以及带蓝牙、WiFi 功能的设备，不论是否开机；也包括电子钥匙、门禁卡；
+- 耳塞、耳机（助听器除外）；
+- 所有的包，包括旅行包、背包、公文包、行李箱和拉链夹；
+- 密封的信封或包裹；
+- 食品和瓶装水（婴儿食品除外）；
+- 香烟、打火机、火柴；
+- 武器、爆炸物，以及剪刀、指甲锉等锋利物品。"""
+
+[[entries]]
+key = "policy.interview.fingerprints"
+category = "interview_rules"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-2"
+content = """
+指纹采集
+页面原句：“所有年龄在14岁至79岁之间的非移民签证申请人必须采集指纹”。
+14 岁以下或 80 岁及以上的申请人不需要采集指纹。"""
+
+# ---------- B-1 允许与不允许的活动 ----------
+
+[[entries]]
+key = "policy.b1.permitted_activities"
+category = "b1_activities"
+source_url = "https://www.ustraveldocs.com/cn/zh/business-visa"
+content = """
+B-1 签证适用的活动
+页面原句：“一般而言，B-1签证颁发给赴美从事短期商务活动、参加科技/教育/专业/商务领域的会议、处置房产或洽谈合同的申请人。”
+即：短期商务活动；参加科技、教育、专业或商务领域的会议；处置房产；洽谈合同。
+B-1 和 B-2 通常合并为 B-1/B-2 一类签证颁发。
+说明：该页面只概括了适用范围，没有逐项列出允许的活动清单，更细的界定见美国国务院的 B-1 说明页面。"""
+
+[[entries]]
+key = "policy.b1.work_needs_work_visa"
+category = "b1_activities"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-1"
+content = """
+在美国工作不属于 B-1，应申请工作签证
+页面对两类签证的说明：
+- 商务/旅行签证（B）：“主要面向短期商务旅行(B-1)，或旅游观光 (B-2)”。
+- 工作签证（H、L、O、P、Q）：“如果申请人希望以非移民身份在美国短期工作，根据美国移民法的规定，应根据工作类型申请相应签证。大部分短期工作签证都要求准备雇佣申请人的美国雇主或代理公司提交申请批件(petition)”。
+起草人的推论（不是页面原话）：材料和回答里把赴美目的写成或说成在美“工作”“任职”“受雇”，与 B-1 的短期商务访问性质不符。
+说明：该页面没有逐项列出 B-1 不允许的活动，完整清单见美国国务院的说明页面。"""
+
+# ---------- 费用与时效 ----------
+
+[[entries]]
+key = "policy.fees.application_fee"
+category = "fees_timing"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-3"
+content = """
+B 类签证申请费
+- B（商务/旅行）签证申请费为 185 美元。
+- 页面原句：“签证申请人，包括儿童在内，均需缴纳签证申请费，并且该费用不予退款、不得转让”“无论是否获得签证，均须缴纳签证申请费。”
+- 费用以美元标价，可按所选付款方式用人民币或美元支付。页面列出的付款方式：支付宝在线支付、中信银行在线支付、银行柜台现金支付、中信银行智慧柜台、信用卡/借记卡在线支付（美元）。
+- 部分情况下还有其他费用，例如非移民签证签发（“互惠”）费。"""
+
+[[entries]]
+key = "policy.fees.no_invoice"
+category = "fees_timing"
+source_url = "https://www.ustraveldocs.com/cn/zh/nonimmigrant-visa"
+content = """
+签证申请费不能开发票
+页面原句：“在任何情况下，无论是通过美国大使馆还是其在中国的服务合作伙伴缴付的美国MRV费用，都无法获得发票。”"""
+
+[[entries]]
+key = "policy.timing.wait_and_processing"
+category = "fees_timing"
+source_url = "https://www.ustraveldocs.com/cn/zh/step-4"
+content = """
+预约等候与办理时间
+- 页面原句：“鼓励非移民签证申请人在预定旅行日期前至少三个月提出申请。”
+- 页面原句：“尽管签证处理时间通常为3个工作日，但具体案件的处理时间可能因具体情况和其他特殊要求而有所不同。”
+- 各使领馆当前的预约等候时间是随时变化的，本条不记录具体天数，需要时在该页面的“目前的等待时间”链接里查看。
+- 使领馆在中、美两国的节假日闭馆。"""
+
+[[entries]]
+key = "policy.timing.interview_waiver_processing"
+category = "fees_timing"
+source_url = "https://www.ustraveldocs.com/cn/zh/renew-visa"
+content = """
+免面谈（续签）的办理时间
+页面原句：“免面谈服务仅在某些情况下为可能无需面谈的申请人提供便利，并非加急服务，也无法加急办理。处理时间可能需要数周。”
+办理期间不能要求使用或借回护照；页面提醒，在拿到带新签证的护照之前不要购买机票或确定行程。"""
+
+# ---------- 政策变动记录 ----------
+
+[[entries]]
+key = "policy.changes.interview_required_2025_10"
+category = "policy_changes"
+source_url = "https://www.ustraveldocs.com/cn/zh/renew-visa"
+content = """
+2025 年 10 月 1 日起：面谈要求收紧
+页面原句：“自2025年10月1日起，所有签证申请人，包括14岁以下儿童和80岁以上成人，均须亲自前往美国驻华大使馆/领事馆参加签证面谈，除非符合免面谈资格”。
+B 类签证目前的免面谈条件见“哪些人需要面谈、B 类签证的免面谈条件”条目。
+说明：美国国务院 2025-09-18 发布的公告原文在起草时打不开，本条依据的是官方签证信息网站的转述。"""
+
+[[entries]]
+key = "policy.changes.ds160_barcode_match"
+category = "policy_changes"
+source_url = "https://www.ustraveldocs.com/cn/zh/nonimmigrant-visa"
+content = """
+DS-160 条形码须与预约一致，并在面谈前至少两个工作日提交
+- 页面原句：“所有签证申请人必须携带与在线预约时使用的DS-160签证申请表确认号（以AA开头的条形码号）相匹配的表格出席面谈。若您出席面谈时，DS-160条形码与预约档案中的号码不符，您将无法参加面谈。”
+- 页面原句：“请务必在签证面谈日前至少两个工作日提交DS-160签证申请表（若尚未提交）。”
+页面没有写这两项要求的生效日期。"""
+
+[[entries]]
+key = "policy.changes.passport_pickup_2026_08"
+category = "policy_changes"
+source_url = "https://www.ustraveldocs.com/cn/zh/nonimmigrant-visa"
+content = """
+2026 年 8 月 1 日起：到标准网点免费领取护照须提前预约
+- 页面原句：“自2026年8月1日起，所有选择在北京、广州、上海、沈阳和武汉标准网点免费领取护照的申请人，均须提前通过此网站进行预约。领取时间为上午9:00至13:00。”
+- 收到“您的文件已准备好可领取”的邮件通知后才能预约；迟到超过 30 分钟预约自动失效。
+- 护照自领取通知邮件发出之日起只保留 30 天，逾期退回使领馆。
+- 自 2026 年 11 月 23 日起，EMS 直送到家服务费为每本护照人民币 175 元。"""

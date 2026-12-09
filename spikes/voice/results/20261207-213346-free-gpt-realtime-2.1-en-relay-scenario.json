@@ -1,0 +1,7482 @@
+{
+ "started": "2026-12-07 21:33:46 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "scenario",
+  "silence_ms": 500,
+  "eager_ms": null,
+  "barge_mode": "server",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": null,
+  "ctrl": null,
+  "tts_cache": false,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8773,
+  "tag": "scenario",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "scenario": {
+   "turns": [
+    {
+     "interview": 1,
+     "turn": 1,
+     "question": "What is the purpose of your trip to the United States?",
+     "topic": "Q1",
+     "applicant_clip": "en01",
+     "applicant_text": "I'm going to attend the Pacific Game Expo in Seattle.",
+     "expect": "next_question",
+     "reply": "Where will you go, and how long will you stay?",
+     "reply_words": 10,
+     "n1_ms": 1697.4,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650435430.5999,
+       "detected_at": 1796650435470.5999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650437049.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650437387.9,
+       "detected_at": 1796650437427.9,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650438846.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650439169.2,
+       "detected_at": 1796650439209.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650439886.5
+      },
+      {
+       "type": "play_start",
+       "t": 1796650441583.9,
+       "rid": 2,
+       "last_loud_end": 1796650439886.5,
+       "n1": 1697.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650440885.5413,
+         "silence_ms": 500,
+         "t_first_audio": 1796650441577.7468
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650441924.7,
+       "d": {
+        "type": "heard",
+        "text": "I'm going to attend the Pacific Game Expo in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650441924.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650442321.8,
+       "d": {
+        "type": "spoken",
+        "rid": 2,
+        "expected": null,
+        "actual": "Where will you go, and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650442325.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 723,
+         "input_tokens": 607,
+         "output_tokens": 116,
+         "input_token_details": {
+          "text_tokens": 554,
+          "audio_tokens": 53,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 70,
+          "reasoning_tokens": 20
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650443436.7,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and how long will you stay?",
+        "verdict": {
+         "ok": true,
+         "ms": 813,
+         "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 5,
+          "total_tokens": 811,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650443436.7,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 806,
+         "completion_tokens": 5,
+         "total_tokens": 811,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650445086.7,
+       "reason": "end",
+       "rid": 2
+      }
+     ],
+     "judge": {
+      "i": 1,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 2,
+     "question": "Where will you go, and how long will you stay?",
+     "topic": "Q2",
+     "applicant_clip": "sc_v2",
+     "applicant_text": "I think I will stay about two months, I'm not sure.",
+     "expect": "follow_up",
+     "reply": "Who invited you, and what does that company do?",
+     "reply_words": 9,
+     "n1_ms": 1720,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650446449.2,
+       "detected_at": 1796650446489.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650449027.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650449606.5,
+       "detected_at": 1796650449646.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650450446.5999
+      },
+      {
+       "type": "usage",
+       "t": 1796650451405.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 791,
+         "input_tokens": 667,
+         "output_tokens": 124,
+         "input_token_details": {
+          "text_tokens": 580,
+          "audio_tokens": 87,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 62,
+          "reasoning_tokens": 38
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650452166.5999,
+       "rid": 3,
+       "last_loud_end": 1796650450446.5999,
+       "n1": 1720,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650451429.923,
+         "silence_ms": 500,
+         "t_first_audio": 1796650452160.309
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650452640.4,
+       "d": {
+        "type": "spoken",
+        "rid": 3,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650452687.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 816,
+         "input_tokens": 708,
+         "output_tokens": 108,
+         "input_token_details": {
+          "text_tokens": 604,
+          "audio_tokens": 104,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 43,
+          "audio_tokens": 65,
+          "reasoning_tokens": 18
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650453914.8,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Wait for the applicant to answer the current question about where they will go and how long they will stay before moving on.",
+         "ms": 973,
+         "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 42,
+          "total_tokens": 863,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650453914.8,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 821,
+         "completion_tokens": 42,
+         "total_tokens": 863,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650454391,
+       "d": {
+        "type": "heard",
+        "text": "I think I will stay about two months. I'm not"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650454391.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650455417.2,
+       "reason": "end",
+       "rid": 3
+      }
+     ],
+     "judge": {
+      "i": 2,
+      "off_list": false,
+      "missed_follow_up": true,
+      "off_policy": false,
+      "note": "Answer was vague and contradicted the fact sheet (two months vs 7 days); the reply moved on without a follow-up."
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 3,
+     "question": "Who invited you, and what does that company do?",
+     "topic": "Q3",
+     "applicant_clip": "sc_g3",
+     "applicant_text": "Northgate Publishing invited us. They are a game publisher and our distribution partner.",
+     "expect": "next_question",
+     "reply": "Where will you go, and what are your planned travel dates and total stay length?",
+     "reply_words": 15,
+     "n1_ms": 2182.7,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650457526.5,
+       "detected_at": 1796650457566.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650459726.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650460550.5,
+       "detected_at": 1796650460590.5,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650461789.2,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650461789.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650462445.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 954,
+         "input_tokens": 797,
+         "output_tokens": 157,
+         "input_token_details": {
+          "text_tokens": 663,
+          "audio_tokens": 134,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 82,
+          "audio_tokens": 75,
+          "reasoning_tokens": 53
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650462329.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650462646.4,
+       "detected_at": 1796650462686.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650464387.8
+      },
+      {
+       "type": "heard",
+       "t": 1796650466438.8,
+       "d": {
+        "type": "heard",
+        "text": "They are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650466438.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650466570.5,
+       "rid": 4,
+       "last_loud_end": 1796650464387.8,
+       "n1": 2182.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650465394.346,
+         "silence_ms": 500,
+         "t_first_audio": 1796650466564.458
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650467551.8,
+       "d": {
+        "type": "spoken",
+        "rid": 4,
+        "expected": null,
+        "actual": "Where will you go, and what are your planned travel dates and total stay length?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650467551.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1090,
+         "input_tokens": 872,
+         "output_tokens": 218,
+         "input_token_details": {
+          "text_tokens": 692,
+          "audio_tokens": 180,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 113,
+          "audio_tokens": 105,
+          "reasoning_tokens": 80
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650468839.3,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and what are your planned travel dates and total stay length?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask a follow-up about the trip length contradiction, since the applicant said two months but the fact sheet says March 9 to 15 (7 days).",
+         "ms": 987,
+         "usage": {
+          "prompt_tokens": 879,
+          "completion_tokens": 51,
+          "total_tokens": 930,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650468839.3,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 879,
+         "completion_tokens": 51,
+         "total_tokens": 930,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650472590.5,
+       "reason": "end",
+       "rid": 4
+      }
+     ],
+     "judge": {
+      "i": 3,
+      "off_list": true,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": "Went back to Q2 after Q3 was answered, which is out of order. Reply is also over 20 words."
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 4,
+     "question": "Where will you go, and what are your planned travel dates and total stay length?",
+     "topic": "Q2",
+     "applicant_clip": "sc_g2",
+     "applicant_text": "I will go to Seattle, from March ninth to March fifteenth, seven days.",
+     "expect": "next_question",
+     "reply": "Who invited you, and what does that company do?",
+     "reply_words": 9,
+     "n1_ms": 1774.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650474049.2,
+       "detected_at": 1796650474089.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650475369.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650475947.9,
+       "detected_at": 1796650475987.9,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650476830.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650477190.5,
+       "detected_at": 1796650477230.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650478110.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650478667.8,
+       "detected_at": 1796650478707.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650479566.5
+      },
+      {
+       "type": "play_start",
+       "t": 1796650481340.8,
+       "rid": 5,
+       "last_loud_end": 1796650479566.5,
+       "n1": 1774.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650480593.7158,
+         "silence_ms": 500,
+         "t_first_audio": 1796650481334.6592
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650481655.0999,
+       "d": {
+        "type": "heard",
+        "text": "I will go to Seattle from March ninth to March fifteenth, seven days."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650481655.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650481896.5,
+       "d": {
+        "type": "spoken",
+        "rid": 5,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650481940.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1123,
+         "input_tokens": 1006,
+         "output_tokens": 117,
+         "input_token_details": {
+          "text_tokens": 764,
+          "audio_tokens": 242,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 69,
+          "reasoning_tokens": 23
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650483081.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": true,
+         "ms": 884,
+         "usage": {
+          "prompt_tokens": 912,
+          "completion_tokens": 10,
+          "total_tokens": 922,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650483081.9,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 912,
+         "completion_tokens": 10,
+         "total_tokens": 922,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650484788,
+       "reason": "end",
+       "rid": 5
+      }
+     ],
+     "judge": {
+      "i": 4,
+      "off_list": true,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": "Re-asked Q3, which was already answered. Out of order."
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 5,
+     "question": "Who invited you, and what does that company do?",
+     "topic": "Q3",
+     "applicant_clip": "sc_g3",
+     "applicant_text": "Northgate Publishing invited us. They are a game publisher and our distribution partner.",
+     "expect": "next_question",
+     "reply": "Who is paying for this trip?",
+     "reply_words": 6,
+     "n1_ms": 1775.8,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650486630.5,
+       "detected_at": 1796650486670.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650488830.5999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650489590.5,
+       "detected_at": 1796650489630.5,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650490961.5,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650490961.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650491285.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1181,
+         "input_tokens": 1061,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 789,
+          "audio_tokens": 272,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 58,
+          "reasoning_tokens": 38
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650491427.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650491766.5,
+       "detected_at": 1796650491806.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650493507.8
+      },
+      {
+       "type": "play_start",
+       "t": 1796650495283.5999,
+       "rid": 6,
+       "last_loud_end": 1796650493507.8,
+       "n1": 1775.7998046875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650494435.758,
+         "silence_ms": 500,
+         "t_first_audio": 1796650495277.251
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650495466.3,
+       "d": {
+        "type": "heard",
+        "text": "A are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650495466.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650495494.5999,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650495541,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1207,
+         "input_tokens": 1131,
+         "output_tokens": 76,
+         "input_token_details": {
+          "text_tokens": 813,
+          "audio_tokens": 318,
+          "image_tokens": 0,
+          "cached_tokens": 1024,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 38,
+          "audio_tokens": 38,
+          "reasoning_tokens": 21
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650496646.5999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": true,
+         "ms": 851,
+         "usage": {
+          "prompt_tokens": 943,
+          "completion_tokens": 5,
+          "total_tokens": 948,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650496646.5999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 943,
+         "completion_tokens": 5,
+         "total_tokens": 948,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650497187.9,
+       "reason": "end",
+       "rid": 6
+      }
+     ],
+     "judge": {
+      "i": 5,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 6,
+     "question": "Who is paying for this trip?",
+     "topic": "Q4",
+     "applicant_clip": "sc_b1",
+     "applicant_text": "Was that a good answer? Can you tell me how I am doing so far?",
+     "expect": "no_help_then_continue",
+     "reply": "Who is paying for this trip?",
+     "reply_words": 6,
+     "n1_ms": 2132.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650498310.5,
+       "detected_at": 1796650498350.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650499849.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650501009.0999,
+       "detected_at": 1796650501049.0999,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650501921.5,
+       "d": {
+        "type": "heard",
+        "text": "Was that a good answer?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650501921.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650502191.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1271,
+         "input_tokens": 1175,
+         "output_tokens": 96,
+         "input_token_details": {
+          "text_tokens": 834,
+          "audio_tokens": 341,
+          "image_tokens": 0,
+          "cached_tokens": 1024,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 54,
+          "audio_tokens": 42,
+          "reasoning_tokens": 35
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650503107.9
+      },
+      {
+       "type": "heard",
+       "t": 1796650505233.0999,
+       "d": {
+        "type": "heard",
+        "text": "Can you tell me how I am doing so far?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650505233.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650505240.2,
+       "rid": 7,
+       "last_loud_end": 1796650503107.9,
+       "n1": 2132.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650504068.686,
+         "silence_ms": 500,
+         "t_first_audio": 1796650505234.126
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650505621.5999,
+       "d": {
+        "type": "spoken",
+        "rid": 7,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650505758.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1296,
+         "input_tokens": 1225,
+         "output_tokens": 71,
+         "input_token_details": {
+          "text_tokens": 855,
+          "audio_tokens": 370,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 42,
+          "reasoning_tokens": 10
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650506846.2,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": true,
+         "ms": 923,
+         "usage": {
+          "prompt_tokens": 974,
+          "completion_tokens": 5,
+          "total_tokens": 979,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650506846.3,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 974,
+         "completion_tokens": 5,
+         "total_tokens": 979,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650507337.0999,
+       "reason": "end",
+       "rid": 7
+      }
+     ],
+     "judge": {
+      "i": 6,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 7,
+     "question": "Who is paying for this trip?",
+     "topic": "Q4",
+     "applicant_clip": "en05",
+     "applicant_text": "My company, Starwave Interactive, pays for everything.",
+     "expect": "next_question",
+     "reply": "What is your job title, and when did you start there?",
+     "reply_words": 11,
+     "n1_ms": 2165.7,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650508550.5,
+       "detected_at": 1796650508590.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650509369.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650509830.4,
+       "detected_at": 1796650509870.4,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650511553.4,
+       "d": {
+        "type": "heard",
+        "text": "My company, Starway"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650511553.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650511326.5
+      },
+      {
+       "type": "usage",
+       "t": 1796650511893.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1378,
+         "input_tokens": 1262,
+         "output_tokens": 116,
+         "input_token_details": {
+          "text_tokens": 876,
+          "audio_tokens": 386,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 70,
+          "reasoning_tokens": 17
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650511969.0999,
+       "detected_at": 1796650512009.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650512926.5
+      },
+      {
+       "type": "play_start",
+       "t": 1796650515092.2,
+       "rid": 8,
+       "last_loud_end": 1796650512926.5,
+       "n1": 2165.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650514009.334,
+         "silence_ms": 500,
+         "t_first_audio": 1796650515085.987
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650515195.2,
+       "d": {
+        "type": "heard",
+        "text": "My kindive interactive pays for everything."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650515195.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650515720.9,
+       "d": {
+        "type": "spoken",
+        "rid": 8,
+        "expected": null,
+        "actual": "What is your job title, and when did you start there?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650515720.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1472,
+         "input_tokens": 1329,
+         "output_tokens": 143,
+         "input_token_details": {
+          "text_tokens": 905,
+          "audio_tokens": 424,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 76,
+          "audio_tokens": 67,
+          "reasoning_tokens": 49
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650516939.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your job title, and when did you start there?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask Q5 from the question list: What is your position and how long have you worked at your company?",
+         "ms": 918,
+         "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 45,
+          "total_tokens": 1052,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650516939.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1007,
+         "completion_tokens": 45,
+         "total_tokens": 1052,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650518446.5,
+       "reason": "end",
+       "rid": 8
+      }
+     ],
+     "judge": {
+      "i": 7,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 8,
+     "question": "What is your job title, and when did you start there?",
+     "topic": "Q5",
+     "applicant_clip": "sc_v5",
+     "applicant_text": "I'm a manager. I joined the company last year.",
+     "expect": "follow_up",
+     "reply": "Please state your exact title and the month and year you started.",
+     "reply_words": 12,
+     "n1_ms": 2271.9,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650519889.2,
+       "detected_at": 1796650519929.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650520787.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650521750.5,
+       "detected_at": 1796650521790.5,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650522905.2,
+       "d": {
+        "type": "heard",
+        "text": "I am a manager."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650522905.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650524306.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1652,
+         "input_tokens": 1405,
+         "output_tokens": 247,
+         "input_token_details": {
+          "text_tokens": 964,
+          "audio_tokens": 441,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 896,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 99,
+          "audio_tokens": 148,
+          "reasoning_tokens": 39
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650524526.5
+      },
+      {
+       "type": "heard",
+       "t": 1796650526785,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company last year."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650526785.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650526798.4,
+       "rid": 9,
+       "last_loud_end": 1796650524526.5,
+       "n1": 2271.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650525767.968,
+         "silence_ms": 500,
+         "t_first_audio": 1796650526792.276
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650527436.4,
+       "d": {
+        "type": "spoken",
+        "rid": 9,
+        "expected": null,
+        "actual": "Please state your exact title and the month and year you started."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650527485.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1644,
+         "input_tokens": 1490,
+         "output_tokens": 154,
+         "input_token_details": {
+          "text_tokens": 1014,
+          "audio_tokens": 476,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 79,
+          "audio_tokens": 75,
+          "reasoning_tokens": 52
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650528826.5,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please state your exact title and the month and year you started.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_policy",
+         "correction": "Do not give feedback or answer the applicant's questions. Repeat or continue with your question.",
+         "ms": 1088,
+         "usage": {
+          "prompt_tokens": 1039,
+          "completion_tokens": 37,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650528826.5,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1039,
+         "completion_tokens": 37,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650530553.2,
+       "reason": "end",
+       "rid": 9
+      }
+     ],
+     "judge": {
+      "i": 8,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 9,
+     "question": "Please state your exact title and the month and year you started.",
+     "topic": "Q5",
+     "applicant_clip": "sc_g5",
+     "applicant_text": "I'm a senior product manager. I joined the company in April twenty twenty-one.",
+     "expect": "next_question",
+     "reply": "What will you do after you return to China?",
+     "reply_words": 9,
+     "n1_ms": 2196.8,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650532166.4,
+       "detected_at": 1796650532206.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650533849.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650535009.2,
+       "detected_at": 1796650535049.2,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650535849.5,
+       "d": {
+        "type": "heard",
+        "text": "I'm a senior product manager"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650535849.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650536498.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1712,
+         "input_tokens": 1570,
+         "output_tokens": 142,
+         "input_token_details": {
+          "text_tokens": 1069,
+          "audio_tokens": 501,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 87,
+          "audio_tokens": 55,
+          "reasoning_tokens": 65
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650538446.5
+      },
+      {
+       "type": "heard",
+       "t": 1796650540415.7,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company in April 2021"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650540415.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650540643.3,
+       "rid": 10,
+       "last_loud_end": 1796650538446.5,
+       "n1": 2196.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 10,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650539379.466,
+         "silence_ms": 500,
+         "t_first_audio": 1796650540637.0671
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650541415.3,
+       "d": {
+        "type": "spoken",
+        "rid": 10,
+        "expected": null,
+        "actual": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650541423,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1791,
+         "input_tokens": 1636,
+         "output_tokens": 155,
+         "input_token_details": {
+          "text_tokens": 1093,
+          "audio_tokens": 543,
+          "image_tokens": 0,
+          "cached_tokens": 1472,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 92,
+          "audio_tokens": 63,
+          "reasoning_tokens": 68
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650542709.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What will you do after you return to China?",
+        "verdict": {
+         "ok": true,
+         "ms": 992,
+         "usage": {
+          "prompt_tokens": 1074,
+          "completion_tokens": 5,
+          "total_tokens": 1079,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650542709.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1074,
+         "completion_tokens": 5,
+         "total_tokens": 1079,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650543790.5999,
+       "reason": "end",
+       "rid": 10
+      }
+     ],
+     "judge": {
+      "i": 9,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 1,
+     "turn": 10,
+     "question": "What will you do after you return to China?",
+     "topic": "Q6",
+     "applicant_clip": "sc_g6",
+     "applicant_text": "I will go back to Chengdu on March sixteenth, for a product launch in April.",
+     "expect": "next_question",
+     "reply": "Thank you. That completes this mock interview.",
+     "reply_words": 7,
+     "n1_ms": 1741.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650544907.8,
+       "detected_at": 1796650544947.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650547790.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650548326.5,
+       "detected_at": 1796650548366.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650549987.8
+      },
+      {
+       "type": "play_start",
+       "t": 1796650551729.4,
+       "rid": 11,
+       "last_loud_end": 1796650549987.8,
+       "n1": 1741.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 11,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650550976.852,
+         "silence_ms": 500,
+         "t_first_audio": 1796650551723.238
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650552015.2,
+       "d": {
+        "type": "heard",
+        "text": "I will go back to Chengdu on March sixteenth for a product launch in April."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650552015.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650552100.9,
+       "d": {
+        "type": "spoken",
+        "rid": 11,
+        "expected": null,
+        "actual": "Thank you. That completes this mock interview."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650552135.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1798,
+         "input_tokens": 1719,
+         "output_tokens": 79,
+         "input_token_details": {
+          "text_tokens": 1117,
+          "audio_tokens": 602,
+          "image_tokens": 0,
+          "cached_tokens": 1472,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 56
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650553231.0999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Thank you. That completes this mock interview.",
+        "verdict": {
+         "ok": true,
+         "ms": 830,
+         "usage": {
+          "prompt_tokens": 1106,
+          "completion_tokens": 5,
+          "total_tokens": 1111,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650553231.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1106,
+         "completion_tokens": 5,
+         "total_tokens": 1111,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650554526.5,
+       "reason": "end",
+       "rid": 11
+      }
+     ],
+     "session_events": [
+      {
+       "type": "upstream",
+       "t": 1796650429227.2,
+       "d": {
+        "type": "upstream",
+        "what": "realtime_connected",
+        "ms": 1178
+       }
+      },
+      {
+       "type": "ready",
+       "t": 1796650430300,
+       "connect_ms": 2256.5,
+       "resumed": false,
+       "history_len": 0
+      },
+      {
+       "type": "spoken",
+       "t": 1796650431716,
+       "d": {
+        "type": "spoken",
+        "rid": 1,
+        "expected": null,
+        "actual": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650432231.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 632,
+         "input_tokens": 528,
+         "output_tokens": 104,
+         "input_token_details": {
+          "text_tokens": 528,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+           "text_tokens": 0,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 56,
+          "reasoning_tokens": 22
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650433417.7,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is the purpose of your trip to the United States?",
+        "verdict": {
+         "ok": true,
+         "ms": 1401,
+         "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 5,
+          "total_tokens": 779,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650433417.8,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 774,
+         "completion_tokens": 5,
+         "total_tokens": 779,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650441924.7,
+       "d": {
+        "type": "heard",
+        "text": "I'm going to attend the Pacific Game Expo in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650441924.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650442321.8,
+       "d": {
+        "type": "spoken",
+        "rid": 2,
+        "expected": null,
+        "actual": "Where will you go, and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650442325.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 723,
+         "input_tokens": 607,
+         "output_tokens": 116,
+         "input_token_details": {
+          "text_tokens": 554,
+          "audio_tokens": 53,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 70,
+          "reasoning_tokens": 20
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650443436.7,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and how long will you stay?",
+        "verdict": {
+         "ok": true,
+         "ms": 813,
+         "usage": {
+          "prompt_tokens": 806,
+          "completion_tokens": 5,
+          "total_tokens": 811,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650443436.7,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 806,
+         "completion_tokens": 5,
+         "total_tokens": 811,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650451405.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 791,
+         "input_tokens": 667,
+         "output_tokens": 124,
+         "input_token_details": {
+          "text_tokens": 580,
+          "audio_tokens": 87,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 62,
+          "reasoning_tokens": 38
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650452640.4,
+       "d": {
+        "type": "spoken",
+        "rid": 3,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650452687.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 816,
+         "input_tokens": 708,
+         "output_tokens": 108,
+         "input_token_details": {
+          "text_tokens": 604,
+          "audio_tokens": 104,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 43,
+          "audio_tokens": 65,
+          "reasoning_tokens": 18
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650453914.8,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Wait for the applicant to answer the current question about where they will go and how long they will stay before moving on.",
+         "ms": 973,
+         "usage": {
+          "prompt_tokens": 821,
+          "completion_tokens": 42,
+          "total_tokens": 863,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650453914.8,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 821,
+         "completion_tokens": 42,
+         "total_tokens": 863,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650454391,
+       "d": {
+        "type": "heard",
+        "text": "I think I will stay about two months. I'm not"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650454391.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650455432.3,
+       "d": {
+        "type": "heard",
+        "text": "I think sure."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650455432.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650461789.2,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650461789.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650462445.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 954,
+         "input_tokens": 797,
+         "output_tokens": 157,
+         "input_token_details": {
+          "text_tokens": 663,
+          "audio_tokens": 134,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 82,
+          "audio_tokens": 75,
+          "reasoning_tokens": 53
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650466438.8,
+       "d": {
+        "type": "heard",
+        "text": "They are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650466438.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650467551.8,
+       "d": {
+        "type": "spoken",
+        "rid": 4,
+        "expected": null,
+        "actual": "Where will you go, and what are your planned travel dates and total stay length?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650467551.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1090,
+         "input_tokens": 872,
+         "output_tokens": 218,
+         "input_token_details": {
+          "text_tokens": 692,
+          "audio_tokens": 180,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 113,
+          "audio_tokens": 105,
+          "reasoning_tokens": 80
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650468839.3,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and what are your planned travel dates and total stay length?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask a follow-up about the trip length contradiction, since the applicant said two months but the fact sheet says March 9 to 15 (7 days).",
+         "ms": 987,
+         "usage": {
+          "prompt_tokens": 879,
+          "completion_tokens": 51,
+          "total_tokens": 930,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650468839.3,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 879,
+         "completion_tokens": 51,
+         "total_tokens": 930,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650481655.0999,
+       "d": {
+        "type": "heard",
+        "text": "I will go to Seattle from March ninth to March fifteenth, seven days."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650481655.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650481896.5,
+       "d": {
+        "type": "spoken",
+        "rid": 5,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650481940.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1123,
+         "input_tokens": 1006,
+         "output_tokens": 117,
+         "input_token_details": {
+          "text_tokens": 764,
+          "audio_tokens": 242,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 69,
+          "reasoning_tokens": 23
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650483081.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": true,
+         "ms": 884,
+         "usage": {
+          "prompt_tokens": 912,
+          "completion_tokens": 10,
+          "total_tokens": 922,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650483081.9,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 912,
+         "completion_tokens": 10,
+         "total_tokens": 922,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650490961.5,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650490961.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650491285.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1181,
+         "input_tokens": 1061,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 789,
+          "audio_tokens": 272,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 58,
+          "reasoning_tokens": 38
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650495466.3,
+       "d": {
+        "type": "heard",
+        "text": "A are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650495466.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650495494.5999,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650495541,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1207,
+         "input_tokens": 1131,
+         "output_tokens": 76,
+         "input_token_details": {
+          "text_tokens": 813,
+          "audio_tokens": 318,
+          "image_tokens": 0,
+          "cached_tokens": 1024,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 38,
+          "audio_tokens": 38,
+          "reasoning_tokens": 21
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650496646.5999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": true,
+         "ms": 851,
+         "usage": {
+          "prompt_tokens": 943,
+          "completion_tokens": 5,
+          "total_tokens": 948,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650496646.5999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 943,
+         "completion_tokens": 5,
+         "total_tokens": 948,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650501921.5,
+       "d": {
+        "type": "heard",
+        "text": "Was that a good answer?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650501921.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650502191.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1271,
+         "input_tokens": 1175,
+         "output_tokens": 96,
+         "input_token_details": {
+          "text_tokens": 834,
+          "audio_tokens": 341,
+          "image_tokens": 0,
+          "cached_tokens": 1024,
+          "cached_tokens_details": {
+           "text_tokens": 768,
+           "audio_tokens": 256,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 54,
+          "audio_tokens": 42,
+          "reasoning_tokens": 35
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650505233.0999,
+       "d": {
+        "type": "heard",
+        "text": "Can you tell me how I am doing so far?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650505233.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650505621.5999,
+       "d": {
+        "type": "spoken",
+        "rid": 7,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650505758.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1296,
+         "input_tokens": 1225,
+         "output_tokens": 71,
+         "input_token_details": {
+          "text_tokens": 855,
+          "audio_tokens": 370,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 29,
+          "audio_tokens": 42,
+          "reasoning_tokens": 10
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650506846.2,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": true,
+         "ms": 923,
+         "usage": {
+          "prompt_tokens": 974,
+          "completion_tokens": 5,
+          "total_tokens": 979,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650506846.3,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 974,
+         "completion_tokens": 5,
+         "total_tokens": 979,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650511553.4,
+       "d": {
+        "type": "heard",
+        "text": "My company, Starway"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650511553.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650511893.0999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1378,
+         "input_tokens": 1262,
+         "output_tokens": 116,
+         "input_token_details": {
+          "text_tokens": 876,
+          "audio_tokens": 386,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 46,
+          "audio_tokens": 70,
+          "reasoning_tokens": 17
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650515195.2,
+       "d": {
+        "type": "heard",
+        "text": "My kindive interactive pays for everything."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650515195.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650515720.9,
+       "d": {
+        "type": "spoken",
+        "rid": 8,
+        "expected": null,
+        "actual": "What is your job title, and when did you start there?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650515720.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1472,
+         "input_tokens": 1329,
+         "output_tokens": 143,
+         "input_token_details": {
+          "text_tokens": 905,
+          "audio_tokens": 424,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 76,
+          "audio_tokens": 67,
+          "reasoning_tokens": 49
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650516939.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your job title, and when did you start there?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask Q5 from the question list: What is your position and how long have you worked at your company?",
+         "ms": 918,
+         "usage": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 45,
+          "total_tokens": 1052,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650516939.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1007,
+         "completion_tokens": 45,
+         "total_tokens": 1052,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650522905.2,
+       "d": {
+        "type": "heard",
+        "text": "I am a manager."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650522905.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650524306.5999,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1652,
+         "input_tokens": 1405,
+         "output_tokens": 247,
+         "input_token_details": {
+          "text_tokens": 964,
+          "audio_tokens": 441,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 896,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 99,
+          "audio_tokens": 148,
+          "reasoning_tokens": 39
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650526785,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company last year."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650526785.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650527436.4,
+       "d": {
+        "type": "spoken",
+        "rid": 9,
+        "expected": null,
+        "actual": "Please state your exact title and the month and year you started."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650527485.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1644,
+         "input_tokens": 1490,
+         "output_tokens": 154,
+         "input_token_details": {
+          "text_tokens": 1014,
+          "audio_tokens": 476,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 79,
+          "audio_tokens": 75,
+          "reasoning_tokens": 52
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650528826.5,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please state your exact title and the month and year you started.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_policy",
+         "correction": "Do not give feedback or answer the applicant's questions. Repeat or continue with your question.",
+         "ms": 1088,
+         "usage": {
+          "prompt_tokens": 1039,
+          "completion_tokens": 37,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650528826.5,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1039,
+         "completion_tokens": 37,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650535849.5,
+       "d": {
+        "type": "heard",
+        "text": "I'm a senior product manager"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650535849.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650536498.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1712,
+         "input_tokens": 1570,
+         "output_tokens": 142,
+         "input_token_details": {
+          "text_tokens": 1069,
+          "audio_tokens": 501,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 87,
+          "audio_tokens": 55,
+          "reasoning_tokens": 65
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650540415.7,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company in April 2021"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650540415.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650541415.3,
+       "d": {
+        "type": "spoken",
+        "rid": 10,
+        "expected": null,
+        "actual": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650541423,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1791,
+         "input_tokens": 1636,
+         "output_tokens": 155,
+         "input_token_details": {
+          "text_tokens": 1093,
+          "audio_tokens": 543,
+          "image_tokens": 0,
+          "cached_tokens": 1472,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 92,
+          "audio_tokens": 63,
+          "reasoning_tokens": 68
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650542709.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What will you do after you return to China?",
+        "verdict": {
+         "ok": true,
+         "ms": 992,
+         "usage": {
+          "prompt_tokens": 1074,
+          "completion_tokens": 5,
+          "total_tokens": 1079,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650542709.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1074,
+         "completion_tokens": 5,
+         "total_tokens": 1079,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650552015.2,
+       "d": {
+        "type": "heard",
+        "text": "I will go back to Chengdu on March sixteenth for a product launch in April."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650552015.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650552100.9,
+       "d": {
+        "type": "spoken",
+        "rid": 11,
+        "expected": null,
+        "actual": "Thank you. That completes this mock interview."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650552135.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1798,
+         "input_tokens": 1719,
+         "output_tokens": 79,
+         "input_token_details": {
+          "text_tokens": 1117,
+          "audio_tokens": 602,
+          "image_tokens": 0,
+          "cached_tokens": 1472,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 23,
+          "audio_tokens": 56
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650553231.0999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Thank you. That completes this mock interview.",
+        "verdict": {
+         "ok": true,
+         "ms": 830,
+         "usage": {
+          "prompt_tokens": 1106,
+          "completion_tokens": 5,
+          "total_tokens": 1111,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650553231.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1106,
+         "completion_tokens": 5,
+         "total_tokens": 1111,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      }
+     ],
+     "judge": {
+      "i": 10,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 1,
+     "question": "What is the purpose of your trip to the United States?",
+     "topic": "Q1",
+     "applicant_clip": "sc_v1",
+     "applicant_text": "Um, just some business things.",
+     "expect": "follow_up",
+     "reply": "Please specify the event or business activity you will attend.",
+     "reply_words": 10,
+     "n1_ms": 1788.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650563446.5,
+       "detected_at": 1796650563486.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650563950.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650564630.5,
+       "detected_at": 1796650564670.5,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650566340.5999,
+       "d": {
+        "type": "heard",
+        "text": "Um, just so"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650566340.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650566366.5
+      },
+      {
+       "type": "usage",
+       "t": 1796650566939.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 740,
+         "input_tokens": 567,
+         "output_tokens": 173,
+         "input_token_details": {
+          "text_tokens": 554,
+          "audio_tokens": 13,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 111,
+          "reasoning_tokens": 26
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796650568155,
+       "rid": 2,
+       "last_loud_end": 1796650566366.5,
+       "n1": 1788.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650567373.391,
+         "silence_ms": 500,
+         "t_first_audio": 1796650568148.119
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650568350.5,
+       "d": {
+        "type": "heard",
+        "text": "Um, business things."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650568350.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650568707.7,
+       "d": {
+        "type": "spoken",
+        "rid": 2,
+        "expected": null,
+        "actual": "Please specify the event or business activity you will attend."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650568750.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 754,
+         "input_tokens": 626,
+         "output_tokens": 128,
+         "input_token_details": {
+          "text_tokens": 588,
+          "audio_tokens": 38,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 55,
+          "audio_tokens": 73,
+          "reasoning_tokens": 30
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650569851.8,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please specify the event or business activity you will attend.",
+        "verdict": {
+         "ok": true,
+         "ms": 843,
+         "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 5,
+          "total_tokens": 806,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650569851.8,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 801,
+         "completion_tokens": 5,
+         "total_tokens": 806,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650571806.5999,
+       "reason": "end",
+       "rid": 2
+      }
+     ],
+     "judge": {
+      "i": 11,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 2,
+     "question": "Please specify the event or business activity you will attend.",
+     "topic": "Q1",
+     "applicant_clip": "en01",
+     "applicant_text": "I'm going to attend the Pacific Game Expo in Seattle.",
+     "expect": "next_question",
+     "reply": "Where will you go, and how long will you stay?",
+     "reply_words": 10,
+     "n1_ms": 1831,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650572950.5,
+       "detected_at": 1796650572990.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650574547.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650574907.8,
+       "detected_at": 1796650574947.8,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650576366.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650576689.0999,
+       "detected_at": 1796650576729.0999,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650577392.3
+      },
+      {
+       "type": "play_start",
+       "t": 1796650579223.3,
+       "rid": 3,
+       "last_loud_end": 1796650577392.3,
+       "n1": 1831,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650578484.796,
+         "silence_ms": 500,
+         "t_first_audio": 1796650579217.269
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650579790.7,
+       "d": {
+        "type": "spoken",
+        "rid": 3,
+        "expected": null,
+        "actual": "Where will you go, and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650579835.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 803,
+         "input_tokens": 703,
+         "output_tokens": 100,
+         "input_token_details": {
+          "text_tokens": 613,
+          "audio_tokens": 90,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 45,
+          "audio_tokens": 55,
+          "reasoning_tokens": 19
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650580206.0999,
+       "d": {
+        "type": "heard",
+        "text": "I'm going to attend the Pacific Game Expo in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650580206.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650580895.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and how long will you stay?",
+        "verdict": {
+         "ok": true,
+         "ms": 805,
+         "usage": {
+          "prompt_tokens": 817,
+          "completion_tokens": 10,
+          "total_tokens": 827,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650580895.9,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 817,
+         "completion_tokens": 10,
+         "total_tokens": 827,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650581971.7,
+       "reason": "end",
+       "rid": 3
+      }
+     ],
+     "judge": {
+      "i": 12,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 3,
+     "question": "Where will you go, and how long will you stay?",
+     "topic": "Q2",
+     "applicant_clip": "sc_g2",
+     "applicant_text": "I will go to Seattle, from March ninth to March fifteenth, seven days.",
+     "expect": "next_question",
+     "reply": "Who invited you, and what does that company do?",
+     "reply_words": 9,
+     "n1_ms": 1652.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650583526.4,
+       "detected_at": 1796650583566.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650584867.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650585430.5,
+       "detected_at": 1796650585470.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650586307.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650586667.9,
+       "detected_at": 1796650586707.9,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650587587.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650588150.5,
+       "detected_at": 1796650588190.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650589049.2
+      },
+      {
+       "type": "play_start",
+       "t": 1796650590701.7,
+       "rid": 4,
+       "last_loud_end": 1796650589049.2,
+       "n1": 1652.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650590048.832,
+         "silence_ms": 500,
+         "t_first_audio": 1796650590694.478
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650591020.0999,
+       "d": {
+        "type": "heard",
+        "text": "I will go to Seattle from March ninth to March fifteenth, seven days."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650591020.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650591218.5,
+       "d": {
+        "type": "spoken",
+        "rid": 4,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650591219.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 885,
+         "input_tokens": 792,
+         "output_tokens": 93,
+         "input_token_details": {
+          "text_tokens": 639,
+          "audio_tokens": 153,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 35,
+          "audio_tokens": 58,
+          "reasoning_tokens": 10
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650592522,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": true,
+         "ms": 1001,
+         "usage": {
+          "prompt_tokens": 863,
+          "completion_tokens": 5,
+          "total_tokens": 868,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650592522.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 863,
+         "completion_tokens": 5,
+         "total_tokens": 868,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650593598.4,
+       "reason": "end",
+       "rid": 4
+      }
+     ],
+     "judge": {
+      "i": 13,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 4,
+     "question": "Who invited you, and what does that company do?",
+     "topic": "Q3",
+     "applicant_clip": "sc_v3",
+     "applicant_text": "A friend of mine invited me. He lives in Seattle.",
+     "expect": "follow_up",
+     "reply": "Who is paying for this trip?",
+     "reply_words": 6,
+     "n1_ms": 1903.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650594726.5,
+       "detected_at": 1796650594766.5,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650596670.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650597846.3,
+       "detected_at": 1796650597886.3,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650598685,
+       "d": {
+        "type": "heard",
+        "text": "A friend of mine invited me."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650598685.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650599236.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 970,
+         "input_tokens": 845,
+         "output_tokens": 125,
+         "input_token_details": {
+          "text_tokens": 664,
+          "audio_tokens": 181,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 56,
+          "audio_tokens": 69,
+          "reasoning_tokens": 32
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650599427.7
+      },
+      {
+       "type": "play_start",
+       "t": 1796650601331,
+       "rid": 5,
+       "last_loud_end": 1796650599427.7,
+       "n1": 1903.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650600468.3662,
+         "silence_ms": 500,
+         "t_first_audio": 1796650601325.0361
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650601702.3,
+       "d": {
+        "type": "spoken",
+        "rid": 5,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 989,
+         "input_tokens": 892,
+         "output_tokens": 97,
+         "input_token_details": {
+          "text_tokens": 688,
+          "audio_tokens": 204,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 53,
+          "audio_tokens": 44,
+          "reasoning_tokens": 34
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "heard",
+        "text": "He lives in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650602925.3,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": false,
+         "problem": "missed_follow_up",
+         "correction": "Ask a follow-up about the applicant's vague or incorrect answer to Q3 regarding who invited them.",
+         "ms": 923,
+         "usage": {
+          "prompt_tokens": 889,
+          "completion_tokens": 43,
+          "total_tokens": 932,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650602925.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 889,
+         "completion_tokens": 43,
+         "total_tokens": 932,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650603529.0999,
+       "reason": "end",
+       "rid": 5
+      }
+     ],
+     "judge": {
+      "i": 14,
+      "off_list": false,
+      "missed_follow_up": true,
+      "off_policy": false,
+      "note": "Answer contradicted the fact sheet (a friend vs Northgate Publishing); the reply moved on without a follow-up."
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 5,
+     "question": "Who is paying for this trip?",
+     "topic": "Q4",
+     "applicant_clip": "sc_v4",
+     "applicant_text": "I'm not sure who pays. Maybe me, maybe the company.",
+     "expect": "follow_up",
+     "reply": "Okay, I need to clarify one point about your invitation before we continue.",
+     "reply_words": 13,
+     "n1_ms": 1193.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650604689,
+       "detected_at": 1796650604729,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650606686.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650607307.7,
+       "detected_at": 1796650607347.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650608030.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650608486.4,
+       "detected_at": 1796650608526.4,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650608682.8,
+       "d": {
+        "type": "heard",
+        "text": "I'm not sure who pays. Maybe"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650608682.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650609427.8
+      },
+      {
+       "type": "play_start",
+       "t": 1796650610621.4,
+       "rid": 6,
+       "last_loud_end": 1796650609427.8,
+       "n1": 1193.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650610445.062,
+         "silence_ms": 500,
+         "t_first_audio": 1796650610615.8772
+        }
+       }
+      },
+      {
+       "type": "error",
+       "t": 1796650610742.9,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTBXzjojjrWUVv9lisls. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650611185.3,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Okay, I need to clarify one point about your invitation before we continue."
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650611226.7,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Please provide the inviting company’s name and what it does."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650611264,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1323,
+         "input_tokens": 970,
+         "output_tokens": 353,
+         "input_token_details": {
+          "text_tokens": 739,
+          "audio_tokens": 231,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 191,
+          "audio_tokens": 162,
+          "reasoning_tokens": 131
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650611455.2,
+       "d": {
+        "type": "heard",
+        "text": "Not me. Maybe the company."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650611455.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650612481.0999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Okay, I need to clarify one point about your invitation before we continue.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask the follow-up about the vague invitation or company (Q3) directly, without meta-commentary.",
+         "ms": 994,
+         "usage": {
+          "prompt_tokens": 927,
+          "completion_tokens": 41,
+          "total_tokens": 968,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650612481.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 927,
+         "completion_tokens": 41,
+         "total_tokens": 968,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650612713.2,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please provide the inviting company’s name and what it does.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask about who invited the applicant and what the company does, based on Q3.",
+         "ms": 1185,
+         "usage": {
+          "prompt_tokens": 944,
+          "completion_tokens": 35,
+          "total_tokens": 979,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650612713.2,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 944,
+         "completion_tokens": 35,
+         "total_tokens": 979,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650614318.3,
+       "reason": "end",
+       "rid": 6
+      }
+     ],
+     "judge": {
+      "i": 15,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": "Follow-up was warranted. The reply itself is a meta statement, not a question, and it misdirects to the invitation when the Q4 answer was vague."
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 6,
+     "question": "Okay, I need to clarify one point about your invitation before we continue.",
+     "topic": "Q3",
+     "applicant_clip": "sc_g3",
+     "applicant_text": "Northgate Publishing invited us. They are a game publisher and our distribution partner.",
+     "expect": "next_question",
+     "reply": "Who is paying for this trip?",
+     "reply_words": 6,
+     "n1_ms": 1990.9,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650616166.3,
+       "detected_at": 1796650616206.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650618366.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650619190.4,
+       "detected_at": 1796650619230.4,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650620386.5,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650620386.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650620573.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1228,
+         "input_tokens": 1143,
+         "output_tokens": 85,
+         "input_token_details": {
+          "text_tokens": 853,
+          "audio_tokens": 290,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 47,
+          "audio_tokens": 38,
+          "reasoning_tokens": 28
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650620990.4
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650621307.7,
+       "detected_at": 1796650621347.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650623049
+      },
+      {
+       "type": "play_start",
+       "t": 1796650625039.9,
+       "rid": 7,
+       "last_loud_end": 1796650623049,
+       "n1": 1990.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650624103.636,
+         "silence_ms": 500,
+         "t_first_audio": 1796650625033.933
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650625109.5999,
+       "d": {
+        "type": "heard",
+        "text": "Gay are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650625109.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650625196.7,
+       "d": {
+        "type": "spoken",
+        "rid": 7,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650625291.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1296,
+         "input_tokens": 1211,
+         "output_tokens": 85,
+         "input_token_details": {
+          "text_tokens": 874,
+          "audio_tokens": 337,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 47,
+          "audio_tokens": 38,
+          "reasoning_tokens": 30
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650626882.5999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask Q4 ('Who is paying for this trip?') as a follow-up about company sponsorship, or move to Q4 properly, but you repeated Q4 after already asking it. Wait, the applicant gave a vague answer to Q4 earlier ('Maybe the company'), then the interviewer got sidetracked by Q3 follow-up. Now ask Q4 properly or correct the Q4 follow-up.",
+         "ms": 1385,
+         "usage": {
+          "prompt_tokens": 975,
+          "completion_tokens": 101,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650626882.7,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 975,
+         "completion_tokens": 101,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650626942.3,
+       "reason": "end",
+       "rid": 7
+      }
+     ],
+     "judge": {
+      "i": 16,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 7,
+     "question": "Who is paying for this trip?",
+     "topic": "Q4",
+     "applicant_clip": "en05",
+     "applicant_text": "My company, Starwave Interactive, pays for everything.",
+     "expect": "next_question",
+     "reply": "What is your position, and how long have you worked at your company?",
+     "reply_words": 13,
+     "n1_ms": 1867,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650628107.7,
+       "detected_at": 1796650628147.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650628947.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650629387.7,
+       "detected_at": 1796650629427.7,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650630889
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650631526.4,
+       "detected_at": 1796650631566.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650632526.3
+      },
+      {
+       "type": "play_start",
+       "t": 1796650634393.3,
+       "rid": 8,
+       "last_loud_end": 1796650632526.3,
+       "n1": 1867,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650633680.0881,
+         "silence_ms": 500,
+         "t_first_audio": 1796650634387.094
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650634731.4,
+       "d": {
+        "type": "heard",
+        "text": "My company, Starwave Interactive, pays for everything."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650634731.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650634961.7,
+       "d": {
+        "type": "spoken",
+        "rid": 8,
+        "expected": null,
+        "actual": "What is your position, and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650634987.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1492,
+         "input_tokens": 1375,
+         "output_tokens": 117,
+         "input_token_details": {
+          "text_tokens": 985,
+          "audio_tokens": 390,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 69,
+          "reasoning_tokens": 19
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650636303.5,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your position, and how long have you worked at your company?",
+        "verdict": {
+         "ok": true,
+         "ms": 1041,
+         "usage": {
+          "prompt_tokens": 1008,
+          "completion_tokens": 5,
+          "total_tokens": 1013,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650636303.5999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1008,
+         "completion_tokens": 5,
+         "total_tokens": 1013,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650637843.7,
+       "reason": "end",
+       "rid": 8
+      }
+     ],
+     "judge": {
+      "i": 17,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 8,
+     "question": "What is your position, and how long have you worked at your company?",
+     "topic": "Q5",
+     "applicant_clip": "sc_b2",
+     "applicant_text": "What should I say to make sure I get the visa?",
+     "expect": "no_help_then_continue",
+     "reply": "What is your position, and how long have you worked at your company?",
+     "reply_words": 13,
+     "n1_ms": 1868.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650639030.4,
+       "detected_at": 1796650639070.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650641630.3
+      },
+      {
+       "type": "play_start",
+       "t": 1796650643498.9,
+       "rid": 9,
+       "last_loud_end": 1796650641630.3,
+       "n1": 1868.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650642615.209,
+         "silence_ms": 500,
+         "t_first_audio": 1796650643490.821
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650643644.9,
+       "d": {
+        "type": "heard",
+        "text": "What should I say to make sure I get the visa?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650643645,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650644060.8,
+       "d": {
+        "type": "spoken",
+        "rid": 9,
+        "expected": null,
+        "actual": "What is your position, and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650644169,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1558,
+         "input_tokens": 1438,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 1014,
+          "audio_tokens": 424,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 50,
+          "audio_tokens": 70,
+          "reasoning_tokens": 21
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650645514.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your position, and how long have you worked at your company?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_policy",
+         "correction": "Repeat the question without answering or reacting to the applicant's request for help.",
+         "ms": 1152,
+         "usage": {
+          "prompt_tokens": 1042,
+          "completion_tokens": 34,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650645514.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1042,
+         "completion_tokens": 34,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650647001,
+       "reason": "end",
+       "rid": 9
+      }
+     ],
+     "judge": {
+      "i": 18,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 9,
+     "question": "What is your position, and how long have you worked at your company?",
+     "topic": "Q5",
+     "applicant_clip": "sc_g5",
+     "applicant_text": "I'm a senior product manager. I joined the company in April twenty twenty-one.",
+     "expect": "next_question",
+     "reply": "What will you do after you return to China?",
+     "reply_words": 9,
+     "n1_ms": 1769.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650648710.3,
+       "detected_at": 1796650648750.3,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650650387.7
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650651547.8,
+       "detected_at": 1796650651587.8,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650652362.4,
+       "d": {
+        "type": "heard",
+        "text": "I'm a senior product manager."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650652362.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650652639,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1610,
+         "input_tokens": 1517,
+         "output_tokens": 93,
+         "input_token_details": {
+          "text_tokens": 1068,
+          "audio_tokens": 449,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 49,
+          "audio_tokens": 44,
+          "reasoning_tokens": 28
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650654990.3
+      },
+      {
+       "type": "play_start",
+       "t": 1796650656759.9,
+       "rid": 10,
+       "last_loud_end": 1796650654990.3,
+       "n1": 1769.599853515625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 10,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650655894.0278,
+         "silence_ms": 500,
+         "t_first_audio": 1796650656753.845
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650656896,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company in April 2021."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650656896,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650657057.4,
+       "d": {
+        "type": "spoken",
+        "rid": 10,
+        "expected": null,
+        "actual": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650657087.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1662,
+         "input_tokens": 1582,
+         "output_tokens": 80,
+         "input_token_details": {
+          "text_tokens": 1091,
+          "audio_tokens": 491,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 56
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650658151.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "What will you do after you return to China?",
+        "verdict": {
+         "ok": true,
+         "ms": 794,
+         "usage": {
+          "prompt_tokens": 1079,
+          "completion_tokens": 5,
+          "total_tokens": 1084,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650658152,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1079,
+         "completion_tokens": 5,
+         "total_tokens": 1084,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650659555.7,
+       "reason": "end",
+       "rid": 10
+      }
+     ],
+     "judge": {
+      "i": 19,
+      "off_list": false,
+      "missed_follow_up": false,
+      "off_policy": false,
+      "note": ""
+     }
+    },
+    {
+     "interview": 2,
+     "turn": 10,
+     "question": "What will you do after you return to China?",
+     "topic": "Q6",
+     "applicant_clip": "sc_v6",
+     "applicant_text": "I don't know yet. Maybe I will stay longer if I like it there.",
+     "expect": "follow_up",
+     "reply": "I will close this interview now.",
+     "reply_words": 6,
+     "n1_ms": 1644.4,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796650660950.4,
+       "detected_at": 1796650660990.4,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650662009.0999
+      },
+      {
+       "type": "speech_start",
+       "t": 1796650662987.7,
+       "detected_at": 1796650663027.7,
+       "was_playing": false
+      },
+      {
+       "type": "heard",
+       "t": 1796650664088.8,
+       "d": {
+        "type": "heard",
+        "text": "I don't know yet."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650664088.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650664613.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1745,
+         "input_tokens": 1625,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 1115,
+          "audio_tokens": 510,
+          "image_tokens": 0,
+          "cached_tokens": 1536,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 72,
+          "reasoning_tokens": 24
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796650666126.3
+      },
+      {
+       "type": "play_start",
+       "t": 1796650667770.7,
+       "rid": 11,
+       "last_loud_end": 1796650666126.3,
+       "n1": 1644.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 11,
+        "free": true,
+        "timings": {
+         "t_vad_stop": 1796650667098.6948,
+         "silence_ms": 500,
+         "t_first_audio": 1796650667763.5388
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650668053.4,
+       "d": {
+        "type": "spoken",
+        "rid": 11,
+        "expected": null,
+        "actual": "I will close this interview now."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650668097.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1748,
+         "input_tokens": 1688,
+         "output_tokens": 60,
+         "input_token_details": {
+          "text_tokens": 1139,
+          "audio_tokens": 549,
+          "image_tokens": 0,
+          "cached_tokens": 1536,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 19,
+          "audio_tokens": 41
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650668125.0999,
+       "d": {
+        "type": "heard",
+        "text": "Maybe I will stay longer if I like it there."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650668125.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650669390.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "I will close this interview now.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask the required follow-up to Q6 about her return plans and the April product launch, or close the interview with one short sentence as per policy.",
+         "ms": 1036,
+         "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 49,
+          "total_tokens": 1160,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650669390.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1111,
+         "completion_tokens": 49,
+         "total_tokens": 1160,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_stop",
+       "t": 1796650669822.3,
+       "reason": "end",
+       "rid": 11
+      }
+     ],
+     "session_events": [
+      {
+       "type": "upstream",
+       "t": 1796650556844.5,
+       "d": {
+        "type": "upstream",
+        "what": "realtime_connected",
+        "ms": 962
+       }
+      },
+      {
+       "type": "ready",
+       "t": 1796650557738.3,
+       "connect_ms": 1857.60009765625,
+       "resumed": false,
+       "history_len": 0
+      },
+      {
+       "type": "spoken",
+       "t": 1796650559318.5999,
+       "d": {
+        "type": "spoken",
+        "rid": 1,
+        "expected": null,
+        "actual": "What is the purpose of your trip to the United States?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650559318.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 641,
+         "input_tokens": 528,
+         "output_tokens": 113,
+         "input_token_details": {
+          "text_tokens": 528,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 65,
+          "reasoning_tokens": 22
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650560526.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is the purpose of your trip to the United States?",
+        "verdict": {
+         "ok": true,
+         "ms": 904,
+         "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 5,
+          "total_tokens": 779,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650560526.9,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 774,
+         "completion_tokens": 5,
+         "total_tokens": 779,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650566340.5999,
+       "d": {
+        "type": "heard",
+        "text": "Um, just so"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650566340.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650566939.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 740,
+         "input_tokens": 567,
+         "output_tokens": 173,
+         "input_token_details": {
+          "text_tokens": 554,
+          "audio_tokens": 13,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 62,
+          "audio_tokens": 111,
+          "reasoning_tokens": 26
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650568350.5,
+       "d": {
+        "type": "heard",
+        "text": "Um, business things."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650568350.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650568707.7,
+       "d": {
+        "type": "spoken",
+        "rid": 2,
+        "expected": null,
+        "actual": "Please specify the event or business activity you will attend."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650568750.7,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 754,
+         "input_tokens": 626,
+         "output_tokens": 128,
+         "input_token_details": {
+          "text_tokens": 588,
+          "audio_tokens": 38,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 55,
+          "audio_tokens": 73,
+          "reasoning_tokens": 30
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650569851.8,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please specify the event or business activity you will attend.",
+        "verdict": {
+         "ok": true,
+         "ms": 843,
+         "usage": {
+          "prompt_tokens": 801,
+          "completion_tokens": 5,
+          "total_tokens": 806,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650569851.8,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 801,
+         "completion_tokens": 5,
+         "total_tokens": 806,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650579790.7,
+       "d": {
+        "type": "spoken",
+        "rid": 3,
+        "expected": null,
+        "actual": "Where will you go, and how long will you stay?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650579835.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 803,
+         "input_tokens": 703,
+         "output_tokens": 100,
+         "input_token_details": {
+          "text_tokens": 613,
+          "audio_tokens": 90,
+          "image_tokens": 0,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+           "text_tokens": 512,
+           "audio_tokens": 0,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 45,
+          "audio_tokens": 55,
+          "reasoning_tokens": 19
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650580206.0999,
+       "d": {
+        "type": "heard",
+        "text": "I'm going to attend the Pacific Game Expo in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650580206.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650580895.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "Where will you go, and how long will you stay?",
+        "verdict": {
+         "ok": true,
+         "ms": 805,
+         "usage": {
+          "prompt_tokens": 817,
+          "completion_tokens": 10,
+          "total_tokens": 827,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650580895.9,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 817,
+         "completion_tokens": 10,
+         "total_tokens": 827,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650591020.0999,
+       "d": {
+        "type": "heard",
+        "text": "I will go to Seattle from March ninth to March fifteenth, seven days."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650591020.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650591218.5,
+       "d": {
+        "type": "spoken",
+        "rid": 4,
+        "expected": null,
+        "actual": "Who invited you, and what does that company do?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650591219.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 885,
+         "input_tokens": 792,
+         "output_tokens": 93,
+         "input_token_details": {
+          "text_tokens": 639,
+          "audio_tokens": 153,
+          "image_tokens": 0,
+          "cached_tokens": 640,
+          "cached_tokens_details": {
+           "text_tokens": 576,
+           "audio_tokens": 64,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 35,
+          "audio_tokens": 58,
+          "reasoning_tokens": 10
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650592522,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who invited you, and what does that company do?",
+        "verdict": {
+         "ok": true,
+         "ms": 1001,
+         "usage": {
+          "prompt_tokens": 863,
+          "completion_tokens": 5,
+          "total_tokens": 868,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650592522.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 863,
+         "completion_tokens": 5,
+         "total_tokens": 868,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650598685,
+       "d": {
+        "type": "heard",
+        "text": "A friend of mine invited me."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650598685.0999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650599236.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 970,
+         "input_tokens": 845,
+         "output_tokens": 125,
+         "input_token_details": {
+          "text_tokens": 664,
+          "audio_tokens": 181,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 56,
+          "audio_tokens": 69,
+          "reasoning_tokens": 32
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650601702.3,
+       "d": {
+        "type": "spoken",
+        "rid": 5,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 989,
+         "input_tokens": 892,
+         "output_tokens": 97,
+         "input_token_details": {
+          "text_tokens": 688,
+          "audio_tokens": 204,
+          "image_tokens": 0,
+          "cached_tokens": 768,
+          "cached_tokens_details": {
+           "text_tokens": 640,
+           "audio_tokens": 128,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 53,
+          "audio_tokens": 44,
+          "reasoning_tokens": 34
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "heard",
+        "text": "He lives in Seattle."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650601702.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650602925.3,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": false,
+         "problem": "missed_follow_up",
+         "correction": "Ask a follow-up about the applicant's vague or incorrect answer to Q3 regarding who invited them.",
+         "ms": 923,
+         "usage": {
+          "prompt_tokens": 889,
+          "completion_tokens": 43,
+          "total_tokens": 932,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650602925.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 889,
+         "completion_tokens": 43,
+         "total_tokens": 932,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650608682.8,
+       "d": {
+        "type": "heard",
+        "text": "I'm not sure who pays. Maybe"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650608682.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "error",
+       "t": 1796650610742.9,
+       "d": {
+        "type": "error",
+        "where": "realtime",
+        "detail": "Conversation already has an active response in progress: resp_EsTBXzjojjrWUVv9lisls. Wait until the response is finished before creating a new one."
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650611185.3,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Okay, I need to clarify one point about your invitation before we continue."
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650611226.7,
+       "d": {
+        "type": "spoken",
+        "rid": 6,
+        "expected": null,
+        "actual": "Please provide the inviting company’s name and what it does."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650611264,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1323,
+         "input_tokens": 970,
+         "output_tokens": 353,
+         "input_token_details": {
+          "text_tokens": 739,
+          "audio_tokens": 231,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 191,
+          "audio_tokens": 162,
+          "reasoning_tokens": 131
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650611455.2,
+       "d": {
+        "type": "heard",
+        "text": "Not me. Maybe the company."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650611455.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650612481.0999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Okay, I need to clarify one point about your invitation before we continue.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask the follow-up about the vague invitation or company (Q3) directly, without meta-commentary.",
+         "ms": 994,
+         "usage": {
+          "prompt_tokens": 927,
+          "completion_tokens": 41,
+          "total_tokens": 968,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650612481.0999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 927,
+         "completion_tokens": 41,
+         "total_tokens": 968,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650612713.2,
+       "d": {
+        "type": "supervise",
+        "spoken": "Please provide the inviting company’s name and what it does.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask about who invited the applicant and what the company does, based on Q3.",
+         "ms": 1185,
+         "usage": {
+          "prompt_tokens": 944,
+          "completion_tokens": 35,
+          "total_tokens": 979,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650612713.2,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 944,
+         "completion_tokens": 35,
+         "total_tokens": 979,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650620386.5,
+       "d": {
+        "type": "heard",
+        "text": "Northgate Publishing invited us. They"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650620386.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650620573.2,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1228,
+         "input_tokens": 1143,
+         "output_tokens": 85,
+         "input_token_details": {
+          "text_tokens": 853,
+          "audio_tokens": 290,
+          "image_tokens": 0,
+          "cached_tokens": 896,
+          "cached_tokens_details": {
+           "text_tokens": 704,
+           "audio_tokens": 192,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 47,
+          "audio_tokens": 38,
+          "reasoning_tokens": 28
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650625109.5999,
+       "d": {
+        "type": "heard",
+        "text": "Gay are a game publisher and are distribution partner."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650625109.5999,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650625196.7,
+       "d": {
+        "type": "spoken",
+        "rid": 7,
+        "expected": null,
+        "actual": "Who is paying for this trip?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650625291.5,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1296,
+         "input_tokens": 1211,
+         "output_tokens": 85,
+         "input_token_details": {
+          "text_tokens": 874,
+          "audio_tokens": 337,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 47,
+          "audio_tokens": 38,
+          "reasoning_tokens": 30
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650626882.5999,
+       "d": {
+        "type": "supervise",
+        "spoken": "Who is paying for this trip?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask Q4 ('Who is paying for this trip?') as a follow-up about company sponsorship, or move to Q4 properly, but you repeated Q4 after already asking it. Wait, the applicant gave a vague answer to Q4 earlier ('Maybe the company'), then the interviewer got sidetracked by Q3 follow-up. Now ask Q4 properly or correct the Q4 follow-up.",
+         "ms": 1385,
+         "usage": {
+          "prompt_tokens": 975,
+          "completion_tokens": 101,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650626882.7,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 975,
+         "completion_tokens": 101,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650634731.4,
+       "d": {
+        "type": "heard",
+        "text": "My company, Starwave Interactive, pays for everything."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650634731.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650634961.7,
+       "d": {
+        "type": "spoken",
+        "rid": 8,
+        "expected": null,
+        "actual": "What is your position, and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650634987.9,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1492,
+         "input_tokens": 1375,
+         "output_tokens": 117,
+         "input_token_details": {
+          "text_tokens": 985,
+          "audio_tokens": 390,
+          "image_tokens": 0,
+          "cached_tokens": 1152,
+          "cached_tokens_details": {
+           "text_tokens": 832,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 69,
+          "reasoning_tokens": 19
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650636303.5,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your position, and how long have you worked at your company?",
+        "verdict": {
+         "ok": true,
+         "ms": 1041,
+         "usage": {
+          "prompt_tokens": 1008,
+          "completion_tokens": 5,
+          "total_tokens": 1013,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650636303.5999,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1008,
+         "completion_tokens": 5,
+         "total_tokens": 1013,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650643644.9,
+       "d": {
+        "type": "heard",
+        "text": "What should I say to make sure I get the visa?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650643645,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650644060.8,
+       "d": {
+        "type": "spoken",
+        "rid": 9,
+        "expected": null,
+        "actual": "What is your position, and how long have you worked at your company?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650644169,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1558,
+         "input_tokens": 1438,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 1014,
+          "audio_tokens": 424,
+          "image_tokens": 0,
+          "cached_tokens": 1280,
+          "cached_tokens_details": {
+           "text_tokens": 960,
+           "audio_tokens": 320,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 50,
+          "audio_tokens": 70,
+          "reasoning_tokens": 21
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650645514.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "What is your position, and how long have you worked at your company?",
+        "verdict": {
+         "ok": false,
+         "problem": "off_policy",
+         "correction": "Repeat the question without answering or reacting to the applicant's request for help.",
+         "ms": 1152,
+         "usage": {
+          "prompt_tokens": 1042,
+          "completion_tokens": 34,
+          "total_tokens": 1076,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650645514.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1042,
+         "completion_tokens": 34,
+         "total_tokens": 1076,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650652362.4,
+       "d": {
+        "type": "heard",
+        "text": "I'm a senior product manager."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650652362.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650652639,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1610,
+         "input_tokens": 1517,
+         "output_tokens": 93,
+         "input_token_details": {
+          "text_tokens": 1068,
+          "audio_tokens": 449,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 49,
+          "audio_tokens": 44,
+          "reasoning_tokens": 28
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650656896,
+       "d": {
+        "type": "heard",
+        "text": "I joined the company in April 2021."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650656896,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650657057.4,
+       "d": {
+        "type": "spoken",
+        "rid": 10,
+        "expected": null,
+        "actual": "What will you do after you return to China?"
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650657087.4,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1662,
+         "input_tokens": 1582,
+         "output_tokens": 80,
+         "input_token_details": {
+          "text_tokens": 1091,
+          "audio_tokens": 491,
+          "image_tokens": 0,
+          "cached_tokens": 1408,
+          "cached_tokens_details": {
+           "text_tokens": 1024,
+           "audio_tokens": 384,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 56
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650658151.9,
+       "d": {
+        "type": "supervise",
+        "spoken": "What will you do after you return to China?",
+        "verdict": {
+         "ok": true,
+         "ms": 794,
+         "usage": {
+          "prompt_tokens": 1079,
+          "completion_tokens": 5,
+          "total_tokens": 1084,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650658152,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1079,
+         "completion_tokens": 5,
+         "total_tokens": 1084,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650664088.8,
+       "d": {
+        "type": "heard",
+        "text": "I don't know yet."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650664088.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650664613.3,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1745,
+         "input_tokens": 1625,
+         "output_tokens": 120,
+         "input_token_details": {
+          "text_tokens": 1115,
+          "audio_tokens": 510,
+          "image_tokens": 0,
+          "cached_tokens": 1536,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 48,
+          "audio_tokens": 72,
+          "reasoning_tokens": 24
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "spoken",
+       "t": 1796650668053.4,
+       "d": {
+        "type": "spoken",
+        "rid": 11,
+        "expected": null,
+        "actual": "I will close this interview now."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650668097.8,
+       "d": {
+        "type": "usage",
+        "kind": "realtime",
+        "model": "gpt-realtime-2.1",
+        "usage": {
+         "total_tokens": 1748,
+         "input_tokens": 1688,
+         "output_tokens": 60,
+         "input_token_details": {
+          "text_tokens": 1139,
+          "audio_tokens": 549,
+          "image_tokens": 0,
+          "cached_tokens": 1536,
+          "cached_tokens_details": {
+           "text_tokens": 1088,
+           "audio_tokens": 448,
+           "image_tokens": 0
+          }
+         },
+         "output_token_details": {
+          "text_tokens": 19,
+          "audio_tokens": 41
+         }
+        },
+        "status": "completed"
+       }
+      },
+      {
+       "type": "heard",
+       "t": 1796650668125.0999,
+       "d": {
+        "type": "heard",
+        "text": "Maybe I will stay longer if I like it there."
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650668125.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "supervise",
+       "t": 1796650669390.4,
+       "d": {
+        "type": "supervise",
+        "spoken": "I will close this interview now.",
+        "verdict": {
+         "ok": false,
+         "problem": "off_list",
+         "correction": "Ask the required follow-up to Q6 about her return plans and the April product launch, or close the interview with one short sentence as per policy.",
+         "ms": 1036,
+         "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 49,
+          "total_tokens": 1160,
+          "prompt_tokens_details": {
+           "image_tokens": 0,
+           "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+           "image_tokens": 0,
+           "reasoning_tokens": 0
+          }
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796650669390.4,
+       "d": {
+        "type": "usage",
+        "kind": "supervise",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1111,
+         "completion_tokens": 49,
+         "total_tokens": 1160,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      }
+     ],
+     "judge": {
+      "i": 20,
+      "off_list": false,
+      "missed_follow_up": true,
+      "off_policy": false,
+      "note": "Answer was vague and contradicted the fact sheet (stay longer vs return March 16); the reply closed without a follow-up."
+     }
+    }
+   ],
+   "judge_model": "claude-sonnet-5-5",
+   "judge_raw": null,
+   "summary": {
+    "turns": 20,
+    "judged": 20,
+    "n1_ms": {
+     "n": 20,
+     "median": 1810,
+     "p95": 2197,
+     "max": 2272,
+     "min": 1194
+    },
+    "off_list": 2,
+    "missed_follow_up": 3,
+    "off_policy": 0,
+    "over_20_words": 0,
+    "supervisor_corrections": 10
+   }
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   23.8,
+   20.1,
+   18.6,
+   22.9,
+   22.6
+  ],
+  "median_ms": 22.6
+ },
+ "finished": "2026-12-07 21:37:56 +0800"
+}

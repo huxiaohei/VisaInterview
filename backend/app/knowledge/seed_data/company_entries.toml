@@ -1,0 +1,67 @@
+# 公司资料的示例条目：每种类型一条，全部是占位说明。
+# 真实内容由公司提供后，在"资料库"页面里直接改（改过的条目不会被再次导入覆盖）。
+# key 一旦定下就不要改：导入靠它判断某条是否已经导入过。
+
+[[entries]]
+key = "company.company_intro.sample"
+type = "company_intro"
+title = "【待填写】公司标准介绍（一句话版、三句话版）"
+content_zh = """
+【待填写】一句话版：用一句话说明公司是做什么的。
+【待填写】三句话版：公司做什么业务、主要客户或市场是谁、规模或成立时间。
+
+填写要求：如实反映公司业务，不写夸大或规避式的说法。"""
+content_en = """
+[TO BE FILLED] One-sentence version: what the company does.
+[TO BE FILLED] Three-sentence version: line of business, main customers or markets, size or founding year."""
+
+[[entries]]
+key = "company.business_statement.sample"
+type = "business_statement"
+title = "【待填写】“公司是做什么的”统一回答"
+content_zh = """
+【待填写】被问到“你们公司是做什么的”时的统一回答。
+【待填写】常见追问及回答，例如：公司在美国有没有业务或客户、这次赴美与公司业务的关系。
+
+填写要求：如实反映公司业务，各人的回答应与此一致。"""
+content_en = """
+[TO BE FILLED] The standard answer to "What does your company do?"
+[TO BE FILLED] Common follow-up questions and answers."""
+
+[[entries]]
+key = "company.position_duties.sample"
+type = "position_duties"
+title = "【待填写】岗位职责标准说法（每类岗位一条）"
+content_zh = """
+【待填写】岗位名称：
+【待填写】职责描述的标准说法（两三句话，说明日常负责什么）。
+
+建议每类岗位单独建一条，标题写岗位名称。"""
+content_en = """
+[TO BE FILLED] Job title:
+[TO BE FILLED] Standard description of the role's responsibilities (two or three sentences)."""
+
+[[entries]]
+key = "company.entities.sample"
+type = "entities"
+title = "【待填写】国内主体、海外主体与常见邀请方"
+content_zh = """
+【待填写】国内主体：公司全称（与营业执照一致）、注册地。
+【待填写】海外主体或关联公司：名称、所在地、与国内主体的关系。
+【待填写】常见邀请方：名称、所在地、与公司的业务关系。
+【待填写】常参加的展会和会议：名称、举办地、通常的举办时间。"""
+content_en = """
+[TO BE FILLED] Domestic entity: full legal name and place of registration.
+[TO BE FILLED] Overseas entities or affiliates: name, location, relationship.
+[TO BE FILLED] Frequent inviting parties, trade shows and conferences."""
+
+[[entries]]
+key = "company.faq.sample"
+type = "faq"
+title = "【待填写】签证专员积累的注意事项"
+content_zh = """
+【待填写】问题或场景：
+【待填写】注意事项或处理办法：
+
+建议每个问题单独建一条，标题写问题本身。"""
+content_en = ""

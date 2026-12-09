@@ -1,0 +1,7332 @@
+{
+ "started": "2026-12-07 22:01:42 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "stability",
+  "silence_ms": 500,
+  "eager_ms": null,
+  "barge_mode": "server",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": null,
+  "ctrl": null,
+  "tts_cache": false,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8771,
+  "tag": "stability",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "stability": {
+   "minutes": 10,
+   "runs": [
+    {
+     "run": 1,
+     "duration_s": 613,
+     "turns": [
+      {
+       "at_s": 29.1,
+       "clip": "en01",
+       "n1_ms": 19923.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 42.0,
+       "clip": "en02",
+       "n1_ms": 5283.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 55.0,
+       "clip": "en03",
+       "n1_ms": 3848.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 72.1,
+       "clip": "en04",
+       "n1_ms": 10090.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 99.1,
+       "clip": "en05",
+       "n1_ms": 17424.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 124.9,
+       "clip": "en06",
+       "n1_ms": 16314.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 140.1,
+       "clip": "en07",
+       "n1_ms": 9225.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 159.2,
+       "clip": "en08",
+       "n1_ms": 8688.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 170.5,
+       "clip": "en09",
+       "n1_ms": 3226.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 182.8,
+       "clip": "en10",
+       "n1_ms": 2970,
+       "early_starts": 0
+      },
+      {
+       "at_s": 193.5,
+       "clip": "zh01",
+       "n1_ms": 3058.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 207.8,
+       "clip": "zh02",
+       "n1_ms": 3428.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 220.5,
+       "clip": "zh03",
+       "n1_ms": 3058.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 232.2,
+       "clip": "zh04",
+       "n1_ms": 3342.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 244.8,
+       "clip": "zh05",
+       "n1_ms": 3110.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 257.3,
+       "clip": "zh06",
+       "n1_ms": 3111.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 268.5,
+       "clip": "zh07",
+       "n1_ms": 3920.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 279.7,
+       "clip": "zh08",
+       "n1_ms": 3045.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 292.7,
+       "clip": "zh09",
+       "n1_ms": 3016.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 306.0,
+       "clip": "zh10",
+       "n1_ms": 3076.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 318.4,
+       "clip": "mix01",
+       "n1_ms": 2956.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 330.2,
+       "clip": "mix02",
+       "n1_ms": 3157.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 342.2,
+       "clip": "mix03",
+       "n1_ms": 2839.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 353.1,
+       "clip": "mix04",
+       "n1_ms": 2990.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 365.1,
+       "clip": "mix05",
+       "n1_ms": 3206.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 376.3,
+       "clip": "acc01",
+       "n1_ms": 2939.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 386.2,
+       "clip": "acc02",
+       "n1_ms": 2969.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 399.9,
+       "clip": "acc03",
+       "n1_ms": 2986.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 412.1,
+       "clip": "acc04",
+       "n1_ms": 3002.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 424.3,
+       "clip": "acc05",
+       "n1_ms": 3016.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 436.0,
+       "clip": "en01",
+       "n1_ms": 2942.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 447.9,
+       "clip": "en02",
+       "n1_ms": 2882.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 460.6,
+       "clip": "en03",
+       "n1_ms": 3061.8,
+       "early_starts": 0
+      },
+      {
+       "at_s": 471.6,
+       "clip": "en04",
+       "n1_ms": 2909,
+       "early_starts": 0
+      },
+      {
+       "at_s": 487.2,
+       "clip": "en05",
+       "n1_ms": 6004.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 500.3,
+       "clip": "en06",
+       "n1_ms": 2940.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 511.0,
+       "clip": "en07",
+       "n1_ms": 3063,
+       "early_starts": 0
+      },
+      {
+       "at_s": 524.3,
+       "clip": "en08",
+       "n1_ms": 3018.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 538.1,
+       "clip": "en09",
+       "n1_ms": 5875.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 551.1,
+       "clip": "en10",
+       "n1_ms": 3072.8,
+       "early_starts": 0
+      },
+      {
+       "at_s": 561.5,
+       "clip": "zh01",
+       "n1_ms": 2920.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 575.5,
+       "clip": "zh02",
+       "n1_ms": 3261,
+       "early_starts": 0
+      },
+      {
+       "at_s": 587.3,
+       "clip": "zh03",
+       "n1_ms": 2912.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 599.4,
+       "clip": "zh04",
+       "n1_ms": 3107,
+       "early_starts": 0
+      },
+      {
+       "at_s": 612.2,
+       "clip": "zh05",
+       "n1_ms": 3049.5,
+       "early_starts": 0
+      }
+     ],
+     "session_events": [
+      {
+       "type": "upstream",
+       "t": 1796652105325.3,
+       "d": {
+        "type": "upstream",
+        "what": "asr_connected",
+        "ms": 1049
+       }
+      },
+      {
+       "type": "ready",
+       "t": 1796652108623.2,
+       "connect_ms": 4353.89990234375,
+       "resumed": false,
+       "history_len": 1
+      },
+      {
+       "type": "usage",
+       "t": 1796652109896,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 24,
+         "output_tokens": 111,
+         "total_tokens": 135
+        },
+        "chars": 54
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652119931.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652137834.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 646,
+         "completion_tokens": 21,
+         "total_tokens": 667,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652139112.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 107,
+         "total_tokens": 130
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652145377.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652145377.2869
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652145377.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652145377.2869
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652146111.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652148318.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652151606.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 677,
+         "completion_tokens": 26,
+         "total_tokens": 703,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652152784.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 91,
+         "total_tokens": 114
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652159655.1,
+       "d": {
+        "type": "merged",
+        "t": 1796652159654.667
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652159655.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652159654.667
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652160681.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652162684.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652164252,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 706,
+         "completion_tokens": 22,
+         "total_tokens": 728,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652165682,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 87,
+         "total_tokens": 106
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652171953.5,
+       "d": {
+        "type": "merged",
+        "t": 1796652171953.207
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652171953.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652171953.207
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652172835.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652175114.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652183119.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 732,
+         "completion_tokens": 24,
+         "total_tokens": 756,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652184263.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 58,
+         "total_tokens": 77
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652189617.8,
+       "d": {
+        "type": "merged",
+        "t": 1796652189617.2869
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652189618.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652189617.2869
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652190469.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652192083.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652207445.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 755,
+         "completion_tokens": 24,
+         "total_tokens": 779,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652208716,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 119,
+         "total_tokens": 145
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652215233.4,
+       "d": {
+        "type": "merged",
+        "t": 1796652215233.143
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652215233.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652215233.143
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652216245.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652219552.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652233613.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 789,
+         "completion_tokens": 26,
+         "total_tokens": 815,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652234926.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 107,
+         "total_tokens": 133
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652244123.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652251318.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 822,
+         "completion_tokens": 18,
+         "total_tokens": 840,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652252230.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 18,
+         "output_tokens": 52,
+         "total_tokens": 70
+        },
+        "chars": 30
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652259855.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652266560.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 847,
+         "completion_tokens": 29,
+         "total_tokens": 876,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652267822.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 27,
+         "output_tokens": 143,
+         "total_tokens": 170
+        },
+        "chars": 73
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652279088,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652280200.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 888,
+         "completion_tokens": 20,
+         "total_tokens": 908,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652281194.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 89,
+         "total_tokens": 111
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652288033.3,
+       "d": {
+        "type": "merged",
+        "t": 1796652288032.9878
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652288033.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652288032.9878
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652288818.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652291294,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652292312.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 919,
+         "completion_tokens": 20,
+         "total_tokens": 939,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652293450.6,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 17,
+         "output_tokens": 84,
+         "total_tokens": 101
+        },
+        "chars": 17
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652302233.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652303203.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 627,
+         "completion_tokens": 26,
+         "total_tokens": 653,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652304411.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 89,
+         "total_tokens": 112
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652310193.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652310192.883
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652310193.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652310192.883
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652311109.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652312795.8,
+       "d": {
+        "type": "merged",
+        "t": 1796652312795.473
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652312795.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652312795.473
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652313606.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652315669,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652317014.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 663,
+         "completion_tokens": 26,
+         "total_tokens": 689,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652318192.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 97,
+         "total_tokens": 120
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652325974.5,
+       "d": {
+        "type": "merged",
+        "t": 1796652325974.16
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652325974.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652325974.16
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652326810.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652329339.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652330387.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 694,
+         "completion_tokens": 17,
+         "total_tokens": 711,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652331334.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 81,
+         "total_tokens": 100
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652338673.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652338672.9238
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652338673.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652338672.9238
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652339546.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652341578.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652342799.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 726,
+         "completion_tokens": 22,
+         "total_tokens": 748,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652343660.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 67,
+         "total_tokens": 86
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652352911.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652353961.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 751,
+         "completion_tokens": 24,
+         "total_tokens": 775,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652355003.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 104,
+         "total_tokens": 130
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652364709.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652365762.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 786,
+         "completion_tokens": 24,
+         "total_tokens": 810,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652366876,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 117,
+         "total_tokens": 143
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652376599.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652378408.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 819,
+         "completion_tokens": 20,
+         "total_tokens": 839,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652379609.8,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 84,
+         "total_tokens": 106
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652388740,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652389750.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 848,
+         "completion_tokens": 20,
+         "total_tokens": 868,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652390752.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 81,
+         "total_tokens": 103
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652396476,
+       "d": {
+        "type": "merged",
+        "t": 1796652396475.72
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652396476.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652396475.72
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652397473.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652400013,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652400977.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 877,
+         "completion_tokens": 20,
+         "total_tokens": 897,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652402100.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 117,
+         "total_tokens": 139
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652410097.4,
+       "d": {
+        "type": "merged",
+        "t": 1796652410097.061
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652410097.4,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652410097.061
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652410933.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652414094.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652415102.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 909,
+         "completion_tokens": 19,
+         "total_tokens": 928,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652416170.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 21,
+         "output_tokens": 99,
+         "total_tokens": 120
+        },
+        "chars": 38
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652424615,
+       "d": {
+        "type": "merged",
+        "t": 1796652424614.5178
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652424615,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652424614.5178
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652425524.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652427259.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652428200.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 629,
+         "completion_tokens": 21,
+         "total_tokens": 650,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652429291.6,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 85,
+         "total_tokens": 108
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652435755.9,
+       "d": {
+        "type": "merged",
+        "t": 1796652435755.6282
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652435755.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652435755.6282
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652436693.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652439713.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652440676.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 661,
+         "completion_tokens": 17,
+         "total_tokens": 678,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652441555.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 67,
+         "total_tokens": 86
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652450971.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652451866.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 685,
+         "completion_tokens": 23,
+         "total_tokens": 708,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652452870.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 91,
+         "total_tokens": 114
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652459393.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652459393.176
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652459393.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652459393.176
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652460357,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652462369.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652463255.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 716,
+         "completion_tokens": 17,
+         "total_tokens": 733,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652464237.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 73,
+         "total_tokens": 92
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652474455.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652475388.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 746,
+         "completion_tokens": 17,
+         "total_tokens": 763,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652476440.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 69,
+         "total_tokens": 88
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652483175.5,
+       "d": {
+        "type": "merged",
+        "t": 1796652483175.0789
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652483175.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652483175.0789
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652484379,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652485779.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652486647.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 774,
+         "completion_tokens": 17,
+         "total_tokens": 791,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652487521.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 71,
+         "total_tokens": 90
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652493217.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652493216.9941
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652493217.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652493216.9941
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652494105.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652495902,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652496888.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 800,
+         "completion_tokens": 17,
+         "total_tokens": 817,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652497745.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 65,
+         "total_tokens": 84
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652502424.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652502424.116
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652502427.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652502424.116
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652503558.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652507259.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652508163.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 826,
+         "completion_tokens": 24,
+         "total_tokens": 850,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652509456.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 120,
+         "total_tokens": 146
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652520001.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652520840.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 860,
+         "completion_tokens": 20,
+         "total_tokens": 880,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652521963.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 107,
+         "total_tokens": 129
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652529094.9,
+       "d": {
+        "type": "merged",
+        "t": 1796652529094.5332
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652529095.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652529094.5332
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652529793.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652532459.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652533450.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 890,
+         "completion_tokens": 22,
+         "total_tokens": 912,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652534453.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 101,
+         "total_tokens": 123
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652544246.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652545229.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 920,
+         "completion_tokens": 20,
+         "total_tokens": 940,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652546236.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 99,
+         "total_tokens": 121
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652552337.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652552336.8672
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652552337.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652552336.8672
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652553027.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652555251.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652556145.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 952,
+         "completion_tokens": 20,
+         "total_tokens": 972,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652557277.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 118,
+         "total_tokens": 140
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652565553.1,
+       "d": {
+        "type": "merged",
+        "t": 1796652565552.812
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652565553.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652565552.812
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652566502.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652568620.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652569615.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 980,
+         "completion_tokens": 20,
+         "total_tokens": 1000,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652571050.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 101,
+         "total_tokens": 123
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652577595.8,
+       "d": {
+        "type": "merged",
+        "t": 1796652577595.827
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652577595.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652577595.827
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652578508.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652580686,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652581562.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1009,
+         "completion_tokens": 20,
+         "total_tokens": 1029,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652582570,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 83,
+         "total_tokens": 105
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652589115.7,
+       "d": {
+        "type": "merged",
+        "t": 1796652589115.8662
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652589115.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652589115.8662
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652589941.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652591551.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652595550.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1035,
+         "completion_tokens": 20,
+         "total_tokens": 1055,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652596687.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 115,
+         "total_tokens": 137
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652607649.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652608522.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 630,
+         "completion_tokens": 24,
+         "total_tokens": 654,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652609722.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 122,
+         "total_tokens": 148
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652619601.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652620567.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 663,
+         "completion_tokens": 25,
+         "total_tokens": 688,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652621598.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 92,
+         "total_tokens": 114
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652628273.3,
+       "d": {
+        "type": "merged",
+        "t": 1796652628273.4138
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652628273.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652628273.4138
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652629317.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652630974.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652631853.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 693,
+         "completion_tokens": 35,
+         "total_tokens": 728,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652633080.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 28,
+         "output_tokens": 139,
+         "total_tokens": 167
+        },
+        "chars": 76
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652644051.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652647500.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 735,
+         "completion_tokens": 22,
+         "total_tokens": 757,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652648935.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 86,
+         "total_tokens": 108
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652655574.9,
+       "d": {
+        "type": "merged",
+        "t": 1796652655574.8633
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652655575,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652655574.8633
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652656413.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652658946.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652659972.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 770,
+         "completion_tokens": 21,
+         "total_tokens": 791,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652661023,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 106,
+         "total_tokens": 129
+        },
+        "chars": 44
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652670446.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652671341,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 627,
+         "completion_tokens": 26,
+         "total_tokens": 653,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652672472.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 86,
+         "total_tokens": 109
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652678155.8,
+       "d": {
+        "type": "merged",
+        "t": 1796652678155.9902
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652678155.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652678155.9902
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652678894.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652680737.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652680737.283
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652680737.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652680737.283
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652681592.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652683659.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652684856,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 664,
+         "completion_tokens": 21,
+         "total_tokens": 685,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652686232.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 96,
+         "total_tokens": 119
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652693713.3,
+       "d": {
+        "type": "merged",
+        "t": 1796652693713.464
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652693713.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652693713.464
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652694520.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652697080.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652697966.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 695,
+         "completion_tokens": 17,
+         "total_tokens": 712,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652698816.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 64,
+         "total_tokens": 83
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652705473.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652705473.331
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652705473.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652705473.331
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652706338,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652708315.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652709335.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 727,
+         "completion_tokens": 22,
+         "total_tokens": 749,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652710308.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 79,
+         "total_tokens": 98
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652720089.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652721083.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 752,
+         "completion_tokens": 29,
+         "total_tokens": 781,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652722171.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 108,
+         "total_tokens": 134
+        },
+        "chars": 67
+       }
+      }
+     ],
+     "summary": {
+      "turns": 45,
+      "n1_ms": {
+       "n": 45,
+       "median": 3063,
+       "p95": 16314,
+       "max": 19924,
+       "min": 2839
+      },
+      "no_response": 0,
+      "ws_closed": 0,
+      "upstream_closed": 0,
+      "errors": 0,
+      "first_third_median": 3848,
+      "last_third_median": 3050
+     }
+    },
+    {
+     "run": 2,
+     "duration_s": 603,
+     "turns": [
+      {
+       "at_s": 11.9,
+       "clip": "en01",
+       "n1_ms": 3103.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 22.8,
+       "clip": "en02",
+       "n1_ms": 2863,
+       "early_starts": 0
+      },
+      {
+       "at_s": 34.0,
+       "clip": "en03",
+       "n1_ms": 3109.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 44.2,
+       "clip": "en04",
+       "n1_ms": 2835.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 57.3,
+       "clip": "en05",
+       "n1_ms": 2969.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 70.7,
+       "clip": "en06",
+       "n1_ms": 2907.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 80.2,
+       "clip": "en07",
+       "n1_ms": 3005.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 92.4,
+       "clip": "en08",
+       "n1_ms": 3083.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 103.6,
+       "clip": "en09",
+       "n1_ms": 3027,
+       "early_starts": 0
+      },
+      {
+       "at_s": 114.5,
+       "clip": "en10",
+       "n1_ms": 2989.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 126.2,
+       "clip": "zh01",
+       "n1_ms": 2906.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 139.8,
+       "clip": "zh02",
+       "n1_ms": 3211.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 152.7,
+       "clip": "zh03",
+       "n1_ms": 2913.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 164.1,
+       "clip": "zh04",
+       "n1_ms": 3099.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 176.6,
+       "clip": "zh05",
+       "n1_ms": 2967.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 188.3,
+       "clip": "zh06",
+       "n1_ms": 2987.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 198.0,
+       "clip": "zh07",
+       "n1_ms": 3099.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 210.3,
+       "clip": "zh08",
+       "n1_ms": 2914.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 221.8,
+       "clip": "zh09",
+       "n1_ms": 2937.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 234.0,
+       "clip": "zh10",
+       "n1_ms": 2872.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 250.2,
+       "clip": "mix01",
+       "n1_ms": 3067.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 261.7,
+       "clip": "mix02",
+       "n1_ms": 2922.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 272.7,
+       "clip": "mix03",
+       "n1_ms": 3064.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 282.7,
+       "clip": "mix04",
+       "n1_ms": 3150.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 293.8,
+       "clip": "mix05",
+       "n1_ms": 3216.4,
+       "early_starts": 0
+      },
+      {
+       "at_s": 304.8,
+       "clip": "acc01",
+       "n1_ms": 3032.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 314.5,
+       "clip": "acc02",
+       "n1_ms": 2855.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 328.3,
+       "clip": "acc03",
+       "n1_ms": 3072.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 339.5,
+       "clip": "acc04",
+       "n1_ms": 2963.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 351.6,
+       "clip": "acc05",
+       "n1_ms": 3024.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 363.2,
+       "clip": "en01",
+       "n1_ms": 3010.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 374.8,
+       "clip": "en02",
+       "n1_ms": 3009.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 387.5,
+       "clip": "en03",
+       "n1_ms": 2964.8,
+       "early_starts": 0
+      },
+      {
+       "at_s": 400.7,
+       "clip": "en04",
+       "n1_ms": 3057.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 410.3,
+       "clip": "en05",
+       "n1_ms": 2876.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 422.9,
+       "clip": "en06",
+       "n1_ms": 3003.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 433.2,
+       "clip": "en07",
+       "n1_ms": 2908.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 444.0,
+       "clip": "en08",
+       "n1_ms": 3179.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 456.4,
+       "clip": "en09",
+       "n1_ms": 3269.9,
+       "early_starts": 0
+      },
+      {
+       "at_s": 466.9,
+       "clip": "en10",
+       "n1_ms": 3047.8,
+       "early_starts": 0
+      },
+      {
+       "at_s": 478.2,
+       "clip": "zh01",
+       "n1_ms": 3035.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 492.1,
+       "clip": "zh02",
+       "n1_ms": 3093.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 505.1,
+       "clip": "zh03",
+       "n1_ms": 3839.2,
+       "early_starts": 0
+      },
+      {
+       "at_s": 517.4,
+       "clip": "zh04",
+       "n1_ms": 3036.5,
+       "early_starts": 0
+      },
+      {
+       "at_s": 530.5,
+       "clip": "zh05",
+       "n1_ms": 3033.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 543.2,
+       "clip": "zh06",
+       "n1_ms": 3089.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 553.3,
+       "clip": "zh07",
+       "n1_ms": 3016.7,
+       "early_starts": 0
+      },
+      {
+       "at_s": 564.4,
+       "clip": "zh08",
+       "n1_ms": 2884.3,
+       "early_starts": 0
+      },
+      {
+       "at_s": 576.0,
+       "clip": "zh09",
+       "n1_ms": 3128.6,
+       "early_starts": 0
+      },
+      {
+       "at_s": 589.3,
+       "clip": "zh10",
+       "n1_ms": 3294.1,
+       "early_starts": 0
+      },
+      {
+       "at_s": 602.0,
+       "clip": "mix01",
+       "n1_ms": 2902.7,
+       "early_starts": 0
+      }
+     ],
+     "session_events": [
+      {
+       "type": "upstream",
+       "t": 1796652727420.4,
+       "d": {
+        "type": "upstream",
+        "what": "asr_connected",
+        "ms": 1026
+       }
+      },
+      {
+       "type": "ready",
+       "t": 1796652728493.4,
+       "connect_ms": 2101.599853515625,
+       "resumed": false,
+       "history_len": 1
+      },
+      {
+       "type": "usage",
+       "t": 1796652729692.6,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 24,
+         "output_tokens": 100,
+         "total_tokens": 124
+        },
+        "chars": 54
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652739359.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652740427.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 646,
+         "completion_tokens": 21,
+         "total_tokens": 667,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652741465.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 100,
+         "total_tokens": 123
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652747596.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652747596.121
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652747596.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652747596.121
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652748427.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652750528.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652751407,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 677,
+         "completion_tokens": 21,
+         "total_tokens": 698,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652752461.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 99,
+         "total_tokens": 122
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652759836,
+       "d": {
+        "type": "merged",
+        "t": 1796652759836.1753
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652759836.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652759836.1753
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652760830.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652762835.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652763768.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 706,
+         "completion_tokens": 17,
+         "total_tokens": 723,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652765155.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 66,
+         "total_tokens": 85
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652770396,
+       "d": {
+        "type": "merged",
+        "t": 1796652770396.245
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652770396.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652770396.245
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652771246.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652773465.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652774267.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 732,
+         "completion_tokens": 19,
+         "total_tokens": 751,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652775321.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 62,
+         "total_tokens": 81
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652781137.4,
+       "d": {
+        "type": "merged",
+        "t": 1796652781137.5042
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652781137.4,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652781137.5042
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652782019.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652783574.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652784494.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 756,
+         "completion_tokens": 24,
+         "total_tokens": 780,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652785692.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 133,
+         "total_tokens": 159
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652792854.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652792854.788
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652792854.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652792854.788
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652793807.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652797161.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652798055.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 790,
+         "completion_tokens": 31,
+         "total_tokens": 821,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652799227.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 130,
+         "total_tokens": 156
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652809390.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652810326.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 823,
+         "completion_tokens": 18,
+         "total_tokens": 841,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652811313.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 18,
+         "output_tokens": 61,
+         "total_tokens": 79
+        },
+        "chars": 30
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652819398.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652820475.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 848,
+         "completion_tokens": 26,
+         "total_tokens": 874,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652821586.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 113,
+         "total_tokens": 139
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652831749.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652832712.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 886,
+         "completion_tokens": 20,
+         "total_tokens": 906,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652833781.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 87,
+         "total_tokens": 109
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652840497.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652840497.3308
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652840497.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652840497.3308
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652841242.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652843792.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652844763.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 921,
+         "completion_tokens": 15,
+         "total_tokens": 936,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652845656,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 17,
+         "output_tokens": 61,
+         "total_tokens": 78
+        },
+        "chars": 17
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652853269.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652854195.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 627,
+         "completion_tokens": 26,
+         "total_tokens": 653,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652855299.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 111,
+         "total_tokens": 134
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652862257.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652862257.3599
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652862257.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652862257.3599
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652863050.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652864854.7,
+       "d": {
+        "type": "merged",
+        "t": 1796652864854.733
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652864854.7,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652864854.733
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652865801.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652867875.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652868811.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 663,
+         "completion_tokens": 26,
+         "total_tokens": 689,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652869907,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 89,
+         "total_tokens": 112
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652877377,
+       "d": {
+        "type": "merged",
+        "t": 1796652877377.2039
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652877377,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652877377.2039
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652878225.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652880774.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652881651.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 694,
+         "completion_tokens": 17,
+         "total_tokens": 711,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652882610.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 87,
+         "total_tokens": 106
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652890235.9,
+       "d": {
+        "type": "merged",
+        "t": 1796652890236.022
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652890235.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652890236.022
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652891043.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652893147.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652894115.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 726,
+         "completion_tokens": 17,
+         "total_tokens": 743,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652895003.8,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 66,
+         "total_tokens": 85
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652904164.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652905083.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 751,
+         "completion_tokens": 24,
+         "total_tokens": 775,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652906143,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 104,
+         "total_tokens": 130
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652915842.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652916802.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 786,
+         "completion_tokens": 24,
+         "total_tokens": 810,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652917844.8,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 105,
+         "total_tokens": 131
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652926961.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652928026.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 819,
+         "completion_tokens": 19,
+         "total_tokens": 838,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652928920,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 67,
+         "total_tokens": 86
+        },
+        "chars": 31
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652937641.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652938436.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 845,
+         "completion_tokens": 26,
+         "total_tokens": 871,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652939661.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 110,
+         "total_tokens": 136
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652946496.9,
+       "d": {
+        "type": "merged",
+        "t": 1796652946497.084
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652946496.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652946497.084
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652947426.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652950038.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652950907.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 878,
+         "completion_tokens": 20,
+         "total_tokens": 898,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652951900.6,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 88,
+         "total_tokens": 110
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652958555.5,
+       "d": {
+        "type": "merged",
+        "t": 1796652958555.655
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652958555.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652958555.655
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652959389.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652962561.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652963429.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 910,
+         "completion_tokens": 18,
+         "total_tokens": 928,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652964359.5,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 21,
+         "output_tokens": 81,
+         "total_tokens": 102
+        },
+        "chars": 33
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652972058.2,
+       "d": {
+        "type": "merged",
+        "t": 1796652972058.321
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652972058.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652972058.321
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652973020.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652974709.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652975735.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 629,
+         "completion_tokens": 29,
+         "total_tokens": 658,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652977158.6,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 31,
+         "output_tokens": 170,
+         "total_tokens": 201
+        },
+        "chars": 80
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796652986993,
+       "d": {
+        "type": "merged",
+        "t": 1796652986993.212
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652986993.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652986993.212
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652987904.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652990774.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652991607.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 669,
+         "completion_tokens": 17,
+         "total_tokens": 686,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652992557.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 67,
+         "total_tokens": 86
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653001993.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653003014.4,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 693,
+         "completion_tokens": 19,
+         "total_tokens": 712,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653003821.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 61,
+         "total_tokens": 80
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653009233.4,
+       "d": {
+        "type": "merged",
+        "t": 1796653009233.438
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653009233.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653009233.438
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653010161.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653012280.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653013259.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 720,
+         "completion_tokens": 19,
+         "total_tokens": 739,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653014087,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 54,
+         "total_tokens": 73
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653023404.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 7
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653024429.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 750,
+         "completion_tokens": 17,
+         "total_tokens": 767,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653025185.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 50,
+         "total_tokens": 69
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653031313.5,
+       "d": {
+        "type": "merged",
+        "t": 1796653031313.387
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653031313.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653031313.387
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653032278.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653033922.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653034849.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 778,
+         "completion_tokens": 17,
+         "total_tokens": 795,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653035734.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 65,
+         "total_tokens": 84
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653041116,
+       "d": {
+        "type": "merged",
+        "t": 1796653041116.076
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653041116,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653041116.076
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653041856.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653043803.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653044683.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 804,
+         "completion_tokens": 17,
+         "total_tokens": 821,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653045539.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 64,
+         "total_tokens": 83
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653050155.8,
+       "d": {
+        "type": "merged",
+        "t": 1796653050155.9639
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653050155.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653050155.9639
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653050966.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653054994.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653056000.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 830,
+         "completion_tokens": 24,
+         "total_tokens": 854,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653057154.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 122,
+         "total_tokens": 148
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653067784.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653068737.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 864,
+         "completion_tokens": 20,
+         "total_tokens": 884,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653069741.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 87,
+         "total_tokens": 109
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653075916,
+       "d": {
+        "type": "merged",
+        "t": 1796653075916.055
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653075916.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653075916.055
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653076735.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653079302,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653080243.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 894,
+         "completion_tokens": 22,
+         "total_tokens": 916,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653081311.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 98,
+         "total_tokens": 120
+        },
+        "chars": 51
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653091034.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653091967.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 924,
+         "completion_tokens": 22,
+         "total_tokens": 946,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653093002.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 96,
+         "total_tokens": 119
+        },
+        "chars": 56
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653098897,
+       "d": {
+        "type": "merged",
+        "t": 1796653098897.176
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653098897,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653098897.176
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653099612.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653101887.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653102851.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 956,
+         "completion_tokens": 23,
+         "total_tokens": 979,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653104071.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 111,
+         "total_tokens": 134
+        },
+        "chars": 53
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653111898.1,
+       "d": {
+        "type": "merged",
+        "t": 1796653111898.268
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653111898.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653111898.268
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653112847.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653115015.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653115860.3,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 986,
+         "completion_tokens": 22,
+         "total_tokens": 1008,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653116925,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 103,
+         "total_tokens": 125
+        },
+        "chars": 54
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653123872.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653123873.058
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653123873,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653123873.058
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653124878.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653126962.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653128006.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1015,
+         "completion_tokens": 22,
+         "total_tokens": 1037,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653129167,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 127,
+         "total_tokens": 149
+        },
+        "chars": 54
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653137616.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653137617.053
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653137616.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653137617.053
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653138451.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653140027.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653140897.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1043,
+         "completion_tokens": 13,
+         "total_tokens": 1056,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653141697.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 15,
+         "output_tokens": 50,
+         "total_tokens": 65
+        },
+        "chars": 10
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653145814.2,
+       "d": {
+        "type": "merged",
+        "t": 1796653145814.314
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653145814.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653145814.314
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653146772.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653150138,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653151116.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 630,
+         "completion_tokens": 29,
+         "total_tokens": 659,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653152201.8,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 111,
+         "total_tokens": 137
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653161525.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653162438.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 663,
+         "completion_tokens": 23,
+         "total_tokens": 686,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653163440.1,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 88,
+         "total_tokens": 111
+        },
+        "chars": 52
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653169872.7,
+       "d": {
+        "type": "merged",
+        "t": 1796653169872.94
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653169872.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653169872.94
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653170955.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653172589.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653173640.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 693,
+         "completion_tokens": 17,
+         "total_tokens": 710,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653174559.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 73,
+         "total_tokens": 92
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653183189,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653184383.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 724,
+         "completion_tokens": 20,
+         "total_tokens": 744,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653185509.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 111,
+         "total_tokens": 133
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653193334.2,
+       "d": {
+        "type": "merged",
+        "t": 1796653193334.29
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653193334.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653193334.29
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653194152.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653196782.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653197696.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 756,
+         "completion_tokens": 15,
+         "total_tokens": 771,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653198553.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 17,
+         "output_tokens": 46,
+         "total_tokens": 63
+        },
+        "chars": 17
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653205729.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653206717.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 627,
+         "completion_tokens": 26,
+         "total_tokens": 653,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653207742.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 101,
+         "total_tokens": 124
+        },
+        "chars": 45
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653214257.2,
+       "d": {
+        "type": "merged",
+        "t": 1796653214257.2532
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653214257.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653214257.2532
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653215282.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653216855.1,
+       "d": {
+        "type": "merged",
+        "t": 1796653216854.944
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653216855.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653216854.944
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653217796.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653219827,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653220726.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 663,
+         "completion_tokens": 26,
+         "total_tokens": 689,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653221869.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 98,
+         "total_tokens": 121
+        },
+        "chars": 47
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653229757.3,
+       "d": {
+        "type": "merged",
+        "t": 1796653229756.5442
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653229757.6,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653229756.5442
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653230633.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653233186.5,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653234429.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 694,
+         "completion_tokens": 22,
+         "total_tokens": 716,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653235760.7,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 73,
+         "total_tokens": 92
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653242718.4,
+       "d": {
+        "type": "merged",
+        "t": 1796653242717.949
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653242719.3,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653242717.949
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653243637.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653245577.4,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653246526.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 726,
+         "completion_tokens": 24,
+         "total_tokens": 750,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653247485,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 84,
+         "total_tokens": 103
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653257471.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653258440,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 751,
+         "completion_tokens": 24,
+         "total_tokens": 775,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653259619.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 114,
+         "total_tokens": 140
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653269768.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653270733.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 786,
+         "completion_tokens": 31,
+         "total_tokens": 817,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653271939.9,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 26,
+         "output_tokens": 122,
+         "total_tokens": 148
+        },
+        "chars": 67
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653281842.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653282843.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 819,
+         "completion_tokens": 18,
+         "total_tokens": 837,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653283769.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 18,
+         "output_tokens": 73,
+         "total_tokens": 91
+        },
+        "chars": 30
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653292896,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 6
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653293773.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 844,
+         "completion_tokens": 20,
+         "total_tokens": 864,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653294719.4,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 20,
+         "output_tokens": 80,
+         "total_tokens": 100
+        },
+        "chars": 38
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653300556.1,
+       "d": {
+        "type": "merged",
+        "t": 1796653300556.0708
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653300556.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653300556.0708
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653301477.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653304067.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 3
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653305158.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 872,
+         "completion_tokens": 20,
+         "total_tokens": 892,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653306181.2,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 22,
+         "output_tokens": 87,
+         "total_tokens": 109
+        },
+        "chars": 43
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653312774,
+       "d": {
+        "type": "merged",
+        "t": 1796653312774.116
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653312774,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653312774.116
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653313685.9,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653316945.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653318038.9,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 904,
+         "completion_tokens": 17,
+         "total_tokens": 921,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653319034.3,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 19,
+         "output_tokens": 91,
+         "total_tokens": 110
+        },
+        "chars": 28
+       }
+      },
+      {
+       "type": "merged",
+       "t": 1796653327296.9,
+       "d": {
+        "type": "merged",
+        "t": 1796653327296.9502
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796653327296.9,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796653327296.9502
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653328266.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 5
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653329912.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653330811.1,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 629,
+         "completion_tokens": 26,
+         "total_tokens": 655,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796653331828.8,
+       "d": {
+        "type": "usage",
+        "kind": "tts",
+        "model": "gpt-4o-mini-tts",
+        "usage": {
+         "input_tokens": 23,
+         "output_tokens": 96,
+         "total_tokens": 119
+        },
+        "chars": 45
+       }
+      }
+     ],
+     "summary": {
+      "turns": 51,
+      "n1_ms": {
+       "n": 51,
+       "median": 3024,
+       "p95": 3216,
+       "max": 3839,
+       "min": 2835
+      },
+      "no_response": 0,
+      "ws_closed": 0,
+      "upstream_closed": 0,
+      "errors": 0,
+      "first_third_median": 2989,
+      "last_third_median": 3036
+     }
+    }
+   ]
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   72.6,
+   18.4,
+   18.1,
+   20,
+   18.7
+  ],
+  "median_ms": 18.7
+ },
+ "finished": "2026-12-07 22:22:15 +0800"
+}

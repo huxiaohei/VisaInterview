@@ -1,0 +1,4219 @@
+{
+ "started": "2026-12-07 21:57:05 +0800",
+ "period": "晚间",
+ "args": {
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "asr": "live",
+  "tts": "gpt-4o-mini-tts",
+  "lang": "en",
+  "route": "relay",
+  "items": "barge",
+  "silence_ms": 500,
+  "eager_ms": null,
+  "barge_mode": "local",
+  "max_answer_s": 20,
+  "minutes": 10,
+  "stability_runs": 2,
+  "barge_n": 20,
+  "speak": null,
+  "ctrl": null,
+  "tts_cache": false,
+  "interrupt": "none",
+  "judge_model": "claude-sonnet-5-5",
+  "port": 8771,
+  "tag": "bargelocal",
+  "period": "晚间"
+ },
+ "口径": "N1 = 浏览器开始播放回应第一帧的时刻 − 浏览器送出的最后一个有声帧的结束时刻；N2 = 播放停止时刻 − 浏览器检测到的第一个有声帧的起点。单位毫秒。",
+ "items": {
+  "barge": {
+   "mode": "local",
+   "tries": [
+    {
+     "i": 0,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651846067.6,
+     "stop_t": 1796651846107.7,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651846067.6,
+       "detected_at": 1796651846107.6,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651846107.7,
+       "reason": "local",
+       "rid": 1,
+       "since_speech_start": 40.099853515625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651846507.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651847006.2,
+       "detected_at": 1796651847046.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651847068.2,
+       "d": {
+        "type": "merged",
+        "t": 1796651847067.858
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651847068.2,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651847067.858
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651847888.9001
+      },
+      {
+       "type": "usage",
+       "t": 1796651848356.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651849525.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651850279.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 640,
+         "completion_tokens": 22,
+         "total_tokens": 662,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651850964.6,
+       "rid": 2,
+       "last_loud_end": 1796651847888.9001,
+       "n1": 3075.699951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 2,
+        "transcript": "Sorry, Could you repeat that?",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651847889.187,
+         "t_start": 1796651848390.5122,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651849527.133,
+         "t_ctrl_done": 1796651850279.3213,
+         "ctrl_ok": true,
+         "t_gate": 1796651850279.412,
+         "t_tts_start": 1796651850279.444,
+         "t_tts_first": 1796651850958.72,
+         "t_sent": 1796651850958.7751
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651852088.9001,
+     "stop_t": 1796651852128.9001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651852088.9001,
+       "detected_at": 1796651852128.9001,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651852128.9001,
+       "reason": "local",
+       "rid": 2,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651852688.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651853267.5,
+       "detected_at": 1796651853307.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651853329.4001,
+       "d": {
+        "type": "merged",
+        "t": 1796651853329.116
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651853329.4001,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651853329.116
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651854325.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651854086.2
+      },
+      {
+       "type": "usage",
+       "t": 1796651855625.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651868464.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 669,
+         "completion_tokens": 21,
+         "total_tokens": 690,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651869340.2,
+       "rid": 3,
+       "last_loud_end": 1796651854086.2,
+       "n1": 15254,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 3,
+        "transcript": "Excuse me, I didn't catch that.",
+        "text": "Why are you traveling to the United States?",
+        "action": "follow_up",
+        "timings": {
+         "t_last_loud": 1796651854086.598,
+         "t_start": 1796651854588.105,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651855625.566,
+         "t_ctrl_done": 1796651868464.293,
+         "ctrl_ok": true,
+         "t_gate": 1796651868464.4019,
+         "t_tts_start": 1796651868464.4622,
+         "t_tts_first": 1796651869333.5193,
+         "t_sent": 1796651869333.668
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651870387.5,
+     "stop_t": 1796651870427.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651870387.5,
+       "detected_at": 1796651870427.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651870427.6,
+       "reason": "local",
+       "rid": 3,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651870768.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651871406.2,
+       "detected_at": 1796651871446.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651871468.4001,
+       "d": {
+        "type": "merged",
+        "t": 1796651871468.134
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651871468.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651871468.134
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651872652.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651872747.5
+      },
+      {
+       "type": "usage",
+       "t": 1796651874306.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651883372.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 691,
+         "completion_tokens": 22,
+         "total_tokens": 713,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651883858.7,
+       "rid": 4,
+       "last_loud_end": 1796651872747.5,
+       "n1": 11111.199951171875,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 4,
+        "transcript": "Wait. One moment please.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651872747.8481,
+         "t_start": 1796651873249.1992,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651874306.5579,
+         "t_ctrl_done": 1796651883372.316,
+         "ctrl_ok": true,
+         "t_gate": 1796651883372.427,
+         "t_tts_start": 1796651883372.4531,
+         "t_tts_first": 1796651883852.9978,
+         "t_sent": 1796651883853.069
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651885246.2,
+     "stop_t": 1796651885286.2,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651885246.2,
+       "detected_at": 1796651885286.2,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651885286.2,
+       "reason": "local",
+       "rid": 4,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651885926.3
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651886430.2,
+       "detected_at": 1796651886470.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651886486.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651886486.491
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651886486.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651886486.491
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651887611.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651887526.2
+      },
+      {
+       "type": "usage",
+       "t": 1796651889176.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651891539.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 718,
+         "completion_tokens": 22,
+         "total_tokens": 740,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651892223.7,
+       "rid": 5,
+       "last_loud_end": 1796651887526.2,
+       "n1": 4697.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 5,
+        "transcript": "不好意思。 请再说一遍。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651887526.481,
+         "t_start": 1796651888027.8062,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651889176.283,
+         "t_ctrl_done": 1796651891538.968,
+         "ctrl_ok": true,
+         "t_gate": 1796651891539.0579,
+         "t_tts_start": 1796651891539.078,
+         "t_tts_first": 1796651892217.9092,
+         "t_sent": 1796651892217.962
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651893550.2,
+     "stop_t": 1796651893590.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651893550.2,
+       "detected_at": 1796651893590.2,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651893590.3,
+       "reason": "local",
+       "rid": 5,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651893990.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651894568.9001,
+       "detected_at": 1796651894608.9001,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651894630.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651894630.574
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651894631,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651894630.574
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651895328.9001
+      },
+      {
+       "type": "usage",
+       "t": 1796651895867.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651897272.9001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651903071.9001,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 745,
+         "completion_tokens": 22,
+         "total_tokens": 767,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651903606.3,
+       "rid": 6,
+       "last_loud_end": 1796651895328.9001,
+       "n1": 8277.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 6,
+        "transcript": "等一下， 我没听清。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651895329.182,
+         "t_start": 1796651895830.497,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651897272.809,
+         "t_ctrl_done": 1796651903071.5588,
+         "ctrl_ok": true,
+         "t_gate": 1796651903071.6501,
+         "t_tts_start": 1796651903071.671,
+         "t_tts_first": 1796651903600.3062,
+         "t_sent": 1796651903600.357
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651905310.3,
+     "stop_t": 1796651905350.3,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651905310.3,
+       "detected_at": 1796651905350.3,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651905350.3,
+       "reason": "local",
+       "rid": 6,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651905787.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651906627.5,
+       "detected_at": 1796651906667.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651906690,
+       "d": {
+        "type": "merged",
+        "t": 1796651906689.733
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651906690.1,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651906689.733
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651907503.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651907707.5
+      },
+      {
+       "type": "usage",
+       "t": 1796651909569.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651920631.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 773,
+         "completion_tokens": 22,
+         "total_tokens": 795,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651921130,
+       "rid": 7,
+       "last_loud_end": 1796651907707.5,
+       "n1": 13422.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 7,
+        "transcript": "抱歉。 可以慢一点吗？",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651907707.8918,
+         "t_start": 1796651908209.383,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651909569.4092,
+         "t_ctrl_done": 1796651920631.3213,
+         "ctrl_ok": true,
+         "t_gate": 1796651920631.411,
+         "t_tts_start": 1796651920631.441,
+         "t_tts_first": 1796651921124.127,
+         "t_sent": 1796651921124.2039
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651922590.2,
+     "stop_t": 1796651922630.2,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651922590.2,
+       "detected_at": 1796651922630.2,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651922630.2,
+       "reason": "local",
+       "rid": 7,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651923008.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651923528.9001,
+       "detected_at": 1796651923568.9001,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651923590.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651923590.54
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651923590.9001,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651923590.54
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651924406.2
+      },
+      {
+       "type": "usage",
+       "t": 1796651924877.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651926270.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651928398.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 799,
+         "completion_tokens": 22,
+         "total_tokens": 821,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651928879.3,
+       "rid": 8,
+       "last_loud_end": 1796651924406.2,
+       "n1": 4473.10009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 8,
+        "transcript": "Sorry. Could you repeat that?",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651924406.464,
+         "t_start": 1796651924908.0132,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651926270.24,
+         "t_ctrl_done": 1796651928398.371,
+         "ctrl_ok": true,
+         "t_gate": 1796651928398.4521,
+         "t_tts_start": 1796651928398.482,
+         "t_tts_first": 1796651928873.4111,
+         "t_sent": 1796651928873.459
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651929987.5,
+     "stop_t": 1796651930027.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651929987.5,
+       "detected_at": 1796651930027.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651930027.5,
+       "reason": "local",
+       "rid": 8,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651930608.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651931187.5,
+       "detected_at": 1796651931227.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651931249.4001,
+       "d": {
+        "type": "merged",
+        "t": 1796651931249.128
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651931249.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651931249.128
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651931990.2
+      },
+      {
+       "type": "usage",
+       "t": 1796651932380.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651933609.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651934613.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 828,
+         "completion_tokens": 22,
+         "total_tokens": 850,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651935091.7,
+       "rid": 9,
+       "last_loud_end": 1796651931990.2,
+       "n1": 3101.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 9,
+        "transcript": "Excuse me. I didn't catch that.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651931990.503,
+         "t_start": 1796651932507.7568,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651933609.09,
+         "t_ctrl_done": 1796651934613.582,
+         "ctrl_ok": true,
+         "t_gate": 1796651934613.659,
+         "t_tts_start": 1796651934613.6792,
+         "t_tts_first": 1796651935085.9731,
+         "t_sent": 1796651935086.025
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651936147.5,
+     "stop_t": 1796651936187.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651936147.5,
+       "detected_at": 1796651936187.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651936187.6,
+       "reason": "local",
+       "rid": 9,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651936528.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651937150.2,
+       "detected_at": 1796651937190.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651937206.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651937206.476
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651937206.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651937206.476
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651938305.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651938507.5
+      },
+      {
+       "type": "usage",
+       "t": 1796651940441.9001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651946008.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 853,
+         "completion_tokens": 22,
+         "total_tokens": 875,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651946696.9001,
+       "rid": 10,
+       "last_loud_end": 1796651938507.5,
+       "n1": 8189.400146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 10,
+        "transcript": "Wait. One moment please.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651938507.78,
+         "t_start": 1796651939009.0461,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651940441.7112,
+         "t_ctrl_done": 1796651946008.415,
+         "ctrl_ok": true,
+         "t_gate": 1796651946008.5042,
+         "t_tts_start": 1796651946008.5261,
+         "t_tts_first": 1796651946691.1091,
+         "t_sent": 1796651946691.158
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651948088.8,
+     "stop_t": 1796651948128.8,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651948088.8,
+       "detected_at": 1796651948128.8,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651948128.8,
+       "reason": "local",
+       "rid": 10,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651948768.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651949267.5,
+       "detected_at": 1796651949307.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651949329.3,
+       "d": {
+        "type": "merged",
+        "t": 1796651949329.0452
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651949329.4001,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651949329.0452
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651950389.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651950368.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651951882.9001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651957379.5,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 880,
+         "completion_tokens": 22,
+         "total_tokens": 902,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651957870.4001,
+       "rid": 11,
+       "last_loud_end": 1796651950368.8,
+       "n1": 7501.60009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 11,
+        "transcript": "不好意思。 请再说一遍。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651950369.165,
+         "t_start": 1796651950870.302,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651951882.815,
+         "t_ctrl_done": 1796651957379.2122,
+         "ctrl_ok": true,
+         "t_gate": 1796651957379.295,
+         "t_tts_start": 1796651957379.3389,
+         "t_tts_first": 1796651957864.459,
+         "t_sent": 1796651957864.522
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651959187.5,
+     "stop_t": 1796651959227.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651959187.5,
+       "detected_at": 1796651959227.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651959227.6,
+       "reason": "local",
+       "rid": 11,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651959627.6
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651960206.7,
+       "detected_at": 1796651960246.7,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651960268.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651960268.163
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651960268.9001,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651960268.163
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651960966.3
+      },
+      {
+       "type": "usage",
+       "t": 1796651961368.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651962889.1,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651965595.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 907,
+         "completion_tokens": 22,
+         "total_tokens": 929,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651966195.4001,
+       "rid": 12,
+       "last_loud_end": 1796651960966.3,
+       "n1": 5229.10009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 12,
+        "transcript": "等一下， 我没听清。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651960966.572,
+         "t_start": 1796651961472.247,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651962888.957,
+         "t_ctrl_done": 1796651965594.9531,
+         "ctrl_ok": true,
+         "t_gate": 1796651965595.0579,
+         "t_tts_start": 1796651965595.0808,
+         "t_tts_first": 1796651966189.613,
+         "t_sent": 1796651966189.6638
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651967907.5,
+     "stop_t": 1796651967947.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651967907.5,
+       "detected_at": 1796651967947.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651967947.6,
+       "reason": "local",
+       "rid": 12,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651968390.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651969208.8,
+       "detected_at": 1796651969248.8,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651969270.8,
+       "d": {
+        "type": "merged",
+        "t": 1796651969270.447
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651969270.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651969270.447
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651970334.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651970288.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651971770.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651981254.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 935,
+         "completion_tokens": 22,
+         "total_tokens": 957,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651981733.3,
+       "rid": 13,
+       "last_loud_end": 1796651970288.8,
+       "n1": 11444.5,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 13,
+        "transcript": "抱歉。 可以慢一点吗？",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651970289.2502,
+         "t_start": 1796651970790.393,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651971770.415,
+         "t_ctrl_done": 1796651981254.178,
+         "ctrl_ok": true,
+         "t_gate": 1796651981254.467,
+         "t_tts_start": 1796651981254.5203,
+         "t_tts_first": 1796651981726.414,
+         "t_sent": 1796651981726.5579
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651983187.5,
+     "stop_t": 1796651983227.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651983187.5,
+       "detected_at": 1796651983227.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651983227.5,
+       "reason": "local",
+       "rid": 13,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651983606.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651984126.2,
+       "detected_at": 1796651984166.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651984193.9001,
+       "d": {
+        "type": "merged",
+        "t": 1796651984193.48
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651984194,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651984193.48
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651985008.8
+      },
+      {
+       "type": "usage",
+       "t": 1796651985410.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651986598.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651988567.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 961,
+         "completion_tokens": 22,
+         "total_tokens": 983,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651989275.6,
+       "rid": 14,
+       "last_loud_end": 1796651985008.8,
+       "n1": 4266.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 14,
+        "transcript": "Sorry. Could you repeat that?",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651985010.472,
+         "t_start": 1796651985515.656,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651986598.398,
+         "t_ctrl_done": 1796651988567.4792,
+         "ctrl_ok": true,
+         "t_gate": 1796651988567.5461,
+         "t_tts_start": 1796651988567.6401,
+         "t_tts_first": 1796651989260.368,
+         "t_sent": 1796651989269.721
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796651990387.5,
+     "stop_t": 1796651990427.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796651990387.5,
+       "detected_at": 1796651990427.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796651990427.5,
+       "reason": "local",
+       "rid": 14,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651990987.4001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796651991630.2,
+       "detected_at": 1796651991670.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796651991693.5,
+       "d": {
+        "type": "merged",
+        "t": 1796651991693.124
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796651991693.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796651991693.124
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796651992390.2
+      },
+      {
+       "type": "usage",
+       "t": 1796651993076.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651994116.2,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796651999089.9001,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 990,
+         "completion_tokens": 22,
+         "total_tokens": 1012,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796651999575.1,
+       "rid": 15,
+       "last_loud_end": 1796651992390.2,
+       "n1": 7184.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 15,
+        "transcript": "Excuse me. I didn't catch that.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796651992390.588,
+         "t_start": 1796651992907.75,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796651994124.0972,
+         "t_ctrl_done": 1796651999089.668,
+         "ctrl_ok": true,
+         "t_gate": 1796651999089.751,
+         "t_tts_start": 1796651999089.825,
+         "t_tts_first": 1796651999569.377,
+         "t_sent": 1796651999569.465
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "clip": "barge03",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652000627.5,
+     "stop_t": 1796652000667.6,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652000627.5,
+       "detected_at": 1796652000667.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652000667.6,
+       "reason": "local",
+       "rid": 15,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652001008.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652001630.2,
+       "detected_at": 1796652001670.2,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652001686.7,
+       "d": {
+        "type": "merged",
+        "t": 1796652001686.421
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652001686.7,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652001686.421
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652002736.9001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652002987.5
+      },
+      {
+       "type": "usage",
+       "t": 1796652004529.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652012637.8,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1015,
+         "completion_tokens": 22,
+         "total_tokens": 1037,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652013142.4001,
+       "rid": 16,
+       "last_loud_end": 1796652002987.5,
+       "n1": 10154.900146484375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 16,
+        "transcript": "Wait. One moment please.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652002988.954,
+         "t_start": 1796652003489.18,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652004545.389,
+         "t_ctrl_done": 1796652012637.4478,
+         "ctrl_ok": true,
+         "t_gate": 1796652012637.6318,
+         "t_tts_start": 1796652012637.6692,
+         "t_tts_first": 1796652013135.2288,
+         "t_sent": 1796652013136.753
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "clip": "barge04",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652014526.2,
+     "stop_t": 1796652014566.2,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652014526.2,
+       "detected_at": 1796652014566.2,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652014566.2,
+       "reason": "local",
+       "rid": 16,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652015227.5
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652015710.2,
+       "detected_at": 1796652015750.2,
+       "was_playing": false
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652016827.5
+      },
+      {
+       "type": "usage",
+       "t": 1796652018335.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 4
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652030683.9001,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1042,
+         "completion_tokens": 22,
+         "total_tokens": 1064,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652031189.8,
+       "rid": 17,
+       "last_loud_end": 1796652016827.5,
+       "n1": 14362.300048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 17,
+        "transcript": "不好意思。请再说一遍。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652016833.043,
+         "t_start": 1796652017351.1482,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652018335.7761,
+         "t_ctrl_done": 1796652030683.656,
+         "ctrl_ok": true,
+         "t_gate": 1796652030683.747,
+         "t_tts_start": 1796652030687.896,
+         "t_tts_first": 1796652031183.441,
+         "t_sent": 1796652031183.637
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "clip": "barge05",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652032488.8,
+     "stop_t": 1796652032528.9001,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652032488.8,
+       "detected_at": 1796652032528.8,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652032528.9001,
+       "reason": "local",
+       "rid": 17,
+       "since_speech_start": 40.10009765625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652032950.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652033528.9001,
+       "detected_at": 1796652033568.9001,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652033590.6,
+       "d": {
+        "type": "merged",
+        "t": 1796652033590.36
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652033590.7,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652033590.36
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652034288.8
+      },
+      {
+       "type": "usage",
+       "t": 1796652034828.3,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652036181.7,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652038588.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1069,
+         "completion_tokens": 22,
+         "total_tokens": 1091,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652039234.4001,
+       "rid": 18,
+       "last_loud_end": 1796652034288.8,
+       "n1": 4945.60009765625,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 18,
+        "transcript": "等一下。 我没听清。",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652034289.155,
+         "t_start": 1796652034790.38,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652036181.612,
+         "t_ctrl_done": 1796652038588.387,
+         "ctrl_ok": true,
+         "t_gate": 1796652038588.459,
+         "t_tts_start": 1796652038588.51,
+         "t_tts_first": 1796652039227.827,
+         "t_sent": 1796652039228.014
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 17,
+     "clip": "barge06",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652040947.5,
+     "stop_t": 1796652040987.5,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652040947.5,
+       "detected_at": 1796652040987.5,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652040987.5,
+       "reason": "local",
+       "rid": 18,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652041430.2
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652042248.8,
+       "detected_at": 1796652042288.8,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652042310.7,
+       "d": {
+        "type": "merged",
+        "t": 1796652042310.43
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652042310.8,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652042310.43
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652043590.9001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652043328.9001
+      },
+      {
+       "type": "usage",
+       "t": 1796652044912.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652046025.2,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1097,
+         "completion_tokens": 22,
+         "total_tokens": 1119,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652046647.8,
+       "rid": 19,
+       "last_loud_end": 1796652043328.9001,
+       "n1": 3318.89990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 19,
+        "transcript": "抱歉。 可以慢一点吗？",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652043329.15,
+         "t_start": 1796652043830.365,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652044912.649,
+         "t_ctrl_done": 1796652046024.873,
+         "ctrl_ok": true,
+         "t_gate": 1796652046025.1528,
+         "t_tts_start": 1796652046025.218,
+         "t_tts_first": 1796652046641.2869,
+         "t_sent": 1796652046641.4102
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 18,
+     "clip": "barge01",
+     "fail": null,
+     "n2_ms": 40,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652048110.2,
+     "stop_t": 1796652048150.2,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652048110.2,
+       "detected_at": 1796652048150.2,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652048150.2,
+       "reason": "local",
+       "rid": 19,
+       "since_speech_start": 40
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652048528.8
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652049048.9001,
+       "detected_at": 1796652049088.9001,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652049110.7,
+       "d": {
+        "type": "merged",
+        "t": 1796652049110.395
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652049110.7,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652049110.395
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652049926.2
+      },
+      {
+       "type": "usage",
+       "t": 1796652050310.4001,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652051490.8,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652057510.6,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1123,
+         "completion_tokens": 22,
+         "total_tokens": 1145,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652058008,
+       "rid": 20,
+       "last_loud_end": 1796652049926.2,
+       "n1": 8081.800048828125,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 20,
+        "transcript": "Sorry. Could you repeat that?",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652049929.558,
+         "t_start": 1796652050449.2659,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652051490.8018,
+         "t_ctrl_done": 1796652057510.279,
+         "ctrl_ok": true,
+         "t_gate": 1796652057510.491,
+         "t_tts_start": 1796652057510.6309,
+         "t_tts_first": 1796652058001.462,
+         "t_sent": 1796652058002.165
+        }
+       }
+      }
+     ]
+    },
+    {
+     "i": 19,
+     "clip": "barge02",
+     "fail": null,
+     "n2_ms": 40.1,
+     "stopped": true,
+     "reason": "local",
+     "speech_start_t": 1796652059128.9001,
+     "stop_t": 1796652059169,
+     "events": [
+      {
+       "type": "speech_start",
+       "t": 1796652059128.9001,
+       "detected_at": 1796652059168.9001,
+       "was_playing": true
+      },
+      {
+       "type": "play_stop",
+       "t": 1796652059169,
+       "reason": "local",
+       "rid": 20,
+       "since_speech_start": 40.099853515625
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652059728.9001
+      },
+      {
+       "type": "speech_start",
+       "t": 1796652060307.5,
+       "detected_at": 1796652060347.5,
+       "was_playing": false
+      },
+      {
+       "type": "merged",
+       "t": 1796652060370.4001,
+       "d": {
+        "type": "merged",
+        "t": 1796652060370.1482
+       }
+      },
+      {
+       "type": "barge_detected",
+       "t": 1796652060370.5,
+       "d": {
+        "type": "barge_detected",
+        "t": 1796652060370.1482
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652061427,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "speech_end",
+       "t": 1796652061110.3
+      },
+      {
+       "type": "usage",
+       "t": 1796652062738.6,
+       "d": {
+        "type": "usage",
+        "kind": "asr",
+        "model": "gpt-live-transcribe",
+        "usage": {
+         "type": "duration",
+         "seconds": 2
+        }
+       }
+      },
+      {
+       "type": "usage",
+       "t": 1796652068985.7,
+       "d": {
+        "type": "usage",
+        "kind": "ctrl",
+        "model": "gemini-3.5-flash-lite",
+        "usage": {
+         "prompt_tokens": 1152,
+         "completion_tokens": 22,
+         "total_tokens": 1174,
+         "prompt_tokens_details": {
+          "image_tokens": 0,
+          "audio_tokens": 0
+         },
+         "completion_tokens_details": {
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+         }
+        }
+       }
+      },
+      {
+       "type": "play_start",
+       "t": 1796652069483.7,
+       "rid": 21,
+       "last_loud_end": 1796652061110.3,
+       "n1": 8373.39990234375,
+       "clip_playing": false,
+       "meta": {
+        "type": "audio_start",
+        "rid": 21,
+        "transcript": "Excuse me, I didn't catch that.",
+        "text": "What is the purpose of your trip to the United States?",
+        "action": "ask",
+        "timings": {
+         "t_last_loud": 1796652061110.574,
+         "t_start": 1796652061627.964,
+         "silence_ms": 500,
+         "eager_ms": 500,
+         "t_asr_done": 1796652062738.567,
+         "t_ctrl_done": 1796652068985.2158,
+         "ctrl_ok": true,
+         "t_gate": 1796652068985.5093,
+         "t_tts_start": 1796652068985.555,
+         "t_tts_first": 1796652069477.307,
+         "t_sent": 1796652069477.4468
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "session_events": [
+    {
+     "type": "upstream",
+     "t": 1796651827964.5,
+     "d": {
+      "type": "upstream",
+      "what": "asr_connected",
+      "ms": 1163
+     }
+    },
+    {
+     "type": "ready",
+     "t": 1796651843895.3,
+     "connect_ms": 17098.10009765625,
+     "resumed": false,
+     "history_len": 1
+    },
+    {
+     "type": "usage",
+     "t": 1796651845369.4001,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 113,
+       "total_tokens": 137
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651847068.2,
+     "d": {
+      "type": "merged",
+      "t": 1796651847067.858
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651847068.2,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651847067.858
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651848356.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651849525.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651850279.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 640,
+       "completion_tokens": 22,
+       "total_tokens": 662,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651851734.6,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 117,
+       "total_tokens": 141
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651853329.4001,
+     "d": {
+      "type": "merged",
+      "t": 1796651853329.116
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651853329.4001,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651853329.116
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651854325.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651855625.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651868464.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 669,
+       "completion_tokens": 21,
+       "total_tokens": 690,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651869959.5,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 21,
+       "output_tokens": 78,
+       "total_tokens": 99
+      },
+      "chars": 43
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651871468.4001,
+     "d": {
+      "type": "merged",
+      "t": 1796651871468.134
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651871468.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651871468.134
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651872652.1,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651874306.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651883372.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 691,
+       "completion_tokens": 22,
+       "total_tokens": 713,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651884445,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 116,
+       "total_tokens": 140
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651886486.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651886486.491
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651886486.8,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651886486.491
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651887611.1,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651889176.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651891539.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 718,
+       "completion_tokens": 22,
+       "total_tokens": 740,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651892754.7,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 93,
+       "total_tokens": 117
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651894630.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651894630.574
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651894631,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651894630.574
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651895867.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651897272.9001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651903071.9001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 745,
+       "completion_tokens": 22,
+       "total_tokens": 767,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651904320.7,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 100,
+       "total_tokens": 124
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651906690,
+     "d": {
+      "type": "merged",
+      "t": 1796651906689.733
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651906690.1,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651906689.733
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651907503.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651909569.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651920631.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 773,
+       "completion_tokens": 22,
+       "total_tokens": 795,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651921778.8,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 117,
+       "total_tokens": 141
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651923590.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651923590.54
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651923590.9001,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651923590.54
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651924877.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651926270.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651928398.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 799,
+       "completion_tokens": 22,
+       "total_tokens": 821,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651929527.4001,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 106,
+       "total_tokens": 130
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651931249.4001,
+     "d": {
+      "type": "merged",
+      "t": 1796651931249.128
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651931249.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651931249.128
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651932380.1,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651933609.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651934613.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 828,
+       "completion_tokens": 22,
+       "total_tokens": 850,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651935838.7,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 103,
+       "total_tokens": 127
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651937206.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651937206.476
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651937206.8,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651937206.476
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651938305.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651940441.9001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651946008.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 853,
+       "completion_tokens": 22,
+       "total_tokens": 875,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651947184,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 91,
+       "total_tokens": 115
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651949329.3,
+     "d": {
+      "type": "merged",
+      "t": 1796651949329.0452
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651949329.4001,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651949329.0452
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651950389.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651951882.9001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651957379.5,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 880,
+       "completion_tokens": 22,
+       "total_tokens": 902,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651958430.6,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 104,
+       "total_tokens": 128
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651960268.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651960268.163
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651960268.9001,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651960268.163
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651961368.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651962889.1,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651965595.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 907,
+       "completion_tokens": 22,
+       "total_tokens": 929,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651966710.7,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 92,
+       "total_tokens": 116
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651969270.8,
+     "d": {
+      "type": "merged",
+      "t": 1796651969270.447
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651969270.8,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651969270.447
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651970334.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651971770.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651981254.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 935,
+       "completion_tokens": 22,
+       "total_tokens": 957,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651982262.7,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 104,
+       "total_tokens": 128
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651984193.9001,
+     "d": {
+      "type": "merged",
+      "t": 1796651984193.48
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651984194,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651984193.48
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651985410.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651986598.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651988567.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 961,
+       "completion_tokens": 22,
+       "total_tokens": 983,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651989964,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 100,
+       "total_tokens": 124
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796651991693.5,
+     "d": {
+      "type": "merged",
+      "t": 1796651991693.124
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796651991693.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796651991693.124
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651993076.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651994116.2,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796651999089.9001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 990,
+       "completion_tokens": 22,
+       "total_tokens": 1012,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652000177.6,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 117,
+       "total_tokens": 141
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652001686.7,
+     "d": {
+      "type": "merged",
+      "t": 1796652001686.421
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652001686.7,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652001686.421
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652002736.9001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652004529.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652012637.8,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1015,
+       "completion_tokens": 22,
+       "total_tokens": 1037,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652013852.3,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 95,
+       "total_tokens": 119
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652018335.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 4
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652030683.9001,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1042,
+       "completion_tokens": 22,
+       "total_tokens": 1064,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652031736.2,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 103,
+       "total_tokens": 127
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652033590.6,
+     "d": {
+      "type": "merged",
+      "t": 1796652033590.36
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652033590.7,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652033590.36
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652034828.3,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652036181.7,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652038588.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1069,
+       "completion_tokens": 22,
+       "total_tokens": 1091,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652039785.4001,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 104,
+       "total_tokens": 128
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652042310.7,
+     "d": {
+      "type": "merged",
+      "t": 1796652042310.43
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652042310.8,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652042310.43
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652043590.9001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652044912.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652046025.2,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1097,
+       "completion_tokens": 22,
+       "total_tokens": 1119,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652047163.2,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 93,
+       "total_tokens": 117
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652049110.7,
+     "d": {
+      "type": "merged",
+      "t": 1796652049110.395
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652049110.7,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652049110.395
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652050310.4001,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652051490.8,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652057510.6,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1123,
+       "completion_tokens": 22,
+       "total_tokens": 1145,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652058616.8,
+     "d": {
+      "type": "usage",
+      "kind": "tts",
+      "model": "gpt-4o-mini-tts",
+      "usage": {
+       "input_tokens": 24,
+       "output_tokens": 115,
+       "total_tokens": 139
+      },
+      "chars": 54
+     }
+    },
+    {
+     "type": "merged",
+     "t": 1796652060370.4001,
+     "d": {
+      "type": "merged",
+      "t": 1796652060370.1482
+     }
+    },
+    {
+     "type": "barge_detected",
+     "t": 1796652060370.5,
+     "d": {
+      "type": "barge_detected",
+      "t": 1796652060370.1482
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652061427,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652062738.6,
+     "d": {
+      "type": "usage",
+      "kind": "asr",
+      "model": "gpt-live-transcribe",
+      "usage": {
+       "type": "duration",
+       "seconds": 2
+      }
+     }
+    },
+    {
+     "type": "usage",
+     "t": 1796652068985.7,
+     "d": {
+      "type": "usage",
+      "kind": "ctrl",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+       "prompt_tokens": 1152,
+       "completion_tokens": 22,
+       "total_tokens": 1174,
+       "prompt_tokens_details": {
+        "image_tokens": 0,
+        "audio_tokens": 0
+       },
+       "completion_tokens_details": {
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+       }
+      }
+     }
+    }
+   ],
+   "summary": {
+    "n2_ms": {
+     "n": 20,
+     "median": 40,
+     "p95": 40,
+     "max": 40,
+     "min": 40
+    },
+    "not_stopped": 0,
+    "tries": 20
+   }
+  }
+ },
+ "net": {
+  "host": "aihubmix.com",
+  "tcp_connect_ms": [
+   50.9,
+   19.2,
+   22.8,
+   18.7,
+   20.3
+  ],
+  "median_ms": 20.3
+ },
+ "finished": "2026-12-07 22:01:40 +0800"
+}

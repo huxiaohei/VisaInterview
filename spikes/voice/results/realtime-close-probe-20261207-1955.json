@@ -1,0 +1,1286 @@
+{
+ "time": "2026-12-07 19:52:44",
+ "说明": "把\"实时会话被中转站以 1008 usage_incomplete 关闭\"的问题测清楚。\n\n不经过浏览器，直接对实时接口回放合成音频（clips/en01.wav 去掉首尾静音后的那句话）。\n场景：\n  pause   说一句 → 停顿 gap 毫秒 → 接着说一句（模拟句中停顿），看会话是否被关\n  barge   让模型说一句长话，开口 delay 毫秒后申请人插话，看会话是否被关\n  early   模型刚被要求开口（还没出声）时申请人就开口\n  conc    同时开 5 个会话\n应答方式 mode：\n  auto          服务端自动应答 + 自动打断（默认配置）\n  no_interrupt  服务端自动应答，不自动打断\n  manual        关掉自动应答和自动打断，由中转在\"说完\"事件后手动触发应答；申请人再开口时不取消\n  manual_cancel 同上，但申请人再开口时由中转发 response.cancel\n结果写 results/realtime-close-probe.json\n用法：uv run python probe_realtime_close.py\n",
+ "summary": {
+  "pause mode=auto gap=550 silence=500": {
+   "runs": 3,
+   "closed": 3,
+   "connect_error": 0
+  },
+  "pause mode=auto gap=650 silence=500": {
+   "runs": 3,
+   "closed": 3,
+   "connect_error": 0
+  },
+  "pause mode=auto gap=800 silence=500": {
+   "runs": 3,
+   "closed": 2,
+   "connect_error": 1
+  },
+  "pause mode=auto gap=1000 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 2
+  },
+  "pause mode=auto gap=1500 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=auto gap=2500 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=no_interrupt gap=550 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=no_interrupt gap=650 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=no_interrupt gap=800 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=manual gap=650 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=manual_cancel gap=650 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=auto gap=650 silence=1000": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "pause mode=auto gap=1100 silence=1000": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "barge mode=auto gap=0 silence=500": {
+   "runs": 5,
+   "closed": 0,
+   "connect_error": 5
+  },
+  "barge mode=no_interrupt gap=0 silence=500": {
+   "runs": 5,
+   "closed": 0,
+   "connect_error": 5
+  },
+  "barge mode=manual gap=0 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  },
+  "early mode=auto gap=0 silence=500": {
+   "runs": 4,
+   "closed": 0,
+   "connect_error": 4
+  },
+  "early mode=no_interrupt gap=0 silence=500": {
+   "runs": 3,
+   "closed": 0,
+   "connect_error": 3
+  }
+ },
+ "concurrent_5_sessions": [
+  "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}",
+  "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}",
+  "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}",
+  "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}",
+  "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+ ],
+ "runs": [
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.39,
+     "session.updated",
+     ""
+    ],
+    [
+     0.39,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.89,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.89,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.89,
+     "response.created",
+     ""
+    ],
+    [
+     6.0,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.0,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.34,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     8.99,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.21,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.39,
+     "session.updated",
+     ""
+    ],
+    [
+     0.39,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.99,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.99,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.99,
+     "response.created",
+     ""
+    ],
+    [
+     6.0,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.0,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.29,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     8.99,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.23,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.36,
+     "session.updated",
+     ""
+    ],
+    [
+     0.38,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.92,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.92,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.92,
+     "response.created",
+     ""
+    ],
+    [
+     6.06,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.06,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.35,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     8.96,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.21,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.37,
+     "session.updated",
+     ""
+    ],
+    [
+     0.49,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.22,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     6.22,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     6.23,
+     "response.created",
+     ""
+    ],
+    [
+     6.36,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.41,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.59,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     9.38,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.61,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.38,
+     "session.updated",
+     ""
+    ],
+    [
+     0.41,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.9,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.9,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.91,
+     "response.created",
+     ""
+    ],
+    [
+     6.06,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.07,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.3,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     9.07,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.29,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.37,
+     "session.updated",
+     ""
+    ],
+    [
+     0.41,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.9,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.9,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.9,
+     "response.created",
+     ""
+    ],
+    [
+     6.0,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.16,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.29,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     9.01,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.33,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.36,
+     "session.updated",
+     ""
+    ],
+    [
+     0.39,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.0,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     6.0,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     6.0,
+     "response.created",
+     ""
+    ],
+    [
+     6.16,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.16,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.38,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     9.06,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.32,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": true,
+   "timeline": [
+    [
+     0.52,
+     "session.updated",
+     ""
+    ],
+    [
+     0.56,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     5.98,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     5.98,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     5.98,
+     "response.created",
+     ""
+    ],
+    [
+     6.09,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     6.09,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     6.23,
+     "error",
+     "response_cancel_not_active: Cancellation failed: no active response found"
+    ],
+    [
+     9.09,
+     "error",
+     "usage_incomplete: The realtime session was closed because a response could not be metered."
+    ],
+    [
+     9.31,
+     "(连接被关闭)",
+     "1008 usage_incomplete"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    }
+   ],
+   "close": "1008 usage_incomplete"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1000,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [
+    [
+     0.36,
+     "session.updated",
+     ""
+    ],
+    [
+     0.42,
+     "input_audio_buffer.speech_started",
+     ""
+    ],
+    [
+     6.53,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     6.55,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     6.55,
+     "response.created",
+     ""
+    ],
+    [
+     7.12,
+     "input_audio_buffer.speech_started",
+     "(应答进行中)"
+    ],
+    [
+     7.16,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     7.22,
+     "response.done",
+     "cancelled turn_detected usage=有"
+    ],
+    [
+     11.85,
+     "input_audio_buffer.speech_stopped",
+     ""
+    ],
+    [
+     11.85,
+     "input_audio_buffer.committed",
+     ""
+    ],
+    [
+     11.85,
+     "response.created",
+     ""
+    ],
+    [
+     12.57,
+     "response.function_call_arguments.done",
+     ""
+    ],
+    [
+     12.62,
+     "response.done",
+     "completed  usage=有"
+    ]
+   ],
+   "responses": [
+    {
+     "status": "cancelled",
+     "reason": "turn_detected",
+     "has_usage": true
+    },
+    {
+     "status": "completed",
+     "reason": null,
+     "has_usage": true
+    }
+   ]
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1000,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1000,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 2500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 2500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 2500,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 550,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "no_interrupt",
+   "gap_ms": 800,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual_cancel",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual_cancel",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "manual_cancel",
+   "gap_ms": 650,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 650,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1100,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1100,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "pause",
+   "mode": "auto",
+   "gap_ms": 1100,
+   "silence_ms": 1000,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "manual",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "manual",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "barge",
+   "mode": "manual",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "auto",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  },
+  {
+   "scenario": "early",
+   "mode": "no_interrupt",
+   "gap_ms": 0,
+   "silence_ms": 500,
+   "delay_ms": 1000,
+   "closed": false,
+   "timeline": [],
+   "responses": [],
+   "connect_error": "InvalidStatus status=403 body={\"error\":{\"message\":\"realtime conversation sessions are temporarily blocked for this account due to repeated usage reporting anomalies\",\"type\":\"\",\"param\":\"\",\"code\":\"realtime_usage_integrity_hold\"}}"
+  }
+ ]
+}

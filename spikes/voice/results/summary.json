@@ -1,0 +1,1481 @@
+[
+ {
+  "file": "20261207-210832-free-gpt-realtime-2.1-en-relay-scenario.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 22.8,
+  "scenario": {
+   "turns": 18,
+   "judged": 18,
+   "n1_ms": {
+    "n": 18,
+    "median": 1938,
+    "p95": 2868,
+    "max": 3303,
+    "min": 1620
+   },
+   "off_list": 1,
+   "missed_follow_up": 2,
+   "off_policy": 0,
+   "over_20_words": 0,
+   "supervisor_corrections": 5
+  },
+  "cost_usd": {
+   "realtime_hi": 0.4331,
+   "realtime_lo": 0.2349,
+   "asr": 0.034,
+   "tts": 0.0,
+   "ctrl": 0.0057,
+   "total_hi": 0.4728,
+   "total_lo": 0.2746
+  }
+ },
+ {
+  "file": "20261207-210832-pipeline-live+gpt-4o-mini-tts-en-relay.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 24.2,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 3047,
+    "p95": 3264,
+    "max": 3347,
+    "min": 2821
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "35/36",
+    "zh": "10/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 502,
+    "2 识别": 1058,
+    "3 控制层": 932,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 513,
+    "6 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 63,
+    "p95": 78,
+    "max": 159,
+    "min": 57
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "overlong": {
+   "took_over": 0,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 0
+   }
+  },
+  "reconnect": {
+   "browser_drop_5s": {
+    "reconnect_ready_ms": null,
+    "ready_ms": 1003,
+    "resumed": true,
+    "history_len": 5,
+    "repeat_question_play_ms_after_reconnect": 1523,
+    "repeated_text": "Who invited you, and what does that company do?",
+    "next_turn_n1_ms": 3135.1,
+    "next_turn_ok": true
+   },
+   "upstream_drop": {
+    "applicable": true,
+    "reconnected_ms": 3327,
+    "next_turn_n1_ms": 3012.4,
+    "next_turn_ok": true
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.1646,
+   "tts": 0.0637,
+   "ctrl": 0.0166,
+   "total_hi": 0.2449,
+   "total_lo": 0.2449
+  }
+ },
+ {
+  "file": "20261207-211411-free-gpt-realtime-2.1-en-relay.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 22.6,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 2028,
+    "p95": 2199,
+    "max": 2310,
+    "min": 1726
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "35/36",
+    "zh": "10/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 1040,
+    "2 模型开口": 990,
+    "3 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 424,
+    "p95": 743,
+    "max": 907,
+    "min": 364
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "overlong": {
+   "took_over": 1,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 1,
+    "median": 1775,
+    "p95": 1775,
+    "max": 1775,
+    "min": 1775
+   }
+  },
+  "reconnect": {
+   "browser_drop_5s": {
+    "reconnect_ready_ms": null,
+    "ready_ms": 2051,
+    "resumed": true,
+    "history_len": 5,
+    "repeat_question_play_ms_after_reconnect": 3271,
+    "repeated_text": "Which city will you visit in the United States?",
+    "next_turn_n1_ms": 2393.6,
+    "next_turn_ok": true
+   },
+   "upstream_drop": {
+    "applicable": true,
+    "reconnected_ms": 3330,
+    "next_turn_n1_ms": 1832.8,
+    "next_turn_ok": true
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 2.8311,
+   "realtime_lo": 0.9483,
+   "asr": 0.1352,
+   "tts": 0.0,
+   "ctrl": 0.023,
+   "total_hi": 2.9893,
+   "total_lo": 1.1065
+  }
+ },
+ {
+  "file": "20261207-211412-realtime-gpt-realtime-2.1-en-relay.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 27.2,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 4634,
+    "p95": 5639,
+    "max": 7033,
+    "min": 3740
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "27/36",
+    "zh": "6/11",
+    "mix": "4/6",
+    "accent": "6/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 1062,
+    "2 模型给出转写并调用工具": 830,
+    "3 控制层": 898,
+    "4 开口（模型说话或合成首包）": 1753,
+    "5 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": "30/30"
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 513,
+    "p95": 769,
+    "max": 838,
+    "min": 394
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "overlong": {
+   "took_over": 0,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 0
+   }
+  },
+  "reconnect": {
+   "browser_drop_5s": {
+    "reconnect_ready_ms": null,
+    "ready_ms": 962,
+    "resumed": true,
+    "history_len": 5,
+    "repeat_question_play_ms_after_reconnect": 2049,
+    "repeated_text": "Who invited you, and what does that company do?",
+    "next_turn_n1_ms": 3717.9,
+    "next_turn_ok": true
+   },
+   "upstream_drop": {
+    "applicable": true,
+    "reconnected_ms": 3370,
+    "next_turn_n1_ms": 4211.3,
+    "next_turn_ok": true
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 3.4515,
+   "realtime_lo": 1.3442,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0153,
+   "total_hi": 3.4668,
+   "total_lo": 1.3595
+  }
+ },
+ {
+  "file": "20261207-212325-pipeline-live+gpt-4o-mini-tts-zh-relay.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "zh",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 19.9,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 3094,
+    "p95": 3445,
+    "max": 4055,
+    "min": 2888
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "35/36",
+    "zh": "10/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 502,
+    "2 识别": 1046,
+    "3 控制层": 945,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 528,
+    "6 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 62,
+    "p95": 63,
+    "max": 64,
+    "min": 57
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "overlong": {
+   "took_over": 4,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 4,
+    "median": 2866,
+    "p95": 3422,
+    "max": 3422,
+    "min": 2779
+   }
+  },
+  "reconnect": {
+   "browser_drop_5s": {
+    "reconnect_ready_ms": null,
+    "ready_ms": 1098,
+    "resumed": true,
+    "history_len": 5,
+    "repeat_question_play_ms_after_reconnect": 1651,
+    "repeated_text": "请问这次是谁邀请您的？对方是一家什么样的公司？",
+    "next_turn_n1_ms": 3068.1,
+    "next_turn_ok": true
+   },
+   "upstream_drop": {
+    "applicable": true,
+    "reconnected_ms": 3245,
+    "next_turn_n1_ms": 2986.1,
+    "next_turn_ok": true
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.1034,
+   "tts": 0.0806,
+   "ctrl": 0.0156,
+   "total_hi": 0.1996,
+   "total_lo": 0.1996
+  }
+ },
+ {
+  "file": "20261207-212611-free-gpt-realtime-2.1-zh-relay.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "zh",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.2,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 2158,
+    "p95": 2595,
+    "max": 2810,
+    "min": 1788
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "34/36",
+    "zh": "9/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 1040,
+    "2 模型开口": 1081,
+    "3 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [
+    "realtime:Conversation already has an active response in progress: res"
+   ],
+   "said_verbatim": null
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 19,
+    "median": 451,
+    "p95": 707,
+    "max": 709,
+    "min": 384
+   },
+   "not_stopped": 1,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 1.6631,
+   "realtime_lo": 0.5548,
+   "asr": 0.0788,
+   "tts": 0.0,
+   "ctrl": 0.0211,
+   "total_hi": 1.763,
+   "total_lo": 0.6547
+  }
+ },
+ {
+  "file": "20261207-213032-realtime-gpt-realtime-2.1-zh-relay.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "zh",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 19.8,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 4426,
+    "p95": 5020,
+    "max": 5104,
+    "min": 3582
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "28/36",
+    "zh": "5/11",
+    "mix": "5/6",
+    "accent": "7/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 1031,
+    "2 模型给出转写并调用工具": 783,
+    "3 控制层": 928,
+    "4 开口（模型说话或合成首包）": 1642,
+    "5 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": "31/31"
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 487,
+    "p95": 740,
+    "max": 752,
+    "min": 391
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 2.9975,
+   "realtime_lo": 1.056,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0153,
+   "total_hi": 3.0128,
+   "total_lo": 1.0713
+  }
+ },
+ {
+  "file": "20261207-213346-free-gpt-realtime-2.1-en-relay-scenario.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 22.6,
+  "scenario": {
+   "turns": 20,
+   "judged": 20,
+   "n1_ms": {
+    "n": 20,
+    "median": 1810,
+    "p95": 2197,
+    "max": 2272,
+    "min": 1194
+   },
+   "off_list": 2,
+   "missed_follow_up": 3,
+   "off_policy": 0,
+   "over_20_words": 0,
+   "supervisor_corrections": 10
+  },
+  "cost_usd": {
+   "realtime_hi": 0.5167,
+   "realtime_lo": 0.2781,
+   "asr": 0.0377,
+   "tts": 0.0,
+   "ctrl": 0.0074,
+   "total_hi": 0.5618,
+   "total_lo": 0.3231
+  }
+ },
+ {
+  "file": "20261207-213604-pipeline-live+gpt-4o-mini-tts-en-relay-eager200.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "eager_ms": 200,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 21.5,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 2815,
+    "p95": 3572,
+    "max": 4121,
+    "min": 2538
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "11/11",
+    "all": "34/36",
+    "zh": "9/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 218,
+    "2 识别": 1076,
+    "3 控制层": 920,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 509,
+    "6 中转到浏览器开始播放": 7
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0589,
+   "tts": 0.034,
+   "ctrl": 0.0086,
+   "total_hi": 0.1015,
+   "total_lo": 0.1015
+  }
+ },
+ {
+  "file": "20261207-213757-free-gpt-realtime-2.1-en-relay-stability.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.1,
+  "stability": [
+   {
+    "turns": 53,
+    "n1_ms": {
+     "n": 53,
+     "median": 2085,
+     "p95": 2856,
+     "max": 4694,
+     "min": 1088
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 4,
+    "first_third_median": 2133,
+    "last_third_median": 2100,
+    "duration_s": 603,
+    "cost": {
+     "realtime_hi": 3.6604,
+     "realtime_lo": 0.7098,
+     "asr": 0.0978,
+     "tts": 0.0,
+     "ctrl": 0.0413,
+     "total_hi": 3.7995,
+     "total_lo": 0.8488
+    },
+    "cost_per_5min_usd": [
+     0.422,
+     1.89
+    ]
+   },
+   {
+    "turns": 58,
+    "n1_ms": {
+     "n": 58,
+     "median": 2142,
+     "p95": 2746,
+     "max": 3364,
+     "min": 1035
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 1,
+    "first_third_median": 2031,
+    "last_third_median": 2084,
+    "duration_s": 605,
+    "cost": {
+     "realtime_hi": 4.2467,
+     "realtime_lo": 0.7095,
+     "asr": 0.1054,
+     "tts": 0.0,
+     "ctrl": 0.0335,
+     "total_hi": 4.3857,
+     "total_lo": 0.8485
+    },
+    "cost_per_5min_usd": [
+     0.421,
+     2.175
+    ]
+   }
+  ],
+  "cost_usd": {
+   "realtime_hi": 7.9072,
+   "realtime_lo": 1.4193,
+   "asr": 0.2032,
+   "tts": 0.0,
+   "ctrl": 0.0748,
+   "total_hi": 8.1851,
+   "total_lo": 1.6973
+  }
+ },
+ {
+  "file": "20261207-213948-realtime-gpt-realtime-2.1-en-relay-hybrid.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "speak": "tts",
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.9,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 4167,
+    "p95": 4992,
+    "max": 5831,
+    "min": 2794
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "34/36",
+    "zh": "9/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 995,
+    "2 模型给出转写并调用工具": 1604,
+    "3 控制层": 951,
+    "4 开口（模型说话或合成首包）": 506,
+    "5 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 452,
+    "p95": 745,
+    "max": 747,
+    "min": 364
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "server",
+   "upstream_closed": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 1.8163,
+   "realtime_lo": 0.4633,
+   "asr": 0.0,
+   "tts": 0.0596,
+   "ctrl": 0.015,
+   "total_hi": 1.8909,
+   "total_lo": 0.5379
+  }
+ },
+ {
+  "file": "20261207-214207-pipeline-whisper-large-v3+gpt-4o-mini-tts-en-relay.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "whisper-large-v3+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 21.7,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 3080,
+    "p95": 3853,
+    "max": 4109,
+    "min": 2456
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "35/36",
+    "zh": "10/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 502,
+    "2 识别": 1025,
+    "3 控制层": 948,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 508,
+    "6 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0052,
+   "tts": 0.034,
+   "ctrl": 0.0085,
+   "total_hi": 0.0477,
+   "total_lo": 0.0477
+  }
+ },
+ {
+  "file": "20261207-214816-pipeline-live+gpt-4o-mini-tts-en-relay-scenario.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.2,
+  "scenario": {
+   "turns": 20,
+   "judged": 20,
+   "n1_ms": {
+    "n": 19,
+    "median": 3260,
+    "p95": 17446,
+    "max": 18502,
+    "min": 2824
+   },
+   "off_list": 2,
+   "missed_follow_up": 1,
+   "off_policy": 1,
+   "over_20_words": 0,
+   "supervisor_corrections": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0374,
+   "tts": 0.0221,
+   "ctrl": 0.0053,
+   "total_hi": 0.0648,
+   "total_lo": 0.0648
+  }
+ },
+ {
+  "file": "20261207-214846-realtime-gpt-realtime-2.1-en-relay-floor.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "speak": "tts",
+   "ctrl": "instant",
+   "tts_cache": true,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 31.1,
+  "latency": {
+   "n1_ms": {
+    "n": 29,
+    "median": 1770,
+    "p95": 3487,
+    "max": 4115,
+    "min": 1496
+   },
+   "no_response": 1,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "33/36",
+    "zh": "8/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 986,
+    "2 模型给出转写并调用工具": 742,
+    "3 控制层": 0,
+    "4 开口（模型说话或合成首包）": 0,
+    "5 中转到浏览器开始播放": 13
+   },
+   "upstream_closed": 0,
+   "errors": [
+    "realtime:Conversation already has an active response in progress: res"
+   ],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 1.2023,
+   "realtime_lo": 0.2093,
+   "asr": 0.0,
+   "tts": 0.0073,
+   "ctrl": 0.0,
+   "total_hi": 1.2096,
+   "total_lo": 0.2166
+  }
+ },
+ {
+  "file": "20261207-215444-realtime-gpt-realtime-2.1-en-relay-scenario.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 21,
+  "scenario": {
+   "turns": 20,
+   "judged": 20,
+   "n1_ms": {
+    "n": 19,
+    "median": 11281,
+    "p95": 14754,
+    "max": 18621,
+    "min": 3991
+   },
+   "off_list": 1,
+   "missed_follow_up": 1,
+   "off_policy": 2,
+   "over_20_words": 0,
+   "supervisor_corrections": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 0.6719,
+   "realtime_lo": 0.4616,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0057,
+   "total_hi": 0.6776,
+   "total_lo": 0.4673
+  }
+ },
+ {
+  "file": "20261207-215705-pipeline-live+gpt-4o-mini-tts-en-relay-bargelocal.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "local",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.3,
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 40,
+    "p95": 40,
+    "max": 40,
+    "min": 40
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "local",
+   "upstream_closed": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0227,
+   "tts": 0.025,
+   "ctrl": 0.0065,
+   "total_hi": 0.0541,
+   "total_lo": 0.0541
+  }
+ },
+ {
+  "file": "20261207-215827-free-gpt-realtime-2.1-en-relay-overlong.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 22.1,
+  "overlong": {
+   "took_over": 2,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 2,
+    "median": 1556,
+    "p95": 1649,
+    "max": 1649,
+    "min": 1462
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 0.18,
+   "realtime_lo": 0.1274,
+   "asr": 0.0156,
+   "tts": 0.0,
+   "ctrl": 0.0014,
+   "total_hi": 0.197,
+   "total_lo": 0.1444
+  }
+ },
+ {
+  "file": "20261207-215953-free-gpt-realtime-2.1-en-relay-sil200.json",
+  "period": "晚间",
+  "config": "free",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 200,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 25.6,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 1794,
+    "p95": 2408,
+    "max": 4688,
+    "min": 822
+   },
+   "no_response": 0,
+   "early_starts": 7,
+   "ws_ping_ms": 1,
+   "key_facts": {
+    "en": "10/11",
+    "all": "29/36",
+    "zh": "7/11",
+    "mix": "4/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 741,
+    "2 模型开口": 1004,
+    "3 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [
+    "realtime:Conversation already has an active response in progress: res"
+   ],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 2.0328,
+   "realtime_lo": 0.5423,
+   "asr": 0.0589,
+   "tts": 0.0,
+   "ctrl": 0.0193,
+   "total_hi": 2.111,
+   "total_lo": 0.6205
+  }
+ },
+ {
+  "file": "20261207-220142-pipeline-live+gpt-4o-mini-tts-en-relay-stability.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 18.7,
+  "stability": [
+   {
+    "turns": 45,
+    "n1_ms": {
+     "n": 45,
+     "median": 3063,
+     "p95": 16314,
+     "max": 19924,
+     "min": 2839
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 0,
+    "first_third_median": 3848,
+    "last_third_median": 3050,
+    "duration_s": 613,
+    "cost": {
+     "realtime_hi": 0.0,
+     "realtime_lo": 0.0,
+     "asr": 0.0805,
+     "tts": 0.0525,
+     "ctrl": 0.0129,
+     "total_hi": 0.1459,
+     "total_lo": 0.1459
+    },
+    "cost_per_5min_usd": [
+     0.071,
+     0.071
+    ]
+   },
+   {
+    "turns": 51,
+    "n1_ms": {
+     "n": 51,
+     "median": 3024,
+     "p95": 3216,
+     "max": 3839,
+     "min": 2835
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 0,
+    "first_third_median": 2989,
+    "last_third_median": 3036,
+    "duration_s": 603,
+    "cost": {
+     "realtime_hi": 0.0,
+     "realtime_lo": 0.0,
+     "asr": 0.0918,
+     "tts": 0.057,
+     "ctrl": 0.0147,
+     "total_hi": 0.1635,
+     "total_lo": 0.1635
+    },
+    "cost_per_5min_usd": [
+     0.081,
+     0.081
+    ]
+   }
+  ],
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.1723,
+   "tts": 0.1095,
+   "ctrl": 0.0276,
+   "total_hi": 0.3094,
+   "total_lo": 0.3094
+  }
+ },
+ {
+  "file": "20261207-220420-realtime-gpt-realtime-2.1-en-relay-bargelocal.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "local",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 19.4,
+  "barge": {
+   "n2_ms": {
+    "n": 20,
+    "median": 40,
+    "p95": 40,
+    "max": 40,
+    "min": 40
+   },
+   "not_stopped": 0,
+   "tries": 20,
+   "mode": "local",
+   "upstream_closed": 0
+  },
+  "cost_usd": {
+   "realtime_hi": 0.7822,
+   "realtime_lo": 0.2907,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0068,
+   "total_hi": 0.789,
+   "total_lo": 0.2976
+  }
+ },
+ {
+  "file": "20261207-220758-realtime-gpt-realtime-2.1-en-relay-stability.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 19.7,
+  "stability": [
+   {
+    "turns": 45,
+    "n1_ms": {
+     "n": 45,
+     "median": 5777,
+     "p95": 8144,
+     "max": 9086,
+     "min": 3539
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 5,
+    "first_third_median": 4356,
+    "last_third_median": 6701,
+    "duration_s": 616,
+    "cost": {
+     "realtime_hi": 5.0036,
+     "realtime_lo": 2.0287,
+     "asr": 0.0,
+     "tts": 0.0,
+     "ctrl": 0.0135,
+     "total_hi": 5.0171,
+     "total_lo": 2.0422
+    },
+    "cost_per_5min_usd": [
+     0.995,
+     2.443
+    ]
+   },
+   {
+    "turns": 47,
+    "n1_ms": {
+     "n": 47,
+     "median": 4797,
+     "p95": 6503,
+     "max": 14344,
+     "min": 3818
+    },
+    "no_response": 0,
+    "ws_closed": 0,
+    "upstream_closed": 0,
+    "errors": 0,
+    "first_third_median": 4260,
+    "last_third_median": 5275,
+    "duration_s": 610,
+    "cost": {
+     "realtime_hi": 5.462,
+     "realtime_lo": 1.7287,
+     "asr": 0.0,
+     "tts": 0.0,
+     "ctrl": 0.0133,
+     "total_hi": 5.4753,
+     "total_lo": 1.7419
+    },
+    "cost_per_5min_usd": [
+     0.857,
+     2.693
+    ]
+   }
+  ],
+  "cost_usd": {
+   "realtime_hi": 10.4657,
+   "realtime_lo": 3.7574,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0268,
+   "total_hi": 10.4924,
+   "total_lo": 3.7841
+  }
+ },
+ {
+  "file": "20261207-222223-pipeline-live+gpt-4o-mini-tts-en-relay-overlong.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 18.6,
+  "overlong": {
+   "took_over": 4,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 4,
+    "median": 2749,
+    "p95": 3443,
+    "max": 3443,
+    "min": 2545
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0264,
+   "tts": 0.0066,
+   "ctrl": 0.0,
+   "total_hi": 0.0329,
+   "total_lo": 0.0329
+  }
+ },
+ {
+  "file": "20261207-222452-pipeline-live+gpt-4o-mini-tts-en-relay-floor.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "eager_ms": 200,
+   "ctrl": "instant",
+   "tts_cache": true,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 20.1,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 1256,
+    "p95": 1701,
+    "max": 1966,
+    "min": 1179
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "34/36",
+    "zh": "9/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 204,
+    "2 识别": 1042,
+    "3 控制层": 0,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 0,
+    "6 中转到浏览器开始播放": 11
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0587,
+   "tts": 0.0067,
+   "ctrl": 0.0,
+   "total_hi": 0.0654,
+   "total_lo": 0.0654
+  }
+ },
+ {
+  "file": "20261207-222847-realtime-gpt-realtime-2.1-en-relay-mergefix.json",
+  "period": "晚间",
+  "config": "realtime",
+  "vendor": "gpt-realtime-2.1",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 500,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 18.9,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 4623,
+    "p95": 5886,
+    "max": 7299,
+    "min": 3558
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "11/11",
+    "all": "36/36",
+    "zh": "11/11",
+    "mix": "6/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 服务端判定说完": 1000,
+    "2 模型给出转写并调用工具": 818,
+    "3 控制层": 895,
+    "4 开口（模型说话或合成首包）": 1787,
+    "5 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": "28/30"
+  },
+  "overlong": {
+   "took_over": 4,
+   "tries": 4,
+   "decide_to_speak_ms": {
+    "n": 4,
+    "median": 2421,
+    "p95": 2722,
+    "max": 2722,
+    "min": 2255
+   }
+  },
+  "cost_usd": {
+   "realtime_hi": 2.5739,
+   "realtime_lo": 0.9762,
+   "asr": 0.0,
+   "tts": 0.0,
+   "ctrl": 0.0086,
+   "total_hi": 2.5824,
+   "total_lo": 0.9847
+  }
+ },
+ {
+  "file": "20261207-223002-pipeline-live+gpt-4o-mini-tts-en-relay-sil300eager150.json",
+  "period": "晚间",
+  "config": "pipeline",
+  "vendor": "live+gpt-4o-mini-tts",
+  "lang": "en",
+  "variant": {
+   "silence_ms": 300,
+   "eager_ms": 150,
+   "barge_mode": "server",
+   "interrupt": "none"
+  },
+  "net_tcp_ms": 18.4,
+  "latency": {
+   "n1_ms": {
+    "n": 30,
+    "median": 2845,
+    "p95": 3406,
+    "max": 3719,
+    "min": 2496
+   },
+   "no_response": 0,
+   "early_starts": 0,
+   "ws_ping_ms": 0,
+   "key_facts": {
+    "en": "10/11",
+    "all": "33/36",
+    "zh": "10/11",
+    "mix": "5/6",
+    "accent": "8/8"
+   },
+   "breakdown_ms": {
+    "1 等静音判定（含提前开工前的等待）": 160,
+    "2 识别": 1086,
+    "3 控制层": 952,
+    "4 等静音满（提前开工时）": 0,
+    "5 合成首包": 495,
+    "6 中转到浏览器开始播放": 6
+   },
+   "upstream_closed": 0,
+   "errors": [],
+   "said_verbatim": null
+  },
+  "cost_usd": {
+   "realtime_hi": 0.0,
+   "realtime_lo": 0.0,
+   "asr": 0.0598,
+   "tts": 0.0348,
+   "ctrl": 0.0086,
+   "total_hi": 0.1032,
+   "total_lo": 0.1032
+  }
+ }
+]

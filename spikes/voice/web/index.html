@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>S1 语音延迟实测</title>
+<style>
+  body { font: 14px/1.5 -apple-system, "PingFang SC", sans-serif; margin: 24px; max-width: 900px; }
+  label { margin-right: 12px; } input, select { margin-left: 4px; }
+  #log { white-space: pre-wrap; font: 12px/1.4 ui-monospace, monospace; border: 1px solid #ccc; padding: 8px; height: 360px; overflow: auto; margin-top: 12px; }
+  .row { margin: 8px 0; } button { padding: 4px 12px; }
+  #state { font-weight: 600; }
+</style>
+</head>
+<body>
+<h2>S1 语音延迟实测（一次性验证页面）</h2>
+<p>手动试用：戴耳机，选好配置后点"开始"，对着麦克风回答面试官的问题；面试官说话时可以插话。下方显示每轮的 N1（说完到开始回应）和 N2（插话到停止播放）。自动测量由 <code>run_bench.py</code> 驱动本页，不需要手动操作。</p>
+<div class="row">
+  <label>配置<select id="config"><option value="realtime">配置一：实时模型 + 工具调用</option><option value="pipeline">配置二：识别 + 控制层 + 合成</option></select></label>
+  <label>语言<select id="lang"><option value="en">英文</option><option value="zh">中文</option></select></label>
+  <label>识别（仅配置二）<select id="asr"><option>live</option><option>whisper-large-v3</option><option>whisper-1</option></select></label>
+</div>
+<div class="row">
+  <label>静音判定 ms<input id="silence_ms" value="500" size="5"></label>
+  <label>抢跑 ms（仅配置二）<input id="eager_ms" value="500" size="5"></label>
+  <label>回答超过多少秒打断<input id="max_answer_s" value="20" size="4"></label>
+  <label><input type="checkbox" id="local" checked>浏览器本地打断</label>
+</div>
+<div class="row"><button id="start">开始</button> <button id="stop">结束</button> 状态：<span id="state">未连接</span></div>
+<div id="log"></div>
+
+<script>
+// 所有时间点都是浏览器端的时刻（毫秒，epoch），与中转同机，可直接和中转回传的时刻相减。
+const T = () => performance.timeOrigin + performance.now();
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const LOUD = 400;      // 与中转一致的能量阈值（16 位均方根）
+const spike = window.spike = {
+  events: [], ctx: null, ws: null, sid: null, localBarge: false,
+  S: { inSpeech: false, loudRun: 0, speechStart: 0, lastLoudEnd: 0, clipSrc: null, stopClipOnPlay: false },
+  P: { next: 0, srcs: new Set(), pending: null, accept: false, rid: 0, ended: true },
+  clipCache: {},
+};
+function ev(type, d) { const e = Object.assign({ type, t: T() }, d || {}); spike.events.push(e); uiLog(e); return e; }
+function send(obj) { if (spike.ws && spike.ws.readyState === 1) spike.ws.send(JSON.stringify(obj)); }
+const playing = spike.playing = () => spike.P.srcs.size > 0;
+
+const WORKLET = `
+class Cap extends AudioWorkletProcessor {
+  constructor() { super(); this.buf = new Int16Array(480); this.n = 0; }
+  push(v) { this.buf[this.n++] = Math.max(-1, Math.min(1, v)) * 32767; if (this.n === 480) { this.port.postMessage(this.buf.slice().buffer); this.n = 0; } }
+  process(inputs) {
+    const ch = inputs[0] && inputs[0][0];
+    if (ch) for (let i = 0; i < ch.length; i++) this.push(ch[i]);
+    else for (let i = 0; i < 128; i++) this.push(0);     // 没有输入时也持续送静音，服务端才能判定说完
+    return true;
+  }
+}
+registerProcessor('cap', Cap);`;
+
+async function initAudio() {
+  if (spike.ctx) return;
+  const ctx = spike.ctx = new AudioContext({ sampleRate: 24000 });
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' })));
+  spike.micBus = ctx.createGain();
+  const cap = new AudioWorkletNode(ctx, 'cap');
+  spike.micBus.connect(cap);
+  const mute = ctx.createGain(); mute.gain.value = 0; cap.connect(mute); mute.connect(ctx.destination);
+  spike.outGain = ctx.createGain(); spike.outGain.connect(ctx.destination);
+  cap.port.onmessage = onFrame;
+  await ctx.resume();
+}
+
+// 采到一帧（20 毫秒）：做能量检测，然后原样发给中转。"说完"的时刻取最后一个有声帧的结束时刻。
+function onFrame(e) {
+  const t = T(), S = spike.S, a = new Int16Array(e.data);
+  let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * a[i];
+  const loud = Math.sqrt(s / a.length) > LOUD;
+  if (loud) {
+    S.loudRun++;
+    if (!S.inSpeech && S.loudRun >= 2) {
+      S.inSpeech = true; S.speechStart = t - 20 * S.loudRun;      // 第一个有声帧的起点
+      ev('speech_start', { t: S.speechStart, detected_at: t, was_playing: playing() });
+      if (spike.localBarge && playing()) { stopPlayback('local'); send({ type: 'barge' }); }
+    }
+    S.lastLoudEnd = t;
+  } else {
+    S.loudRun = 0;
+    if (S.inSpeech && t - S.lastLoudEnd > 300) { S.inSpeech = false; ev('speech_end', { t: S.lastLoudEnd }); }
+  }
+  if (spike.ws && spike.ws.readyState === 1) spike.ws.send(e.data);
+}
+
+function onAudio(buf) {
+  const P = spike.P, ctx = spike.ctx;
+  if (!P.accept) return;                       // 已被打断的那段回应，迟到的音频丢掉
+  const i16 = new Int16Array(buf.slice(0, buf.byteLength >> 1 << 1));
+  if (!i16.length) return;
+  const ab = ctx.createBuffer(1, i16.length, 24000), f = ab.getChannelData(0);
+  for (let i = 0; i < i16.length; i++) f[i] = i16[i] / 32768;
+  const src = ctx.createBufferSource(); src.buffer = ab; src.connect(spike.outGain);
+  const startAt = Math.max(ctx.currentTime + 0.005, P.next);
+  src.start(startAt); P.next = startAt + ab.duration; P.srcs.add(src);
+  src.onended = () => { P.srcs.delete(src); if (!P.srcs.size && P.ended && P.accept) { P.accept = false; ev('play_stop', { reason: 'end', rid: P.rid }); send({ type: 'playback_end' }); setState('聆听中'); } };
+  if (P.pending) {
+    const meta = P.pending; P.pending = null;
+    const tPlay = T() + (startAt - ctx.currentTime) * 1000;      // 第一帧开始播放的时刻
+    const S = spike.S;
+    ev('play_start', { t: tPlay, rid: P.rid, last_loud_end: S.lastLoudEnd, n1: tPlay - S.lastLoudEnd, clip_playing: !!S.clipSrc, meta });
+    setState('说话中');
+    if (S.stopClipOnPlay) stopClip();
+  }
+}
+function stopPlayback(reason) {
+  const P = spike.P;
+  if (!P.accept && !P.srcs.size) return;
+  for (const s of P.srcs) { s.onended = null; try { s.stop(); } catch (_) {} }
+  P.srcs.clear(); P.next = 0; P.accept = false; P.pending = null;
+  ev('play_stop', { reason, rid: P.rid, since_speech_start: T() - spike.S.speechStart });
+  setState('聆听中');
+}
+
+spike.connect = async function (config, params) {
+  await initAudio();
+  const q = new URLSearchParams(params || {});
+  if (spike.sid) q.set('sid', spike.sid);
+  spike.localBarge = q.get('barge') === 'local';
+  const t0 = T();
+  const ws = spike.ws = new WebSocket(`ws://${location.host}/ws/${config}?${q}`);
+  ws.binaryType = 'arraybuffer';
+  spike.pings = {};
+  return await new Promise((resolve, reject) => {
+    ws.onmessage = m => {
+      if (typeof m.data !== 'string') return onAudio(m.data);
+      const d = JSON.parse(m.data), P = spike.P;
+      if (d.type === 'audio_start') { P.accept = true; P.ended = false; P.rid = d.rid; P.pending = d; P.next = 0; }
+      else if (d.type === 'audio_end') { P.ended = true; if (!P.srcs.size && P.accept) { P.accept = false; ev('play_stop', { reason: 'end', rid: P.rid }); send({ type: 'playback_end' }); } }
+      else if (d.type === 'clear') stopPlayback('clear');
+      else if (d.type === 'pong') { const p = spike.pings[d.id]; if (p) p(T()); }
+      else if (d.type === 'ready') { spike.sid = d.sid; ev('ready', { connect_ms: T() - t0, resumed: d.resumed, history_len: d.history_len }); resolve(d); }
+      else ev(d.type, { d });
+    };
+    ws.onclose = () => { ev('ws_close'); setState('未连接'); };
+    ws.onerror = () => reject(new Error('ws error'));
+  });
+};
+spike.drop = function () { if (spike.ws) spike.ws.close(); stopPlayback('drop'); };
+spike.ping = async function () {
+  const id = Math.random().toString(36).slice(2), t0 = T();
+  const t1 = await new Promise(r => { spike.pings[id] = r; send({ type: 'ping', id }); setTimeout(() => r(null), 3000); });
+  return t1 === null ? null : t1 - t0;
+};
+spike.waitFor = async function (pred, fromIdx, timeoutMs) {
+  const end = T() + timeoutMs;
+  for (let i = fromIdx; ;) {
+    for (; i < spike.events.length; i++) if (pred(spike.events[i])) return spike.events[i];
+    if (T() > end) return null;
+    await sleep(10);
+  }
+};
+spike.waitIdle = async function (timeoutMs) {
+  const end = T() + (timeoutMs || 30000);
+  while ((playing() || spike.P.accept) && T() < end) await sleep(20);
+  return !playing();
+};
+
+async function loadClip(url) {
+  if (!spike.clipCache[url]) spike.clipCache[url] = await spike.ctx.decodeAudioData(await (await fetch(url)).arrayBuffer());
+  return spike.clipCache[url];
+}
+function stopClip() { const s = spike.S.clipSrc; if (s) { try { s.stop(); } catch (_) {} } }
+// 把一段音频当作麦克风输入送进采集链路（不经过扬声器和真实麦克风）
+spike.playClip = async function (url, opts) {
+  const buf = await loadClip(url), S = spike.S;
+  const src = spike.ctx.createBufferSource(); src.buffer = buf; src.connect(spike.micBus);
+  S.clipSrc = src; S.stopClipOnPlay = !!(opts && opts.stopOnPlay);
+  const t_start = T();
+  src.start();
+  await new Promise(r => { src.onended = r; });
+  S.clipSrc = null; S.stopClipOnPlay = false;
+  return { t_start, t_end: T(), full_ms: buf.duration * 1000 };
+};
+
+// 一轮响应延迟测量：放一条回答，等面试官的回应开始播放，再等它播完
+spike.turn = async function (url, opts) {
+  opts = opts || {};
+  await spike.waitIdle();
+  await sleep(300);
+  const i0 = spike.events.length;
+  const clip = await spike.playClip(url, opts);
+  await sleep(30);
+  const lastLoud = spike.S.lastLoudEnd;
+  const ps = await spike.waitFor(e => e.type === 'play_start' && (opts.stopOnPlay || e.t > lastLoud), i0, opts.timeoutMs || 20000);
+  if (ps) await spike.waitFor(e => e.type === 'play_stop' && e.rid === ps.rid, i0, 40000);
+  const evs = spike.events.slice(i0);
+  return { clip, last_loud_end: lastLoud, play_start: ps, n1: ps ? ps.t - lastLoud : null,
+           early_starts: evs.filter(e => e.type === 'play_start' && e.t <= lastLoud).length, events: evs };
+};
+
+// 一次打断测量：面试官开始播放 delayMs 后注入一条短句，量"语音开始 → 播放停止"
+spike.barge = async function (url, delayMs) {
+  const end = T() + 25000;
+  while (!playing() && T() < end) await sleep(10);
+  if (!playing()) return { fail: 'no_playback' };
+  const ps = [...spike.events].reverse().find(e => e.type === 'play_start');
+  while (T() < ps.t + delayMs) await sleep(5);
+  if (!playing()) return { fail: 'ended_before_barge', play_start: ps };
+  const i0 = spike.events.length;
+  const clipP = spike.playClip(url);
+  const ss = await spike.waitFor(e => e.type === 'speech_start', i0, 4000);
+  const stop = ss ? await spike.waitFor(e => e.type === 'play_stop' && e.rid === ps.rid, i0, 4000) : null;
+  const clip = await clipP;
+  await sleep(30);
+  const lastLoud = spike.S.lastLoudEnd;
+  const next = await spike.waitFor(e => e.type === 'play_start' && e.t > lastLoud, i0, 20000);   // 对这句插话的回应
+  return { play_start: ps, speech_start: ss, stop, n2: ss && stop ? stop.t - ss.t : null,
+           stopped: !!(stop && stop.reason !== 'end'), reason: stop && stop.reason, next_play_start: next, clip, events: spike.events.slice(i0) };
+};
+
+// ---------- 手动试用的界面 ----------
+const $ = id => document.getElementById(id);
+function setState(s) { $('state').textContent = s; }
+function uiLog(e) {
+  let line = null;
+  if (e.type === 'play_start') line = `面试官开口  N1=${Math.round(e.n1)}ms  「${e.meta.text || ''}」` + (e.meta.transcript ? `\n    识别到：${e.meta.transcript}` : '');
+  else if (e.type === 'play_stop' && e.reason !== 'end') line = `播放被打断（${e.reason}） N2=${Math.round(e.since_speech_start)}ms`;
+  else if (e.type === 'error') line = `出错：${JSON.stringify(e.d)}`;
+  else if (e.type === 'ready') line = `已连接，用时 ${Math.round(e.connect_ms)}ms`;
+  else if (e.type === 'ws_close') line = '连接已断开';
+  if (line) { const l = $('log'); l.textContent += new Date().toLocaleTimeString() + ' ' + line + '\n'; l.scrollTop = l.scrollHeight; }
+}
+$('start').onclick = async () => {
+  await initAudio();
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } });
+  spike.ctx.createMediaStreamSource(stream).connect(spike.micBus);
+  const p = { lang: $('lang').value, silence_ms: $('silence_ms').value, max_answer_s: $('max_answer_s').value };
+  if ($('config').value === 'pipeline') { p.asr = $('asr').value; p.eager_ms = $('eager_ms').value; }
+  if ($('local').checked) p.barge = 'local';
+  spike.sid = null;
+  await spike.connect($('config').value, p);
+  setState('聆听中');
+};
+$('stop').onclick = () => spike.drop();
+</script>
+</body>
+</html>
