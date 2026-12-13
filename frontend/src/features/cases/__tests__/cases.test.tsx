@@ -53,6 +53,46 @@ test('首页就是个案列表', async () => {
   expect(screen.getByText(/还有 1 份材料没有确认/)).toBeInTheDocument()
 })
 
+test('删除个案：确认后调用删除接口并刷新列表', async () => {
+  let deleted = false
+  const { calls } = mockApi({
+    'GET /api/notifications': noNotifications,
+    'GET /api/cases': () => ({
+      body: deleted ? { items: [], total: 0 } : { items: [aCase()], total: 1 },
+    }),
+    'DELETE /api/cases/c1': () => {
+      deleted = true
+      return { status: 204 }
+    },
+  })
+  renderApp({ features: [feature], route: '/' })
+  await screen.findByText('陈明远')
+  const user = userEvent.setup()
+  await user.click(screen.getByRole('button', { name: /删除/ }))
+  expect(await screen.findByText(/不能恢复/)).toBeInTheDocument()
+  await user.click(screen.getByRole('button', { name: '确定删除' }))
+  await waitFor(() => expect(screen.queryByText('陈明远')).not.toBeInTheDocument())
+  expect(calls.some((c) => c.method === 'DELETE' && c.path === '/api/cases/c1')).toBe(true)
+})
+
+test('删除个案被拒绝时显示后端的中文信息', async () => {
+  mockApi({
+    'GET /api/notifications': noNotifications,
+    'GET /api/cases': { body: { items: [aCase()], total: 1 } },
+    'DELETE /api/cases/c1': {
+      status: 409,
+      body: { code: 'conflict', message: '这个个案还有任务正在处理中，请等处理完再删除' },
+    },
+  })
+  renderApp({ features: [feature], route: '/' })
+  await screen.findByText('陈明远')
+  const user = userEvent.setup()
+  await user.click(screen.getByRole('button', { name: /删除/ }))
+  await user.click(await screen.findByRole('button', { name: '确定删除' }))
+  expect(await screen.findByText(/任务正在处理中/)).toBeInTheDocument()
+  expect(screen.getByText('陈明远')).toBeInTheDocument()
+})
+
 test('新建个案：填表后提交，然后进入个案页', async () => {
   const { calls } = mockApi({
     'GET /api/notifications': noNotifications,

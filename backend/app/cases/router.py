@@ -8,6 +8,7 @@ from fastapi import APIRouter
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 from sqlalchemy import func, select
 
+from app.cases.delete import delete_case
 from app.cases.status import STATUS_LABELS, Progress, load_progress, next_step
 from app.core.db import DbSession
 from app.core.domain_models import Case
@@ -151,3 +152,12 @@ async def update_case(case_id: uuid.UUID, body: CaseUpdate, db: DbSession) -> Ca
     _check_dates(case.planned_start, case.planned_end)
     await db.flush()
     return await _one(db, case)
+
+
+@router.delete("/{case_id}", status_code=204)
+async def remove_case(case_id: uuid.UUID, db: DbSession) -> None:
+    """删除个案，连同材料、原文件、预检、DS-160 核对、面试和评估一起删掉，不能恢复。"""
+    case = await db.get(Case, case_id)
+    if case is None:
+        raise not_found("个案不存在")
+    await delete_case(db, case)
