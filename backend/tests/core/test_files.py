@@ -34,9 +34,73 @@ async def test_local_storage_rejects_keys_outside_root(tmp_path):
 
 
 def test_allowed_types_cover_plan_list():
-    assert set(ALLOWED_CONTENT_TYPES) == {
+    assert set(ALLOWED_CONTENT_TYPES) >= {
         ".pdf", ".jpg", ".jpeg", ".png", ".doc", ".docx", ".xls", ".xlsx"
     }  # fmt: skip
+
+
+def _image(fmt: str) -> bytes:
+    import io
+
+    from PIL import Image
+
+    if fmt == "HEIF":
+        import pillow_heif
+
+        pillow_heif.register_heif_opener()
+    out = io.BytesIO()
+    Image.new("RGB", (8, 8), "red").save(out, format=fmt)
+    return out.getvalue()
+
+
+async def _upload(client, name: str, data: bytes):
+    return await client.post("/api/files", files={"file": (name, data, "application/octet-stream")})
+
+
+@pytest.mark.parametrize(
+    ("name", "fmt", "content_type"),
+    [
+        ("照片.HEIC", "HEIF", "image/heic"),
+        ("照片.webp", "WEBP", "image/webp"),
+        ("扫描.tif", "TIFF", "image/tiff"),
+        ("扫描.bmp", "BMP", "image/bmp"),
+        ("截图.gif", "GIF", "image/gif"),
+    ],
+)
+async def test_phone_and_scanner_image_formats_are_accepted(client, name, fmt, content_type):
+    r = await _upload(client, name, _image(fmt))
+    assert r.status_code == 201, r.text
+    assert r.json()["content_type"] == content_type
+
+
+async def test_plain_text_and_rtf_are_accepted(client):
+    r = await _upload(client, "行程.txt", "3 月 14 日出发".encode())
+    assert (r.status_code, r.json()["content_type"]) == (201, "text/plain")
+    r = await _upload(client, "邀请函.rtf", rb"{\rtf1\ansi Invitation}")
+    assert (r.status_code, r.json()["content_type"]) == (201, "application/rtf")
+    # 带 0 字节的不是文本文件
+    r = await _upload(client, "x.txt", b"abc\x00\x00def")
+    assert r.status_code == 415
+
+
+async def test_office_file_type_follows_its_content_not_its_name(client):
+    """WPS 等软件常把新版文件存成 .doc、把 RTF 存成 .doc：按内容认，不按扩展名。"""
+    import io
+
+    from docx import Document
+
+    out = io.BytesIO()
+    Document().save(out)
+    r = await _upload(client, "派遣函.doc", out.getvalue())
+    assert r.status_code == 201, r.text
+    assert r.json()["content_type"].endswith("wordprocessingml.document")
+
+    r = await _upload(client, "邀请函.doc", rb"{\rtf1\ansi Invitation}")
+    assert (r.status_code, r.json()["content_type"]) == (201, "application/rtf")
+
+    # 图片改成了 .doc 这种明显不符的，仍然拒收
+    r = await _upload(client, "x.doc", PDF_BYTES)
+    assert r.status_code == 415
 
 
 async def test_upload_then_download_roundtrip(client, make_case, db):

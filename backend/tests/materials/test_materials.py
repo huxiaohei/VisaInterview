@@ -1,6 +1,7 @@
 """材料：上传、自动归类和抽取、确认修正、改类型、替换保留旧版本。"""
 
 import shutil
+from pathlib import Path
 from uuid import uuid4
 
 from app.core.enums import JobStatus
@@ -19,6 +20,7 @@ from tests.materials.helpers import (
 )
 
 JOB = "materials.extract"
+FIXTURES = Path(__file__).parent / "fixtures"
 
 
 def by_key(material: dict) -> dict[str, dict]:
@@ -125,15 +127,88 @@ async def test_word_file_is_sent_as_text_with_known_values_masked(client, make_c
     assert "EK7203561" in m["text"]
 
 
-async def test_legacy_doc_fails_without_calling_model(client, make_case, fake_provider):
+async def test_legacy_doc_is_read_and_sent_as_text(client, make_case, fake_provider):
+    case = await make_case()
+    fake_provider.queue(model_reply("dispatch_letter", []))
+    m = await add_material(
+        client,
+        case.id,
+        name="派遣函.doc",
+        data=(FIXTURES / "legacy-word.doc").read_bytes(),
+        content_type="application/msword",
+    )
+    assert await run_once() is True
+    assert (await get(client, m["id"]))["status"] == "ready"
+    [part] = fake_provider.calls[0]["messages"][0].parts
+    assert isinstance(part, TextPart) and "兹派遣我司员工陈明远赴美参加会议。" in part.text
+
+
+async def test_broken_legacy_doc_fails_without_calling_model(client, make_case, fake_provider):
     case = await make_case()
     m = await add_material(
         client, case.id, name="旧.doc", data=OLE_BYTES, content_type="application/msword"
     )
     assert await run_once() is True
     m = await get(client, m["id"])
-    assert m["status"] == "failed" and "另存为" in m["error"]
+    assert m["status"] == "failed" and "损坏" in m["error"]
     assert fake_provider.calls == []
+
+
+async def test_phone_photo_in_heic_is_sent_as_jpeg(client, make_case, fake_provider):
+    import io
+
+    import pillow_heif
+    from PIL import Image
+
+    pillow_heif.register_heif_opener()
+    out = io.BytesIO()
+    Image.new("RGB", (60, 40), "white").save(out, format="HEIF")
+    case = await make_case()
+    m = await extracted(
+        client,
+        case,
+        fake_provider,
+        name="护照.HEIC",
+        data=out.getvalue(),
+        content_type="image/heic",
+    )
+    assert m["status"] == "ready"
+    sent = fake_provider.calls[0]["messages"][0].parts[0]
+    assert isinstance(sent, FilePart) and sent.content_type == "image/jpeg"
+
+
+async def test_network_failure_is_retried_later_then_reported_as_network(
+    client, db, make_case, fake_provider, freeze_time
+):
+    import httpx
+
+    case = await make_case()
+    m = await add_material(client, case.id)
+    for _ in range(MAX_ATTEMPTS):
+        fake_provider.queue(httpx.ConnectError("refused"), httpx.ConnectError("refused"))
+        assert await run_once() is True
+        freeze_time.tick(minutes=5)
+        if _ < MAX_ATTEMPTS - 1:
+            # 网络断了不马上判失败：材料保持识别中，任务过一会儿自动再试
+            assert (await get(client, m["id"]))["status"] == "processing"
+    m = await get(client, m["id"])
+    assert m["status"] == "failed"
+    assert "网络" in m["error"] and "重试" in m["error"]
+
+
+async def test_network_recovering_on_a_later_attempt_succeeds(
+    client, make_case, fake_provider, freeze_time
+):
+    import httpx
+
+    case = await make_case()
+    m = await add_material(client, case.id)
+    fake_provider.queue(httpx.ConnectError("refused"), httpx.ConnectError("refused"))
+    assert await run_once() is True
+    freeze_time.tick(minutes=5)
+    fake_provider.queue(model_reply("passport", PASSPORT_REPLY_FIELDS))
+    assert await run_once() is True
+    assert (await get(client, m["id"]))["status"] == "ready"
 
 
 async def test_model_failure_marks_material_failed_and_notifies(

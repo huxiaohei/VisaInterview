@@ -15,29 +15,74 @@ from app.core.models import File
 from app.core.storage import get_storage
 
 # 扩展名 → MIME。存进库里的 content_type 由扩展名决定，不信任浏览器报的类型。
+_DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+_XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+# 扩展名 → 类型。除了 PDF、图片、Word、Excel，也收手机照片（HEIC 等）、扫描件（TIFF 等）
+# 和纯文本、RTF：材料识别前会统一转成模型能读的格式（app/materials/textract.py）。
 ALLOWED_CONTENT_TYPES: dict[str, str] = {
     ".pdf": "application/pdf",
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
     ".png": "image/png",
+    ".heic": "image/heic",
+    ".heif": "image/heif",
+    ".webp": "image/webp",
+    ".gif": "image/gif",
+    ".bmp": "image/bmp",
+    ".tif": "image/tiff",
+    ".tiff": "image/tiff",
     ".doc": "application/msword",
-    ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ".docx": _DOCX,
     ".xls": "application/vnd.ms-excel",
-    ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    ".xlsx": _XLSX,
+    ".txt": "text/plain",
+    ".rtf": "application/rtf",
 }
 
 _OLE = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 _ZIP = b"PK\x03\x04"
-_MAGIC: dict[str, bytes] = {
-    ".pdf": b"%PDF-",
-    ".jpg": b"\xff\xd8\xff",
-    ".jpeg": b"\xff\xd8\xff",
-    ".png": b"\x89PNG\r\n\x1a\n",
-    ".doc": _OLE,
-    ".xls": _OLE,
-    ".docx": _ZIP,
-    ".xlsx": _ZIP,
+_RTF = b"{\\rtf"
+_MAGIC: dict[str, tuple[bytes, ...]] = {
+    ".pdf": (b"%PDF-",),
+    ".jpg": (b"\xff\xd8\xff",),
+    ".jpeg": (b"\xff\xd8\xff",),
+    ".png": (b"\x89PNG\r\n\x1a\n",),
+    ".gif": (b"GIF87a", b"GIF89a"),
+    ".bmp": (b"BM",),
+    ".tif": (b"II*\x00", b"MM\x00*"),
+    ".tiff": (b"II*\x00", b"MM\x00*"),
+    ".rtf": (_RTF,),
 }
+# Word、Excel 按内容认类型：WPS 等软件常把新版文件存成 .doc，或者把 RTF 存成 .doc。
+_OFFICE = {
+    ".doc": {_OLE: "application/msword", _ZIP: _DOCX, _RTF: "application/rtf"},
+    ".docx": {_ZIP: _DOCX, _OLE: "application/msword", _RTF: "application/rtf"},
+    ".xls": {_OLE: "application/vnd.ms-excel", _ZIP: _XLSX},
+    ".xlsx": {_ZIP: _XLSX, _OLE: "application/vnd.ms-excel"},
+}
+_HEIF_BRANDS = {b"heic", b"heix", b"hevc", b"hevx", b"heim", b"heis", b"mif1", b"msf1", b"avif"}
+
+
+def _sniff(ext: str, data: bytes) -> str | None:
+    """按文件内容确认类型；内容和扩展名对不上时返回 None。"""
+    if ext in _OFFICE:
+        for magic, content_type in _OFFICE[ext].items():
+            if data.startswith(magic):
+                return content_type
+        return None
+    if ext in (".heic", ".heif"):
+        ok = data[4:8] == b"ftyp" and data[8:12] in _HEIF_BRANDS
+        return ALLOWED_CONTENT_TYPES[ext] if ok else None
+    if ext == ".webp":
+        ok = data.startswith(b"RIFF") and data[8:12] == b"WEBP"
+        return ALLOWED_CONTENT_TYPES[ext] if ok else None
+    if ext == ".txt":
+        # 纯文本没有文件头：不含 0 字节（UTF-16 有 BOM 的除外）就算
+        ok = data.startswith((b"\xff\xfe", b"\xfe\xff")) or b"\x00" not in data[:65536]
+        return ALLOWED_CONTENT_TYPES[ext] if ok else None
+    return ALLOWED_CONTENT_TYPES[ext] if data.startswith(_MAGIC[ext]) else None
+
 
 _CHUNK = 1024 * 1024
 
@@ -71,7 +116,9 @@ async def save_upload(
     ext = PurePosixPath(filename).suffix.lower()
     if ext not in ALLOWED_CONTENT_TYPES:
         raise AppError(
-            415, "unsupported_file_type", "不支持的文件类型，仅支持 PDF、JPG、PNG、Word、Excel"
+            415,
+            "unsupported_file_type",
+            "不支持的文件类型，仅支持 PDF、图片（JPG、PNG、HEIC 等）、Word、Excel、文本文件",
         )
 
     limit = settings.MAX_UPLOAD_MB * 1024 * 1024
@@ -85,14 +132,15 @@ async def save_upload(
     data = b"".join(chunks)
     if not data:
         raise AppError(400, "empty_file", "文件为空")
-    if not data.startswith(_MAGIC[ext]):
+    content_type = _sniff(ext, data)
+    if content_type is None:
         raise AppError(415, "unsupported_file_type", "文件内容与扩展名不符，请确认文件没有损坏")
 
     key = await get_storage().put(data)
     file = File(
         storage_key=key,
         filename=filename,
-        content_type=ALLOWED_CONTENT_TYPES[ext],
+        content_type=content_type,
         size=size,
         sha256=hashlib.sha256(data).hexdigest(),
         case_id=case_id,

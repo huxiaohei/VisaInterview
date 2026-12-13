@@ -123,11 +123,12 @@
 - 任务对应着业务记录（"处理中"的状态）时，**必须**给 `@job` 传 `on_failed=` 回调，在任务最终失败时把业务记录
   标为失败，否则页面会永远显示处理中。例：`backend/app/example/jobs.py` 的 `mark_failed`。
 - 文件只走 `app.core.files`：存用 `save_upload`，取用 `read_file`（不存在时返回 404），删用 `delete_file`。
-  不得自己读写存储目录。接受 PDF、JPG、PNG、Word（.doc/.docx）、Excel（.xls/.xlsx），上限 20MB
+  不得自己读写存储目录。接受 PDF、图片（JPG、PNG、HEIC、WEBP 等）、Word（.doc/.docx）、Excel（.xls/.xlsx）、
+  文本文件（.txt/.rtf），上限 20MB；Word、Excel 按内容认类型，不按扩展名
   （清单见 `backend/app/core/files.py` 的 `ALLOWED_CONTENT_TYPES`）；会核对文件头，测试里要用
   `tests/helpers.py` 的 `PDF_BYTES` / `PNG_BYTES`，随手写的字节会被拒。
-- 能直接发给模型的只有 PDF 和图片（`FilePart`）。Word、Excel 要先自己取出文字再发，
-  否则网关会报 `LLMError`。
+- 能直接发给模型的只有 PDF 和 JPEG/PNG 图片（`FilePart`）。其他格式先用 `app.materials.textract.prepare`
+  统一转换（其他图片转 JPEG，Word、Excel、文本取文字），否则网关会报 `LLMError`。
 - 前端上传走现成的 `POST /api/files`，下载走 `GET /api/files/{id}/content`。
 
 ## 7. 数据库

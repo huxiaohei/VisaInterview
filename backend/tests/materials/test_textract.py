@@ -25,10 +25,10 @@ def test_xlsx_text_has_sheet_name_rows_and_iso_dates():
 
 
 @pytest.mark.parametrize("content_type", ["application/msword", "application/vnd.ms-excel"])
-def test_legacy_office_files_are_reported_unreadable(content_type):
+def test_broken_legacy_office_files_are_reported_unreadable(content_type):
     with pytest.raises(UnreadableFile) as e:
         extract_text(OLE_BYTES, content_type)
-    assert "另存为" in str(e.value)
+    assert "损坏" in str(e.value)
 
 
 def test_empty_docx_is_unreadable():

@@ -48,7 +48,12 @@ from app.core.db import session_scope
 from app.core.models import LLMCall
 from app.llm.constraints import AI_CONSTRAINTS, CONSTRAINTS_VERSION
 from app.llm.pricing import cost_usd
-from app.llm.providers import ProviderError, ProviderResult, get_provider
+from app.llm.providers import (
+    ProviderError,
+    ProviderResult,
+    get_provider,
+    is_connection_error,
+)
 from app.llm.redact import StreamRestorer, redact, restore
 from app.llm.types import FilePart, Message, TextPart
 
@@ -99,7 +104,15 @@ class LLMResponse(BaseModel):
 
 
 class LLMError(Exception):
-    """模型调用重试后仍失败（超时、报错、或输出不符合要求的结构）。"""
+    """模型调用重试后仍失败（超时、报错、或输出不符合要求的结构）。
+
+    connection=True 表示最后一次失败是连不上模型服务（网络断了、被拒绝连接、连接超时），
+    调用方可以据此提示"检查网络"，或者过一会儿再试。
+    """
+
+    def __init__(self, message: str, *, connection: bool = False) -> None:
+        super().__init__(message)
+        self.connection = connection
 
 
 class _BadOutput(Exception):
@@ -195,6 +208,7 @@ async def complete(db: AsyncSession, req: LLMRequest) -> LLMResponse:
     provider = get_provider()
 
     last_error = ""
+    connection = False
     for attempt in range(1, (MAX_TRIES if req.retry else 1) + 1):
         started = time.monotonic()
         tokens = {"input_tokens": 0, "output_tokens": 0}
@@ -218,6 +232,7 @@ async def complete(db: AsyncSession, req: LLMRequest) -> LLMResponse:
                 _parse(result.text, req.response_model, sensitive) if req.response_model else None
             )
         except Exception as exc:
+            connection = is_connection_error(exc)
             if isinstance(exc, ProviderError):
                 # 供应商已经处理并计费，只是回复不能用：用量照记
                 tokens = {"input_tokens": exc.input_tokens, "output_tokens": exc.output_tokens}
@@ -265,7 +280,7 @@ async def complete(db: AsyncSession, req: LLMRequest) -> LLMResponse:
             model=served_model,
         )
 
-    raise LLMError(f"模型调用失败（{req.purpose}）：{last_error}")
+    raise LLMError(f"模型调用失败（{req.purpose}）：{last_error}", connection=connection)
 
 
 # ---------- 流式 ----------
@@ -325,6 +340,7 @@ class LLMStream:
         provider = get_provider()
 
         last_error = ""
+        connection = False
         for attempt in range(1, (MAX_TRIES if req.retry else 1) + 1):
             started = time.monotonic()
             deadline = None if req.timeout_seconds is None else started + req.timeout_seconds
@@ -384,6 +400,7 @@ class LLMStream:
                 )
                 raise
             except Exception as exc:
+                connection = is_connection_error(exc)
                 await _close(events)
                 if isinstance(exc, ProviderError):
                     tokens = {"input_tokens": exc.input_tokens, "output_tokens": exc.output_tokens}
@@ -414,7 +431,7 @@ class LLMStream:
             )
             return
 
-        raise LLMError(f"模型调用失败（{req.purpose}）：{last_error}")
+        raise LLMError(f"模型调用失败（{req.purpose}）：{last_error}", connection=connection)
 
 
 async def _record_attempt(

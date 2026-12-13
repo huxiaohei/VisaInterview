@@ -42,6 +42,20 @@ class ProviderError(Exception):
         self.retryable = retryable
 
 
+def is_connection_error(exc: BaseException) -> bool:
+    """是不是连不上模型服务：网络断了、被拒绝连接、连接或读取超时。"""
+    import httpx
+
+    if isinstance(exc, (httpx.TransportError, ConnectionError)):
+        return True
+    try:
+        import anthropic
+    except ImportError:  # pragma: no cover
+        return False
+    # APITimeoutError 也是 APIConnectionError 的一种
+    return isinstance(exc, anthropic.APIConnectionError)
+
+
 class LLMProvider(Protocol):
     name: str
 

@@ -47,4 +47,5 @@ export const keys = {
   facts: (caseId: string) => ['facts', caseId] as const,
 }
 
-export const UPLOAD_ACCEPT = '.pdf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx'
+export const UPLOAD_ACCEPT =
+  '.pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.gif,.bmp,.tif,.tiff,.doc,.docx,.xls,.xlsx,.txt,.rtf'

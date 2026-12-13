@@ -112,7 +112,7 @@ export default function MaterialsSection({ caseId }: { caseId: string }) {
     >
       <Space direction="vertical" style={{ width: '100%' }}>
         <Typography.Paragraph type="secondary" style={{ marginBottom: 0 }}>
-          支持 PDF、JPG、PNG、Word、Excel，单个文件不超过 20MB，可一次选多个。上传后系统自动识别材料类型并抽取信息，
+          支持 PDF、图片（JPG、PNG、手机照片 HEIC 等）、Word、Excel（新旧版都可以）、文本文件，单个文件不超过 20MB，可一次选多个。上传后系统自动识别材料类型并抽取信息，
           请逐份点"核对"确认或修正。
         </Typography.Paragraph>
         {error && <Alert type="error" showIcon message={errorMessage(error)} />}

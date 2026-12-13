@@ -31,7 +31,7 @@ from app.materials.service import (
     patch_extracted,
     template_fields,
 )
-from app.materials.textract import UnreadableFile, extract_text
+from app.materials.textract import UnreadableFile, prepare
 
 logger = logging.getLogger(__name__)
 
@@ -40,8 +40,9 @@ EXTRACT_JOB = "materials.extract"
 # 提示词正文。改抽取规则就是改这个文件。
 _PROMPT = (Path(__file__).parent / "extract_prompt.md").read_text(encoding="utf-8").strip()
 
-# 能直接发给模型看的文件；其余（Word、Excel）先取文字
-_VISUAL = {"application/pdf", "image/jpeg", "image/png"}
+# 连不上模型服务时抛出这个，让任务过一会儿自动再试；最后仍失败时 mark_failed 认出它
+_NETWORK = "连不上模型服务"
+_NETWORK_HINT = "连不上模型服务（网络问题），请检查网络后点“重试”；也可以手动填写字段。"
 
 
 _TEXT_INTRO = "下面是从文件里取出的文字（full_text 留空即可）："
@@ -162,7 +163,9 @@ async def mark_failed(db: AsyncSession, payload: dict, error: str) -> None:
         patch_extracted(
             material,
             status=FAILED,
-            error="识别时出错，请重试；仍不行可以手动选择类型并填写字段。",
+            error=_NETWORK_HINT
+            if _NETWORK in error
+            else "识别时出错，请重试；仍不行可以手动选择类型并填写字段。",
             fields=template_fields(material.type),
         )
 
@@ -182,31 +185,29 @@ async def extract(db: AsyncSession, payload: dict) -> None:
         else None
     )
     intro = f"文件名：{file.filename}。请识别并抽取。"
-    text = ""
-    if file.content_type in _VISUAL:
+    # 各种格式先统一成 PDF、JPEG/PNG 图片，或者文字
+    try:
+        prepared = prepare(data, file.content_type)
+    except UnreadableFile as exc:
+        await _fail(db, material, file.filename, str(exc))
+        return
+    text = prepared.text if not prepared.files else ""
+    if prepared.files:
+        parts: list[FilePart | TextPart] = [
+            FilePart(data=content, content_type=kind) for content, kind in prepared.files
+        ]
+        if prepared.text:
+            intro += f"\n文件里另有这些文字：\n{prepared.text}"
         request = LLMRequest(
             purpose=EXTRACT_JOB,
             case_id=material.case_id,
             system=build_system(forced),
-            messages=[
-                Message(
-                    role="user",
-                    parts=[
-                        FilePart(data=data, content_type=file.content_type),
-                        TextPart(text=intro),
-                    ],
-                )
-            ],
+            messages=[Message(role="user", parts=[*parts, TextPart(text=intro)])],
             response_model=Extraction,
             # 抽取环节：要把证件、证明的扫描件本身发给模型识别，无法脱敏，所以开 allow_raw。
             allow_raw=True,
         )
     else:
-        try:
-            text = extract_text(data, file.content_type)
-        except UnreadableFile as exc:
-            await _fail(db, material, file.filename, str(exc))
-            return
         request = LLMRequest(
             purpose=EXTRACT_JOB,
             case_id=material.case_id,
@@ -224,7 +225,11 @@ async def extract(db: AsyncSession, payload: dict) -> None:
 
     try:
         resp = await complete(db, request)
-    except LLMError:
+    except LLMError as exc:
+        if exc.connection:
+            # 网络问题多半是一时的：抛出去让任务过一会儿自动再试，材料保持"识别中"。
+            # 试到头仍不行，由 mark_failed 标为失败并提示检查网络。
+            raise RuntimeError(f"{_NETWORK}：{exc}") from None
         # 模型失败是业务结果：记下来让页面显示，不抛出（抛出会让整个任务重试）。
         patch_extracted(material, text=text)
         await _fail(db, material, file.filename, "模型识别失败，请重试；也可以手动填写字段。")
