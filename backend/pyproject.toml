@@ -19,6 +19,7 @@ dependencies = [
     "python-multipart>=0.0.34",
     "sqlalchemy[asyncio]>=2.1.10",
     "striprtf>=0.0.35",
+    "tzdata>=2025.2",
     "uvicorn[standard]>=0.55.0",
     "websockets>=17.4",
     "xlrd>=2.0.2",
