@@ -200,9 +200,34 @@ def unpack(archive: Path, target_parent: Path, top_dir: str) -> Path:
         if result.returncode != 0:
             shutil.rmtree(tmp, ignore_errors=True)
             raise Stop(f"解压 {archive.name} 失败。请删掉 {archive} 后再运行一次。")
-    (tmp / top_dir).replace(target)
+    move_dir(tmp / top_dir, target)
     shutil.rmtree(tmp, ignore_errors=True)
     return target
+
+
+def move_dir(src: Path, dest: Path, tries: int = 20, wait: float = 1.5) -> None:
+    """把解压好的目录改名到最终位置。
+
+    Windows 上杀毒软件（Defender 等）和搜索索引会在文件刚解出来时打开扫描，这时改名会报
+    "拒绝访问"（WinError 5）。扫描通常几秒就完，所以先等一等再试；一直不行就改成复制过去。
+    """
+    for attempt in range(tries):
+        try:
+            src.replace(dest)
+            return
+        except PermissionError:
+            if attempt == 0:
+                say("    文件正被杀毒软件或系统检查，稍等一下……")
+            time.sleep(wait)
+    say("    改名一直被拒绝，改成复制过去（会慢一些）……")
+    try:
+        shutil.copytree(src, dest)
+    except OSError as exc:
+        shutil.rmtree(dest, ignore_errors=True)
+        raise Stop(
+            f"无法把解压好的文件放到 {dest}（{exc.__class__.__name__}）。"
+            "可能是杀毒软件拦住了，请稍等一两分钟再运行一次；还不行请联系负责人。"
+        ) from exc
 
 
 # ---------- 1. 模型服务的地址和密钥 ----------
