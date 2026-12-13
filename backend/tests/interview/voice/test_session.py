@@ -131,11 +131,19 @@ async def test_start_speaks_the_first_question(db, make_rig):
         "onset_frames": 3,
         "barge_loud_rms": 800,
         "barge_onset_frames": 5,
+        "noise_factor": 2.5,
     }
     # 面试官的话送去合成，音频发给浏览器
     assert rig.tts.spoken == [FIRST]
     start = rig.out.last("audio_start")
-    assert start == {"type": "audio_start", "rid": 1, "speaker": "interviewer", "no_barge": False}
+    assert start == {
+        "type": "audio_start",
+        "rid": 1,
+        "speaker": "interviewer",
+        "no_barge": False,
+        "text": FIRST,
+        "awaiting": "answer",
+    }
     assert rig.out.audio_bytes == 2 * len(CHUNK)
     assert rig.out.last("audio_end") == {"type": "audio_end", "rid": 1}
     assert (await transcript(db, rig)).status == "in_progress"
@@ -162,13 +170,68 @@ async def test_answer_is_transcribed_decided_and_answered(db, make_rig, fake_pro
         assert isinstance(turn[key], int) and turn[key] >= 0
 
 
-async def test_simulation_never_sends_text_to_the_browser(make_rig, fake_provider):
+async def test_simulation_sends_what_is_said_but_never_the_judgement(make_rig, fake_provider):
+    """仿真模式也给字幕：面试官的话、听到申请人说的话。判断和理由不出后端。"""
     rig = await make_rig()
+    assert rig.out.last("audio_start")["text"] == FIRST
     fake_provider.queue(judgement("vague", "具体做什么？", "内部原因", "further_review"))
     await rig.say("去出差。")
+    assert rig.out.last("heard") == {"type": "heard", "text": "去出差。"}
+    assert rig.out.last("audio_start")["text"] == "具体做什么？"
     dumped = repr([m for m in rig.out.sent if isinstance(m, dict)])
-    for secret in (FIRST, "具体做什么", "去出差", "内部原因", "follow_up", "vague"):
+    for secret in ("内部原因", "follow_up", "vague", "further_review"):
         assert secret not in dumped
+
+
+async def test_partial_text_is_sent_while_the_applicant_speaks(make_rig, fake_provider):
+    rig = await make_rig()
+    rig.asr.partial_text = "去出"
+    await rig.feed(loud(20))
+    assert rig.out.last("partial") == {"type": "partial", "text": "去出"}
+    rig.asr.partial_text = "去出差"
+    await rig.feed(loud(10))
+    assert rig.out.last("partial") == {"type": "partial", "text": "去出差"}
+    count = len([m for m in rig.out.sent if isinstance(m, dict) and m["type"] == "partial"])
+    await rig.feed(loud(20))  # 文字没变就不重复发
+    assert count == len([m for m in rig.out.sent if isinstance(m, dict) and m["type"] == "partial"])
+
+
+# ---------- "我说完了"按钮 ----------
+
+
+async def test_done_button_ends_the_answer_without_waiting_for_silence(make_rig, fake_provider):
+    rig = await make_rig()
+    fake_provider.queue(judgement("vague", "你在公司做什么？", "", "further_review"))
+    rig.asr.texts.append("去开会。")
+    await rig.feed(loud(20))  # 还在"说"（比如周围一直很吵）
+    await rig.vs.on_message({"type": "done"})
+    await rig.vs.settled()
+    assert rig.asr.commits == 1
+    assert "去开会。" in user_text(fake_provider.calls[0])
+    assert rig.tts.spoken[-1] == "你在公司做什么？"
+
+
+async def test_noise_after_done_does_not_reopen_the_answer(make_rig, fake_provider):
+    rig = await make_rig()
+    gate = asyncio.Event()
+    rig.asr.gate = gate  # 识别结果晚点回来
+    rig.asr.texts.append("去开会。")
+    await rig.feed(loud(20))
+    await rig.vs.on_message({"type": "done"})
+    await rig.feed(loud(30) + quiet(30) + loud(30))  # 点完之后周围还在响
+    gate.set()
+    fake_provider.queue(judgement("vague", "你在公司做什么？", "", "further_review"))
+    await rig.vs.settled()
+    assert rig.asr.commits == 1 and len(fake_provider.calls) == 1
+    assert rig.tts.spoken[-1] == "你在公司做什么？"
+
+
+async def test_done_with_nothing_said_is_a_notice(make_rig, fake_provider):
+    rig = await make_rig()
+    await rig.vs.on_message({"type": "done"})
+    await rig.vs.settled()
+    assert rig.out.last("error")["code"] == "nothing_heard"
+    assert fake_provider.calls == []
 
 
 async def test_browser_reported_latency_goes_into_the_turn_log(make_rig, fake_provider):

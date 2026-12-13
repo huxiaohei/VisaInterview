@@ -141,10 +141,39 @@ test('后端说停（按了按钮）就清掉正在播的', () => {
   expect(rig.engine.clears).toBe(clears + 1)
 })
 
-test('仿真模式：界面状态里没有任何文字', () => {
+test('仿真模式也有字幕：面试官的话、正在说的部分文字、最后听到的话', () => {
+  const rig = setup()
+  rig.socket.recv(READY)
+  rig.socket.recv({ type: 'audio_start', rid: 1, speaker: 'interviewer', no_barge: false, text: '你去美国做什么？' })
+  expect(rig.view.question).toBe('你去美国做什么？')
+  rig.socket.recv({ type: 'partial', text: '去开' })
+  expect(rig.view).toMatchObject({ partial: '去开', heard: '' })
+  rig.socket.recv({ type: 'heard', text: '去开会。' })
+  expect(rig.view).toMatchObject({ partial: '', heard: '去开会。' })
+  rig.socket.recv({ type: 'audio_start', rid: 2, speaker: 'interviewer', no_barge: false, text: '开什么会？' })
+  expect(rig.view).toMatchObject({ question: '开什么会？', heard: '', partial: '' })
+})
+
+test('点"我说完了"告诉后端', () => {
   const rig = started()
-  rig.socket.recv({ type: 'state', value: 'thinking' })
-  expect(rig.view).toMatchObject({ question: '', heard: '', coach: null })
+  rig.client.done()
+  expect(rig.socket.json('done')).toEqual([{ type: 'done' }])
+})
+
+test('周围一直吵：提示点"我说完了"，打断的门槛也跟着抬高', () => {
+  const rig = started({ ...READY, vad: { ...READY.vad, noise_factor: 2.5 } })
+  expect(rig.view.noisy).toBe(false)
+  rig.engine.mic(1000, 300) // 6 秒持续的噪声：比开口门槛 400 响
+  expect(rig.view.noisy).toBe(true)
+  // 面试官说话时，同样响的噪声不再算打断
+  rig.socket.recv({ type: 'audio_start', rid: 2, speaker: 'interviewer', no_barge: false })
+  rig.socket.audio()
+  rig.engine.mic(1000, 20)
+  expect(rig.socket.json('barge')).toEqual([])
+  rig.engine.mic(6000, 10) // 真开口了
+  expect(rig.socket.json('barge')).toHaveLength(1)
+  rig.engine.mic(0, 300) // 安静下来
+  expect(rig.view.noisy).toBe(false)
 })
 
 test('训练模式：显示面试官的话、听到的回答和点评', () => {

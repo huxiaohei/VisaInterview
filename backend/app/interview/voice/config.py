@@ -21,11 +21,21 @@ class VoiceSettings(BaseSettings):
     ASR_MODEL: str = "gpt-live-transcribe"
     TTS_MODEL: str = "gpt-4o-mini-tts"
     # 面试官的音色，中英文各一种
-    TTS_VOICE_ZH: str = "coral"
+    # （可选 alloy、ash、ballad、cedar、coral、marin、nova、onyx、sage、shimmer 等）
+    TTS_VOICE_ZH: str = "cedar"
     TTS_VOICE_EN: str = "ash"
-    # 给合成模型的语气说明
-    TTS_INSTRUCTIONS_ZH: str = "用标准普通话，语气专业、简短、中性，像签证官。"
-    TTS_INSTRUCTIONS_EN: str = "Speak like a US visa officer: professional, brief, neutral."
+    # 给合成模型的语气说明。原来的"专业、简短、中性"会念得又慢又拖，像在播报
+    TTS_INSTRUCTIONS_ZH: str = (
+        "用标准、自然的普通话，语速偏快、干脆利落，像一位经验丰富、说话直接的签证官在窗口问话。"
+        "不要拖长音，不要有翻译腔。"
+    )
+    TTS_INSTRUCTIONS_EN: str = (
+        "Speak like an experienced US consular officer at the interview window: "
+        "natural, brisk, direct and neutral. Do not drag out words."
+    )
+    # 语速倍数（0.25～4，1 是正常语速）
+    TTS_SPEED_ZH: float = 1.2
+    TTS_SPEED_EN: float = 1.15
 
     # 说完的判定：能量超过 LOUD_RMS（16 位采样的均方根，400 约为满幅的 1.2%）算有声；
     # 连续 ONSET_FRAMES 帧（每帧 20 毫秒）有声算开口；开口后静音满 SILENCE_MS 算说完。
@@ -38,6 +48,10 @@ class VoiceSettings(BaseSettings):
     # 面试官说话时，浏览器本地判定"申请人开口打断"用更严的门槛，免得扬声器的回声触发误打断
     BARGE_LOUD_RMS: int = 800
     BARGE_ONSET_FRAMES: int = 5
+    # 嘈杂环境：门槛至少是背景噪声的这么多倍（0 表示不按噪声调）。浏览器判打断时也用
+    NOISE_FACTOR: float = 2.5
+    # 一句话最长多少秒，到了就算说完（周围一直有声音时不至于一直听下去）
+    MAX_SPEECH_SECONDS: float = 90.0
 
     # 面试官说完后申请人这么久没开口，算没有应答（仿真模式：重复一次问题，再没有就下一题）
     NO_ANSWER_SECONDS: float = 8.0

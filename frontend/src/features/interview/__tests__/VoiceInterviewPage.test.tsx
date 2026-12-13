@@ -187,7 +187,7 @@ test('说明里有真实面签节奏、本次规则和录音告知，点开始�
   expect((sockets[0] as unknown as { url: string }).url).toMatch(/\/api\/interview\/sessions\/i1\/voice$/)
 })
 
-test('仿真：只显示状态和计时，不显示任何文字；结束后显示结论和录音', async () => {
+test('仿真：显示状态、计时和字幕，没有提示和点评；结束后显示结论和录音', async () => {
   mockApi(base)
   const user = userEvent.setup()
   open()
@@ -197,19 +197,32 @@ test('仿真：只显示状态和计时，不显示任何文字；结束后显�
   expect(screen.getByTestId('voice-timer').textContent).toBe('00:00')
 
   act(() => {
-    socket.recv({ type: 'audio_start', rid: 1, speaker: 'interviewer', no_barge: false })
+    socket.recv({ type: 'audio_start', rid: 1, speaker: 'interviewer', no_barge: false, text: '你去美国做什么？' })
     socket.audio()
   })
   expect(phase()).toBe('说话中')
+  expect(screen.getByText('你去美国做什么？')).toBeInTheDocument()
   act(() => {
     socket.recv({ type: 'audio_end', rid: 1 })
     engine.onPlaybackEnd?.(1)
   })
   expect(phase()).toBe('聆听中')
-  act(() => socket.recv({ type: 'state', value: 'thinking' }))
+  act(() => socket.recv({ type: 'partial', text: '去开' }))
+  expect(screen.getByText('去开')).toBeInTheDocument()
+  await user.click(button('我说完了'))
+  expect(socket.json('done')).toEqual([{ type: 'done' }])
+  act(() => {
+    socket.recv({ type: 'state', value: 'thinking' })
+    socket.recv({ type: 'heard', text: '去开会。' })
+  })
   expect(phase()).toBe('思考中')
-  expect(screen.queryByText('面试官')).not.toBeInTheDocument()
+  expect(screen.getByText('去开会。')).toBeInTheDocument()
+  expect(screen.queryByRole('button', { name: '我说完了' })).not.toBeInTheDocument()
   expect(screen.queryByRole('button', { name: /提示|重答|下一题/ })).not.toBeInTheDocument()
+  // 可以关掉字幕
+  await user.click(screen.getByRole('switch', { name: '显示文字' }))
+  expect(screen.queryByText('去开会。')).not.toBeInTheDocument()
+  expect(screen.queryByText('你去美国做什么？')).not.toBeInTheDocument()
 
   act(() => socket.recv({ type: 'ended', status: 'finished', verdict: 'further_review', recording_file_id: 'f1' }))
   expect(await screen.findByText('模拟结论：需进一步了解')).toBeInTheDocument()

@@ -74,3 +74,38 @@ def test_force_start_and_reset():
     feed(ep, loud(5))
     ep.reset()
     assert not ep.in_speech and feed(ep, quiet(30)) == []
+
+
+# ---------- 嘈杂环境 ----------
+
+
+def test_steady_noise_raises_the_bar_so_speech_still_ends():
+    """周围一直有噪声（比门槛还响）：过一会儿门槛自动抬到噪声之上，说完照样能判出来。"""
+    ep = make(noise_factor=2.5)
+    noise = loud(1, amplitude=1500)  # 均方根约 1060，比 400 的门槛响
+    events = feed(ep, noise * 250)  # 5 秒噪声：门槛抬上去之后就不再算有声
+    assert not ep.in_speech
+    assert ep.threshold > 1060
+    assert feed(ep, loud(20, amplitude=12000)) == ["start"]
+    assert feed(ep, noise * 25) == ["end"]  # 说完后只剩噪声：照常判定说完
+    assert events.count("end") == events.count("start")
+
+
+def test_quiet_room_keeps_the_configured_bar():
+    ep = make(noise_factor=2.5)
+    feed(ep, quiet(100))
+    assert ep.threshold == 400
+
+
+def test_bar_comes_back_down_when_the_noise_stops():
+    ep = make(noise_factor=2.5)
+    feed(ep, loud(1, amplitude=1500) * 250)
+    feed(ep, quiet(200))  # 噪声停了 4 秒
+    assert ep.threshold == 400
+
+
+def test_endless_sound_is_cut_after_the_longest_answer():
+    ep = make(max_speech_ms=2000)
+    events = feed(ep, loud(99))
+    assert events == ["start"]
+    assert feed(ep, loud(1)) == ["end"]  # 2 秒到了

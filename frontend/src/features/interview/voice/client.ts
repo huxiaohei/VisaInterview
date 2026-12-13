@@ -6,7 +6,7 @@
  * 再告诉后端——不等后端点头，所以停得快。
  */
 import type { Engine } from './engine'
-import { rms, SpeechGate } from './vad'
+import { NoiseFloor, rms, SpeechGate } from './vad'
 
 export type Phase =
   | 'connecting' // 正在连
@@ -32,10 +32,16 @@ export interface VoiceView {
   language: 'zh' | 'en' | null
   /** 训练模式才有：等回答（answer）还是等申请人看完点评（review）。 */
   awaiting: string | null
-  /** 以下三项只在训练模式有内容；仿真模式下后端不发任何文字。 */
+  /** 字幕：面试官正在说 / 刚说完的话。 */
   question: string
+  /** 申请人正在说的话里已经识别出来的部分（比说话晚一两秒）。 */
+  partial: string
+  /** 申请人上一句话最后识别成的文字。 */
   heard: string
+  /** 教练的点评，只在训练模式有。 */
   coach: CoachNote | null
+  /** 周围一直比较吵（判断"说完了"会变难，提示申请人点按钮）。 */
+  noisy: boolean
   /** 可以继续的提示（比如某个按钮现在不能用）。 */
   notice: string
   /** 继续不了的原因。 */
@@ -83,8 +89,10 @@ export class VoiceClient {
     language: null,
     awaiting: null,
     question: '',
+    partial: '',
     heard: '',
     coach: null,
+    noisy: false,
     notice: '',
     error: '',
     ended: null,
@@ -98,6 +106,9 @@ export class VoiceClient {
 
   private loudRms = 400
   private gate = new SpeechGate(800, 5)
+  private bargeRms = 800
+  private noiseFactor = 0
+  private noise = new NoiseFloor()
   private lastLoudAt: number | null = null
   private rid: number | null = null // 面试官正在说的那段话
   private noBarge = false
@@ -132,6 +143,12 @@ export class VoiceClient {
   command(name: CommandName): void {
     this.set({ notice: '' })
     this.sendJson({ type: 'command', name })
+  }
+
+  /** 申请人点了"我说完了"：不等静音，马上交给面试官。 */
+  done(): void {
+    this.set({ notice: '' })
+    this.sendJson({ type: 'done' })
   }
 
   /** 离开页面时调：断开连接，不再重连。音频引擎由调用方关。 */
@@ -208,6 +225,8 @@ export class VoiceClient {
         const vad = message.vad as Record<string, number>
         this.loudRms = vad.loud_rms
         this.gate = new SpeechGate(vad.barge_loud_rms, vad.barge_onset_frames)
+        this.bargeRms = vad.barge_loud_rms
+        this.noiseFactor = vad.noise_factor ?? 0
         this.retries = 0
         this.lostAt = null
         this.set({
@@ -232,7 +251,7 @@ export class VoiceClient {
           phase: 'speaking',
           notice: '',
           ...(typeof message.text === 'string'
-            ? { question: message.text, awaiting: (message.awaiting as string) ?? null, heard: '' }
+            ? { question: message.text, awaiting: (message.awaiting as string) ?? null, heard: '', partial: '' }
             : {}),
         })
         break
@@ -243,8 +262,11 @@ export class VoiceClient {
         this.engine.clear()
         this.rid = null
         break
+      case 'partial':
+        this.set({ partial: String(message.text ?? '') })
+        break
       case 'heard':
-        this.set({ heard: String(message.text ?? '') })
+        this.set({ heard: String(message.text ?? ''), partial: '' })
         break
       case 'coach':
         this.set({
@@ -285,8 +307,12 @@ export class VoiceClient {
     if (socket?.readyState === OPEN) socket.send(frame)
     const level = rms(frame)
     if (level >= this.loudRms) this.lastLoudAt = at
+    this.noise.feed(level)
+    const raised = this.noise.level * this.noiseFactor
+    const noisy = raised > this.loudRms * 1.5
+    if (noisy !== this.view.noisy) this.set({ noisy })
     if (this.view.phase !== 'speaking' || this.noBarge || this.rid === null) return
-    const since = this.gate.feed(level, at)
+    const since = this.gate.feed(level, at, Math.max(this.bargeRms, raised))
     if (since === null) return
     // 申请人开口了：先停播，再告诉后端
     const rid = this.rid

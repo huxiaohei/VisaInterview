@@ -12,14 +12,18 @@ WebSocket 协议。浏览器 → 后端：
   {type: "playback_start", rid, n1_ms}   开始播放一段话；n1_ms 是浏览器量到的响应延迟
   {type: "playback_end", rid}  这段话播完了
   {type: "command", name}      按钮：hint / retry / next（训练模式）、end
+  {type: "done"}               "我说完了"按钮：不等静音，马上把这句话交给面试官
   {type: "ping", id}
 后端 → 浏览器：
   {type: "ready", status, mode, language, resumed, awaiting, vad}
   {type: "state", value}       thinking：申请人说完了，在准备回应；listening：继续听
-  {type: "audio_start", rid, speaker, no_barge[, text, awaiting]}，随后是二进制音频（同样的格式），
-  最后 {type: "audio_end", rid}。text 只在训练模式有：仿真模式下面试官的文字不出后端
+  {type: "audio_start", rid, speaker, no_barge, text, awaiting}，随后是二进制音频（同样的格式），
+  最后 {type: "audio_end", rid}。text 是面试官这段话的文字（两种模式都给，页面上当字幕）
   {type: "clear"}              停止播放并清空缓冲
-  {type: "heard", text} / {type: "coach", kind, text, awaiting}   只在训练模式
+  {type: "partial", text}      申请人正在说的话，已经识别出来的部分（比说话晚一两秒）
+  {type: "heard", text}        申请人这句话最后识别成的文字
+  {type: "coach", kind, text, awaiting}   只在训练模式
+  面试官的判断、理由、结论只在面试结束后的报告里，不经过这条通道
   {type: "ended", status, verdict, recording_file_id}
   {type: "error", code, message}
   {type: "pong", id}
@@ -86,6 +90,7 @@ def make_synthesizer(settings: VoiceSettings) -> Synthesizer:
         model=settings.TTS_MODEL,
         voices={"zh": settings.TTS_VOICE_ZH, "en": settings.TTS_VOICE_EN},
         instructions={"zh": settings.TTS_INSTRUCTIONS_ZH, "en": settings.TTS_INSTRUCTIONS_EN},
+        speeds={"zh": settings.TTS_SPEED_ZH, "en": settings.TTS_SPEED_EN},
         first_chunk_seconds=settings.TTS_FIRST_CHUNK_SECONDS,
         retries=settings.TTS_RETRIES,
     )

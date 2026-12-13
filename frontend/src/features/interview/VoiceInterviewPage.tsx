@@ -1,5 +1,19 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Alert, Button, Card, Checkbox, List, Popconfirm, Progress, Radio, Space, Spin, Tag, Typography } from 'antd'
+import {
+  Alert,
+  Button,
+  Card,
+  Checkbox,
+  List,
+  Popconfirm,
+  Progress,
+  Radio,
+  Space,
+  Spin,
+  Switch,
+  Tag,
+  Typography,
+} from 'antd'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api, errorMessage } from '../../api/client'
@@ -119,6 +133,7 @@ export default function VoiceInterviewPage() {
   const [wantStart, setWantStart] = useState(false)
   const [view, setView] = useState<VoiceView | null>(null)
   const [elapsed, setElapsed] = useState(0)
+  const [subtitles, setSubtitles] = useState(true)
 
   const found = useQuery({
     queryKey: ['cases', caseId],
@@ -417,6 +432,7 @@ export default function VoiceInterviewPage() {
             </Typography.Title>
             <Typography.Text type="secondary">
               建议戴耳机，在安静的地方进行。不戴耳机也可以，面试官的声音不会被当成你在说话。
+              周围比较吵时，每次说完点“我说完了”，面试官就会马上回应。
             </Typography.Text>
             {micError && <Alert type="error" showIcon message={micError} />}
             {!engineReady && (
@@ -535,8 +551,8 @@ export default function VoiceInterviewPage() {
                 </li>
               ) : (
                 <li>
-                  本次是仿真：全程语音，界面上不显示任何文字，中途没有提示和评价；面试官说话时你可以直接开口打断，
-                  你说得太久面试官也会打断你；结束时给出模拟结论。
+                  本次是仿真：全程语音，中途没有提示和评价；界面上会显示面试官的话和系统听到的你的话（可以关掉）。
+                  面试官说话时你可以直接开口打断，你说得太久面试官也会打断你；结束时给出模拟结论。
                 </li>
               )}
               <li>
@@ -596,21 +612,43 @@ export default function VoiceInterviewPage() {
             )}
             {live.notice && <Alert type="warning" showIcon message={live.notice} />}
 
-            {training && talking && (
+            {talking && live.phase === 'listening' && (
+              <Space direction="vertical" align="center" style={{ width: '100%' }}>
+                <Button type="primary" size="large" onClick={() => clientRef.current?.done()}>
+                  我说完了
+                </Button>
+                <Typography.Text type="secondary">
+                  {live.noisy
+                    ? '周围有点吵，系统不容易判断你什么时候说完。说完请点“我说完了”。'
+                    : '说完停一下面试官就会回应，也可以点“我说完了”。'}
+                </Typography.Text>
+              </Space>
+            )}
+
+            {talking && (
               <Space direction="vertical" size="small" style={{ width: '100%' }}>
-                {live.question && (
+                <Switch
+                  size="small"
+                  checked={subtitles}
+                  onChange={setSubtitles}
+                  checkedChildren="显示文字"
+                  unCheckedChildren="显示文字"
+                  aria-label="显示文字"
+                  style={{ alignSelf: 'flex-end' }}
+                />
+                {subtitles && live.question && (
                   <div>
                     <Typography.Text type="secondary">面试官</Typography.Text>
                     <div>{live.question}</div>
                   </div>
                 )}
-                {live.heard && (
+                {subtitles && (live.partial || live.heard) && (
                   <div>
-                    <Typography.Text type="secondary">听到你说</Typography.Text>
-                    <div>{live.heard}</div>
+                    <Typography.Text type="secondary">{live.partial ? '你正在说' : '听到你说'}</Typography.Text>
+                    <div>{live.partial || live.heard}</div>
                   </div>
                 )}
-                {live.coach && (
+                {training && live.coach && (
                   <div style={{ background: '#fffbe6', padding: '8px 12px', borderRadius: 8, whiteSpace: 'pre-wrap' }}>
                     <Typography.Text type="secondary">
                       教练<Tag style={{ marginLeft: 8 }}>{KIND_LABELS[live.coach.kind] ?? live.coach.kind}</Tag>

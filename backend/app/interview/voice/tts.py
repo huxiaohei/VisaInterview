@@ -50,6 +50,7 @@ class RelaySynthesizer:
         voices: dict[str, str],
         instructions: dict[str, str],
         first_chunk_seconds: float,
+        speeds: dict[str, float] | None = None,
         retries: int,
         client: httpx.AsyncClient | None = None,
     ) -> None:
@@ -58,6 +59,7 @@ class RelaySynthesizer:
         self._model = model
         self._voices = voices
         self._instructions = instructions
+        self._speeds = speeds or {}
         # 读超时管的是"两块音频之间最多等多久"，第一块也算
         self._timeout = httpx.Timeout(first_chunk_seconds, connect=5.0)
         self._retries = retries
@@ -84,6 +86,9 @@ class RelaySynthesizer:
             "response_format": "pcm",
             "stream_format": "sse",
         }
+        speed = self._speeds.get(language, 1.0)
+        if speed != 1.0:
+            body["speed"] = speed
         for attempt in range(self._retries + 1):
             started = False
             try:

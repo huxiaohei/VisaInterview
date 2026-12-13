@@ -71,7 +71,7 @@ async def test_connect_hear_the_first_question_then_disconnect_saves(db, app, fa
     assert ready["mode"] == "simulation" and ready["resumed"] is False
     assert ready["vad"]["loud_rms"] > 0
     start = await ws.receive_json("audio_start")
-    assert "text" not in start
+    assert start["text"]  # 面试官的话当字幕发给页面
     assert isinstance(await ws.receive(), bytes)
     await ws.receive_json("audio_end")
     for frame in loud(10) + quiet(10):

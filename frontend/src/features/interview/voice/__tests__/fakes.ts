@@ -95,5 +95,5 @@ export const READY = {
   language: 'zh',
   resumed: false,
   awaiting: null,
-  vad: { loud_rms: 400, onset_frames: 3, barge_loud_rms: 800, barge_onset_frames: 5 },
+  vad: { loud_rms: 400, onset_frames: 3, barge_loud_rms: 800, barge_onset_frames: 5, noise_factor: 2.5 },
 }

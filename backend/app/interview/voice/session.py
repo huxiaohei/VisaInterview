@@ -44,12 +44,14 @@ from app.interview.voice.tts import SynthesisError, Synthesizer
 logger = logging.getLogger(__name__)
 
 _PREROLL_FRAMES = 15  # 开口之前的 300 毫秒也送去识别，免得第一个字被切掉
+_PARTIAL_EVERY = 5  # 说话期间每隔几帧（100 毫秒）看一次识别出来的部分文字
 _BYTES_PER_SECOND = RATE * 2
 
 NOT_READY = "这场面试还没有准备好，请返回后重新开始。"
 ASR_DOWN = "连不上语音识别服务，请稍后再试；仍不行请联系系统负责人。"
 TTS_FAILED = "面试官的声音暂时出不来。请点“重新连接”；仍不行可以改用文字版。"
 INTERNAL = "语音通道出了点问题，请点“重新连接”；仍不行请联系系统负责人。"
+NOTHING_HEARD = "还没听到你说话。请靠近麦克风再说一遍，说完再点“我说完了”。"
 
 
 class Transport(Protocol):
@@ -147,6 +149,8 @@ class VoiceSession:
             onset_frames=settings.ONSET_FRAMES,
             silence_ms=settings.SILENCE_MS,
             eager_ms=settings.EAGER_COMMIT_MS,
+            noise_factor=settings.NOISE_FACTOR,
+            max_speech_ms=round(settings.MAX_SPEECH_SECONDS * 1000),
         )
         self.language = "zh"
         self._simulation = True
@@ -160,6 +164,9 @@ class VoiceSession:
         self._loud_pending = False  # 上次提交之后又送了有声音的音频
         self._merge_base: _Turn | None = None  # 正在续说的是哪一轮
         self._open_turn: _Turn | None = None  # 还可以作废的那一轮（面试官还没出声）
+        self._held: _Turn | None = None  # 点了"我说完了"的那一轮：它处理完之前不再听
+        self._since_partial = 0
+        self._partial_sent = ""
         self._speaking: _Speech | None = None  # 面试官正在说（第一块音频已发，浏览器还没播完）
         self._interrupting = False  # 面试官正在打断申请人：到这段话播完之前不听
         self._awaiting_answer = False  # 面试官说完了，在等申请人开口
@@ -192,6 +199,7 @@ class VoiceSession:
                 "onset_frames": self.settings.ONSET_FRAMES,
                 "barge_loud_rms": self.settings.BARGE_LOUD_RMS,
                 "barge_onset_frames": self.settings.BARGE_ONSET_FRAMES,
+                "noise_factor": self.settings.NOISE_FACTOR,
             },
         }
         if snap.status not in (READY, IN_PROGRESS):
@@ -285,7 +293,8 @@ class VoiceSession:
         if self._ended or not self._started:
             return
         self.recorder.add_mic(frame)
-        if self._speaking is not None or self._interrupting:
+        if self._speaking is not None or self._interrupting or self._holding():
+            self.ep.observe(frame)  # 不判定，只让噪声估计跟上
             self._preroll.append(frame)
             return
         events = self.ep.feed(frame)
@@ -300,6 +309,10 @@ class VoiceSession:
             if self._since_check >= self._check_frames:
                 self._since_check = 0
                 self._maybe_check_interrupt()
+            self._since_partial += 1
+            if self._since_partial >= _PARTIAL_EVERY:
+                self._since_partial = 0
+                await self._send_partial()
         else:
             self._preroll.append(frame)
         if "eager" in events:
@@ -319,6 +332,8 @@ class VoiceSession:
             self._playback_ended(message.get("rid"))
         elif kind == "command" and not self._ended and self._started:
             self._spawn(self._on_command(str(message.get("name"))))
+        elif kind == "done" and not self._ended and self._started:
+            await self._on_done()
 
     # ---------- 申请人开口、说完 ----------
 
@@ -339,9 +354,39 @@ class VoiceSession:
             self._merge_base = None
         self._segments = []
         self._loud_pending = True
+        self._since_partial = 0
+        self._partial_sent = ""
         for frame in self._preroll:
             await self.asr.append(frame)
         self._preroll.clear()
+
+    async def _on_done(self) -> None:
+        """申请人点了"我说完了"：不等静音，这句话到此为止。之后到面试官回应之前，麦克风里的声音不算续说。"""
+        if self._speaking is not None or self._interrupting or self._holding():
+            return
+        if self.ep.in_speech:
+            self.ep.reset()
+            await self._on_speech_end()
+            self._held = self._open_turn
+            return
+        if self._open_turn is not None:
+            self._held = self._open_turn  # 已经判定说完、正在想：别再被续说打断
+            return
+        await self._error(NOTHING_HEARD, code="nothing_heard")
+
+    def _holding(self) -> bool:
+        held = self._held
+        return held is not None and held.task is not None and not held.task.done()
+
+    async def _send_partial(self) -> None:
+        """把申请人正在说的话（已经识别出来的部分）发给浏览器当字幕。没变就不发。"""
+        parts = list(self._merge_base.texts) if self._merge_base is not None else []
+        parts += [s.result() for s in self._segments if s.done() and not s.cancelled()]
+        parts.append(self.asr.partial())
+        text = " ".join(p for p in parts if p)
+        if text and text != self._partial_sent:
+            self._partial_sent = text
+            await self._send({"type": "partial", "text": text})
 
     def _commit_segment(self) -> None:
         if self._loud_pending:
@@ -405,6 +450,8 @@ class VoiceSession:
             if self._awaiting_answer:
                 self._arm_silence()
             return
+        if text:
+            await self._send({"type": "heard", "text": text})
         async with self._lock:
             if turn.void:
                 return
@@ -439,8 +486,6 @@ class VoiceSession:
             self.recorder.cut_voice()
             self._speaking = None
         self._awaiting_answer = False
-        if not self._simulation and text:
-            await self._send({"type": "heard", "text": text})
         await self._deliver(decision, kind="silence" if turn.silent else "answer", turn=turn)
 
     def _speak_early(self, turn: _Turn, text: str) -> None:
@@ -594,11 +639,10 @@ class VoiceSession:
             "rid": sp.rid,
             "speaker": "interviewer",
             "no_barge": sp.no_barge,
+            # 面试官这段话的文字，页面上当字幕。判断和理由不在这里
+            "text": sp.text,
+            "awaiting": sp.decision.awaiting if sp.decision else "answer",
         }
-        if not self._simulation:
-            # 训练模式可以把面试官的话显示出来；仿真模式下文字不出后端
-            message["text"] = sp.text
-            message["awaiting"] = sp.decision.awaiting if sp.decision else "answer"
         await self._send(message)
 
     def _entry(

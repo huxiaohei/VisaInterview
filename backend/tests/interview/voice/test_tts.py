@@ -31,6 +31,7 @@ def make(handler, **kw) -> RelaySynthesizer:
         first_chunk_seconds=1,
         retries=kw.pop("retries", 1),
         client=httpx.AsyncClient(transport=httpx.MockTransport(handler)),
+        **kw,
     )
 
 
@@ -103,3 +104,17 @@ async def test_gives_up_with_an_error_that_does_not_leak_the_key():
         await collect(tts, "好。")
     assert "test-key" not in str(err.value) and "500" in str(err.value)
     assert tts.usage["failures"] == 2
+
+
+async def test_speed_is_sent_per_language_and_left_out_at_normal_speed():
+    seen = []
+
+    def handler(request):
+        seen.append(json.loads(request.content))
+        return httpx.Response(200, content=sse(delta(b"\x01\x02"), DONE))
+
+    tts = make(handler, speeds={"zh": 1.2, "en": 1.0})
+    await collect(tts, "好。")
+    await collect(tts, "OK.", "en")
+    assert seen[0]["speed"] == 1.2
+    assert "speed" not in seen[1]
