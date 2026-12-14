@@ -618,7 +618,14 @@ def main() -> int:
         node = shutil.which("node", path=env["PATH"]) or "node"
         services.start(
             "前端",
-            [node, str(FRONTEND / "node_modules" / "vite" / "bin" / "vite.js")],
+            # --bypass-lock：Vite 会在 node_modules/.vite/lock 里记下自己的进程号，电脑直接重启时
+            # 来不及删；重启后这个号可能被别的程序用上，Vite 就误以为前端已经在运行而拒绝启动。
+            # 前面已经确认过 5173 端口没人占，所以这里跳过它的检查是安全的。
+            [
+                node,
+                str(FRONTEND / "node_modules" / "vite" / "bin" / "vite.js"),
+                "--bypass-lock",
+            ],
             FRONTEND,
             "frontend.log",
         )
